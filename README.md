@@ -1,6 +1,6 @@
 # Forfettario — Italian tax, made clear
 
-A standalone English-language calculator for estimating Italian forfettario business income, pension contributions, substitute tax and take-home income. All calculations update as inputs change. The app uses plain browser JavaScript and has no runtime dependencies.
+A standalone English-language calculator for estimating Italian forfettario business income, pension contributions, substitute tax and take-home income. Calculations update immediately in the browser as fields change. No runtime dependencies or live government API are used.
 
 ## Run locally
 
@@ -8,7 +8,7 @@ A standalone English-language calculator for estimating Italian forfettario busi
 npm run dev
 ```
 
-Open [http://localhost:4173](http://localhost:4173). Run the calculation tests with:
+Open [http://localhost:4173](http://localhost:4173). Run the calculation and ATECO lookup tests with:
 
 ```sh
 npm test
@@ -17,29 +17,34 @@ npm test
 ## Calculation model
 
 1. **Business income** = gross revenue × profitability coefficient.
-2. **Estimated contribution base** = business income, with the user-entered minimum and optional maximum applied when the selected scheme is active.
-3. **Estimated social contributions** = contribution base × user-entered contribution rate × (1 − user-entered reduction).
+2. **Estimated contribution base** = business income, with the configured minimum and optional maximum applied when the selected scheme is active.
+3. **Estimated social contributions** = contribution base × contribution rate × (1 − reduction).
 4. **Substitute-tax base** = max(0, business income − eligible social-security contributions actually paid in the tax year).
 5. **Estimated substitute tax** = substitute-tax base × selected substitute-tax rate.
 6. **Estimated take-home** = gross revenue − estimated social contributions − estimated substitute tax.
 
-The contribution base and substitute-tax base are shown separately. Contributions estimated for the year are not automatically treated as paid and deducted for tax purposes.
+The contribution base and substitute-tax base are distinct and shown separately. Contributions estimated for the year are not automatically treated as paid and deducted for tax purposes. The 5% tax rate is conditional on statutory startup requirements; otherwise the standard 15% rate generally applies.
 
-## Important legal and data limitations
+## ATECO lookup and sources
 
-**2026 rules and rates were not independently verified for this release.** Network access to official sources was unavailable during preparation. The prefilled contribution values are labeled 2025 reference examples only; every contribution rate, floor, cap and reduction is editable. Confirm the current INPS circular for your exact scheme before relying on an estimate.
+The calculator includes 1,290 full ATECO 2025 codes from the official Istat classification data. It automatically fills a coefficient only when the official correspondence chain is complete and unambiguous: current ATECO 2025 code → ATECO 2022 code → ATECO 2007 Annex 4 category under Law 190/2014. Istat's 2026 crosswalk update is dated 15 July 2026.
 
-The default 2025 examples are 26.07% for Gestione Separata without another mandatory pension scheme, 24% for Artigiani, 24.48% for Commercianti, and an €18,555 minimum income base for the latter two schemes. They do not model every status-specific rate, contribution ceiling, fixed amount, exemption, payment timing or eligibility condition. The user must verify and adjust them.
+In the bundled snapshot, 819 codes have a complete mapping to one Annex 4 coefficient. The other 471 have partial or otherwise unresolved official correspondences; the app withholds an automatic coefficient for these and requires manual verification. Unknown, incomplete, and invalid codes also do not receive a guessed coefficient. The coefficient schedule itself is the statutory Annex 4 table; the Istat correspondence workbooks only bridge code classifications.
 
-The ATECO selector offers a limited set of broad activity groups and fills a reference profitability coefficient for those groups. It is not a complete code-by-code ATECO lookup. **The 2025 ATECO classification crosswalk and 2026 applicability have not been independently verified**; confirm the exact current code and coefficient in the applicable official table before relying on the result. Unlisted activities can use the manual coefficient field. The initial 67% remains an illustrative value until a group is selected.
+This is a static local snapshot, not a live Istat or government lookup service. Confirm the code describes your actual activity and verify coefficients for mixed activities, reclassifications, or unresolved codes.
 
-The 5% substitute-tax option is conditional on statutory requirements and must not be selected unless eligible. The calculator does not determine eligibility for the regime, apply all entry/exit thresholds, model advances or withholding, or replace a commercialista's advice.
+## Legal and rate limitations
+
+The app's prominent notice correctly distinguishes the coefficient lookup from INPS contribution presets. **2026 INPS contribution rates have not been independently verified for this release.** Prefilled contribution rates and minimum-base examples are 2025 references, editable by the user, and not represented as verified 2026 values. Rates depend on scheme and personal circumstances; statutory floors, ceilings, reductions and eligibility may require additional treatment.
+
+The calculator does not determine forfettario eligibility, tax advances, VAT, withholding, actual expenses, special contributions, late payments or individual legal circumstances. The current text of Law 190/2014 has an €85,000 access threshold and an €100,000 same-year exit rule; confirm application to the relevant tax year and situation. All outputs are estimates, not tax advice or a filing calculation.
 
 ## Official references
 
-- [Law 190/2014, official Gazzetta Ufficiale publication](https://www.gazzettaufficiale.it/eli/id/2014/12/29/14G00203/sg) — Article 1, including paragraphs 64–65 and 77 on forfettario income, substitute tax and qualifying contribution reductions.
+- [Normattiva — Law 190/2014, current text](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2014-12-23;190!vig=) — Article 1, including sections 54, 64–65 and 71.
+- [Gazzetta Ufficiale — Law 190/2014, Annex 4](https://www.gazzettaufficiale.it/eli/id/2014/12/29/14G00203/sg) — statutory profitability-coefficient schedule expressed in ATECO 2007 categories.
 - [Agenzia delle Entrate — Forfettario regime](https://www.agenziaentrate.gov.it/portale/regime-forfetario) — official tax-agency information.
+- [Istat — ATECO 2025](https://www.istat.it/classificazione/ateco-2025/) — current activity classification.
+- [Istat — ATECO 2025 ↔ ATECO 2022 crosswalk, 2026 update](https://www.istat.it/wp-content/uploads/2026/07/Aggiornamento-2026-Tavola-raccordo-bidirezionale-ATECO-2025-ATECO-2022-italiano.xlsx) — code correspondence workbook updated 15 July 2026.
+- [Istat — ATECO 2022 ↔ ATECO 2007 crosswalk](https://www.istat.it/wp-content/uploads/2022/03/Corrispondenza-2022-vs-2007.xlsx) — code correspondence workbook for the Annex 4 classification.
 - [INPS circulars, messages and legislation](https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa.html) — consult the annual contribution circular for the applicable year and scheme.
-- [ISTAT — ATECO activity classification](https://www.istat.it/classificazione/classificazione-delle-attivita-economiche-ateco/) — official activity classification; confirm any coefficient separately.
-
-These source links are provided as starting points. Their current content and applicability to a user's circumstances have not been checked in this release.

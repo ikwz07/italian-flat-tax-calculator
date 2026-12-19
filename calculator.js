@@ -1,51 +1,41 @@
+import {
+  ATECO_2025_CODES,
+  ATECO_LOOKUP_SNAPSHOT,
+} from "./ateco-2025-data.js";
+
 export const REGIME_REVENUE_LIMIT = 85_000;
+export const REGIME_SAME_YEAR_EXIT_LIMIT = 100_000;
+export { ATECO_2025_CODES, ATECO_LOOKUP_SNAPSHOT };
 
-export const ATECO_PROFITABILITY_OPTIONS = Object.freeze([
-  {
-    codeGroup: "45-47",
-    label: "45–47 · Wholesale and retail trade",
-    coefficientPercent: 40,
-  },
-  {
-    codeGroup: "55-56",
-    label: "55–56 · Accommodation and food services",
-    coefficientPercent: 40,
-  },
-  {
-    codeGroup: "41-43",
-    label: "41–43 · Construction",
-    coefficientPercent: 86,
-  },
-  {
-    codeGroup: "58-63",
-    label: "58–63 · Information and communication",
-    coefficientPercent: 67,
-  },
-  {
-    codeGroup: "69-75",
-    label: "69–75 · Professional, scientific and technical activities",
-    coefficientPercent: 78,
-  },
-  {
-    codeGroup: "85",
-    label: "85 · Education",
-    coefficientPercent: 78,
-  },
-  {
-    codeGroup: "96",
-    label: "96 · Other personal services",
-    coefficientPercent: 67,
-  },
-  {
-    codeGroup: "manual",
-    label: "My code is not listed · enter coefficient manually",
-    coefficientPercent: null,
-  },
-]);
+const atecoCodesByCode = new Map(
+  ATECO_2025_CODES.map((entry) => [entry.code, entry]),
+);
 
-export function getAtecoCoefficient(codeGroup) {
-  return ATECO_PROFITABILITY_OPTIONS.find((option) => option.codeGroup === codeGroup)
-    ?.coefficientPercent ?? null;
+export function normalizeAtecoCode(value) {
+  const digits = String(value ?? "").trim().replace(/[.\s]/g, "");
+  if (!/^\d{6}$/.test(digits)) return null;
+  return `${digits.slice(0, 2)}.${digits.slice(2, 4)}.${digits.slice(4, 6)}`;
+}
+
+export function lookupAtecoCode(value) {
+  const input = String(value ?? "").trim();
+  if (!input) return { status: "empty" };
+
+  const code = normalizeAtecoCode(input);
+  if (!code) {
+    const digits = input.replace(/[.\s]/g, "");
+    return {
+      status: /^\d{0,5}$/.test(digits) ? "incomplete" : "invalid",
+      input,
+    };
+  }
+
+  return atecoCodesByCode.get(code) ?? { status: "not-found", code };
+}
+
+export function getAtecoCoefficient(value) {
+  const lookup = lookupAtecoCode(value);
+  return lookup.status === "mapped" ? lookup.coefficientPercent : null;
 }
 
 export const CONTRIBUTION_PRESETS = Object.freeze({
@@ -98,27 +88,55 @@ export function calculateTax(input) {
   const reductionPercent = Number(input.reductionPercent);
   const deductibleContributionsPaid = Number(input.deductibleContributionsPaid);
 
-  if (!isValidNonNegative(revenue)) errors.revenue = "Enter annual revenue of zero or more.";
-  if (!Number.isFinite(coefficientPercent) || coefficientPercent < 0 || coefficientPercent > 100) {
+  if (String(input.revenue ?? "").trim() === "" || !isValidNonNegative(revenue)) {
+    errors.revenue = "Enter annual revenue of zero or more.";
+  }
+  if (
+    String(input.coefficientPercent ?? "").trim() === ""
+    || !Number.isFinite(coefficientPercent)
+    || coefficientPercent < 0
+    || coefficientPercent > 100
+  ) {
     errors.coefficientPercent = "Enter a coefficient between 0% and 100%.";
   }
-  if (!Number.isFinite(taxRatePercent) || taxRatePercent < 0 || taxRatePercent > 100) {
+  if (
+    String(input.taxRatePercent ?? "").trim() === ""
+    || !Number.isFinite(taxRatePercent)
+    || taxRatePercent < 0
+    || taxRatePercent > 100
+  ) {
     errors.taxRatePercent = "Enter a tax rate between 0% and 100%.";
   }
-  if (!Number.isFinite(contributionRatePercent) || contributionRatePercent < 0 || contributionRatePercent > 100) {
+  if (
+    String(input.contributionRatePercent ?? "").trim() === ""
+    || !Number.isFinite(contributionRatePercent)
+    || contributionRatePercent < 0
+    || contributionRatePercent > 100
+  ) {
     errors.contributionRatePercent = "Enter a contribution rate between 0% and 100%.";
   }
-  if (!isValidNonNegative(minimumBase)) errors.minimumBase = "Enter a minimum base of zero or more.";
+  if (
+    String(input.minimumBase ?? "").trim() === ""
+    || !isValidNonNegative(minimumBase)
+  ) errors.minimumBase = "Enter a minimum base of zero or more.";
   if (maximumBase !== null && !isValidNonNegative(maximumBase)) {
     errors.maximumBase = "Enter a maximum base of zero or more, or leave it blank.";
   }
   if (maximumBase !== null && isValidNonNegative(minimumBase) && maximumBase < minimumBase) {
     errors.maximumBase = "Maximum base cannot be lower than the minimum base.";
   }
-  if (!Number.isFinite(reductionPercent) || reductionPercent < 0 || reductionPercent > 100) {
+  if (
+    String(input.reductionPercent ?? "").trim() === ""
+    || !Number.isFinite(reductionPercent)
+    || reductionPercent < 0
+    || reductionPercent > 100
+  ) {
     errors.reductionPercent = "Enter a reduction between 0% and 100%.";
   }
-  if (!isValidNonNegative(deductibleContributionsPaid)) {
+  if (
+    String(input.deductibleContributionsPaid ?? "").trim() === ""
+    || !isValidNonNegative(deductibleContributionsPaid)
+  ) {
     errors.deductibleContributionsPaid = "Enter deductible contributions of zero or more.";
   }
 
@@ -126,9 +144,13 @@ export function calculateTax(input) {
 
   const businessIncome = revenue * coefficientPercent / 100;
   const isSchemeActive = Boolean(input.schemeActive);
+  const contributionBaseWasFloored = isSchemeActive && businessIncome < minimumBase;
   const uncappedContributionBase = isSchemeActive
     ? Math.max(businessIncome, minimumBase)
     : 0;
+  const contributionBaseWasCapped = isSchemeActive
+    && maximumBase !== null
+    && uncappedContributionBase > maximumBase;
   const contributionBase = isSchemeActive && maximumBase !== null
     ? Math.min(uncappedContributionBase, maximumBase)
     : uncappedContributionBase;
@@ -143,6 +165,10 @@ export function calculateTax(input) {
     revenue,
     businessIncome,
     contributionBase,
+    contributionBaseWasFloored,
+    contributionBaseWasCapped,
+    contributionRatePercent,
+    reductionPercent,
     socialContributions,
     taxableBase,
     deductibleContributionsPaid,
@@ -151,5 +177,50 @@ export function calculateTax(input) {
     takeHomePercent: revenue > 0 ? takeHome / revenue * 100 : 0,
     totalOutflow: socialContributions + substituteTax,
     exceedsRegimeRevenueLimit: revenue > REGIME_REVENUE_LIMIT,
+    exceedsSameYearExitLimit: revenue > REGIME_SAME_YEAR_EXIT_LIMIT,
+  };
+}
+
+export function explainCalculation(result, input) {
+  if (!result.valid) return null;
+
+  const coefficientPercent = Number(input.coefficientPercent);
+  const taxRatePercent = Number(input.taxRatePercent);
+  return {
+    businessIncome: {
+      revenue: result.revenue,
+      coefficientPercent,
+      amount: result.businessIncome,
+      meaning: "Forfettario deemed business income; actual business expenses are not subtracted.",
+    },
+    contributions: {
+      base: result.contributionBase,
+      ratePercent: result.contributionRatePercent,
+      reductionPercent: result.reductionPercent,
+      amount: result.socialContributions,
+      baseWasFloored: result.contributionBaseWasFloored,
+      baseWasCapped: result.contributionBaseWasCapped,
+      schemeActive: Boolean(input.schemeActive),
+      meaning: "Estimated pension contributions using the selected scheme and the configured rate, floor, cap and reduction.",
+    },
+    taxableBase: {
+      businessIncome: result.businessIncome,
+      deductibleContributionsPaid: result.deductibleContributionsPaid,
+      amount: result.taxableBase,
+      meaning: "Business income less eligible contributions actually paid this tax year, with a zero minimum.",
+    },
+    substituteTax: {
+      base: result.taxableBase,
+      ratePercent: taxRatePercent,
+      amount: result.substituteTax,
+      meaning: "Estimated substitute tax on the separate taxable base.",
+    },
+    takeHome: {
+      revenue: result.revenue,
+      contributions: result.socialContributions,
+      substituteTax: result.substituteTax,
+      amount: result.takeHome,
+      meaning: "Gross revenue less the estimated contributions and substitute tax shown here.",
+    },
   };
 }

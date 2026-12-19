@@ -1,9 +1,12 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import {
-  ATECO_PROFITABILITY_OPTIONS,
+  ATECO_2025_CODES,
   calculateTax,
+  explainCalculation,
   getAtecoCoefficient,
+  lookupAtecoCode,
+  normalizeAtecoCode,
 } from "../calculator.js";
 
 const baseInput = {
@@ -74,6 +77,7 @@ test("reports invalid values instead of calculating them", () => {
   assert.equal(result.valid, false);
   assert.ok(result.errors.coefficientPercent);
   assert.ok(result.errors.maximumBase);
+  assert.equal(calculateTax({ ...baseInput, coefficientPercent: "" }).valid, false);
 });
 
 test("flags revenue above the common threshold without hiding the estimate", () => {
@@ -83,14 +87,56 @@ test("flags revenue above the common threshold without hiding the estimate", () 
   assert.equal(result.exceedsRegimeRevenueLimit, true);
 });
 
-test("provides reference coefficients for listed ATECO groups and leaves unlisted codes manual", () => {
-  assert.equal(getAtecoCoefficient("45-47"), 40);
-  assert.equal(getAtecoCoefficient("41-43"), 86);
-  assert.equal(getAtecoCoefficient("69-75"), 78);
-  assert.equal(getAtecoCoefficient("manual"), null);
-  assert.equal(getAtecoCoefficient("unknown"), null);
-  assert.ok(ATECO_PROFITABILITY_OPTIONS.every((option) =>
-    option.coefficientPercent === null
-      || (option.coefficientPercent >= 0 && option.coefficientPercent <= 100)
+test("flags revenue above the same-year exit threshold", () => {
+  assert.equal(calculateTax({ ...baseInput, revenue: 100_000 }).exceedsSameYearExitLimit, false);
+  assert.equal(calculateTax({ ...baseInput, revenue: 100_001 }).exceedsSameYearExitLimit, true);
+});
+
+test("normalizes exact ATECO 2025 codes with or without separators", () => {
+  assert.equal(normalizeAtecoCode("411000"), "41.10.00");
+  assert.equal(normalizeAtecoCode("41.00.00"), "41.00.00");
+  assert.equal(normalizeAtecoCode(" 62 10 00 "), "62.10.00");
+  assert.equal(normalizeAtecoCode("41.00"), null);
+});
+
+test("returns statutory coefficients only for unambiguous exact code mappings", () => {
+  assert.equal(getAtecoCoefficient("41.00.00"), 86);
+  assert.equal(getAtecoCoefficient("62.10.00"), 67);
+  assert.equal(getAtecoCoefficient("47.11.01"), null);
+  assert.equal(getAtecoCoefficient("99.99.99"), null);
+  assert.equal(lookupAtecoCode("47.11.01").status, "needs-review");
+  assert.equal(lookupAtecoCode("99.99.99").status, "not-found");
+  assert.equal(lookupAtecoCode("62.10").status, "incomplete");
+  assert.equal(lookupAtecoCode("").status, "empty");
+});
+
+test("bundled codes have valid coefficient data only when mapping is complete", () => {
+  assert.equal(ATECO_2025_CODES.length, 1290);
+  const mapped = ATECO_2025_CODES.filter((entry) => entry.status === "mapped");
+  const needsReview = ATECO_2025_CODES.filter((entry) => entry.status === "needs-review");
+  assert.equal(mapped.length, 819);
+  assert.equal(needsReview.length, 471);
+  assert.ok(mapped.every((entry) =>
+    Number.isFinite(entry.coefficientPercent)
+      && entry.coefficientPercent >= 0
+      && entry.coefficientPercent <= 100
   ));
+  assert.ok(needsReview.every((entry) => entry.coefficientPercent === undefined));
+});
+
+test("explains the distinct contribution and substitute-tax bases and every output", () => {
+  const input = { ...baseInput, deductibleContributionsPaid: 100 };
+  const result = calculateTax(input);
+  const explanation = explainCalculation(result, input);
+
+  assert.equal(explanation.businessIncome.amount, 670);
+  assert.equal(explanation.contributions.base, 670);
+  assert.equal(explanation.taxableBase.amount, 570);
+  assert.equal(explanation.substituteTax.base, 570);
+  assert.equal(explanation.takeHome.amount, result.takeHome);
+  assert.ok(explanation.businessIncome.meaning);
+  assert.ok(explanation.contributions.meaning);
+  assert.ok(explanation.taxableBase.meaning);
+  assert.ok(explanation.substituteTax.meaning);
+  assert.ok(explanation.takeHome.meaning);
 });

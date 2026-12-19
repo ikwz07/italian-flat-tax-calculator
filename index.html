@@ -17,7 +17,7 @@
         <span class="brand-mark" aria-hidden="true">f.</span>
         <span>forfettario<span class="brand-period">.</span></span>
       </a>
-      <span class="topbar-note"><span class="live-dot"></span> Your live estimate</span>
+      <span class="topbar-note"><span class="live-dot"></span> Instant estimate · local calculation</span>
     </header>
 
     <main>
@@ -38,7 +38,7 @@
 
       <div class="notice" role="note">
         <span class="notice-icon" aria-hidden="true">i</span>
-        <p><strong>Planning estimate, not tax advice.</strong> 2026 contribution rates and some regime details have not been independently verified here. Review the reference assumptions below and edit them to match your case.</p>
+        <p><strong>Planning estimate, not tax advice.</strong> The code lookup uses official Istat 2026 crosswalks and Law 190/2014 Annex 4. 2026 INPS contribution presets are not verified; they remain editable 2025 reference values.</p>
         <a href="#sources">Sources &amp; assumptions <span aria-hidden="true">↗</span></a>
       </div>
 
@@ -64,22 +64,11 @@
 
           <div class="field-row">
             <div class="field-group">
-              <label for="ateco">ATECO code / activity group</label>
-              <div class="select-wrap">
-                <select id="ateco" name="ateco" aria-describedby="ateco-help">
-                  <option value="manual" selected>Choose an activity group</option>
-                  <option value="45-47">45–47 · Wholesale and retail trade</option>
-                  <option value="55-56">55–56 · Accommodation and food services</option>
-                  <option value="41-43">41–43 · Construction</option>
-                  <option value="58-63">58–63 · Information and communication</option>
-                  <option value="69-75">69–75 · Professional, scientific and technical activities</option>
-                  <option value="85">85 · Education</option>
-                  <option value="96">96 · Other personal services</option>
-                  <option value="manual">My code is not listed · enter coefficient manually</option>
-                </select>
-                <span class="select-chevron" aria-hidden="true">⌄</span>
-              </div>
-              <p class="field-help" id="ateco-help">Choose a listed activity group to fill its reference coefficient. Verify the exact code and current-year mapping before using it.</p>
+              <label for="ateco">ATECO 2025 code <span class="label-optional">6 DIGITS</span></label>
+              <input id="ateco" name="ateco" type="text" inputmode="numeric" list="ateco-codes" placeholder="e.g. 41.00.00" maxlength="8" autocomplete="off" spellcheck="false" aria-describedby="ateco-help ateco-lookup-status">
+              <datalist id="ateco-codes"></datalist>
+              <p class="field-help" id="ateco-help">Type or choose the full six-digit code. Autocomplete is a local Istat snapshot, not a live government-data connection.</p>
+              <p class="lookup-status" id="ateco-lookup-status" role="status" aria-live="polite">Start typing a code for an instant lookup, or enter the coefficient manually.</p>
             </div>
             <div class="field-group">
               <label for="coefficient">Profitability coefficient <span class="required-mark">*</span></label>
@@ -87,7 +76,7 @@
                 <input id="coefficient" name="coefficient" type="number" inputmode="decimal" min="0" max="100" step="0.1" value="67" required aria-describedby="coefficient-help">
                 <span class="field-suffix">%</span>
               </div>
-              <p class="field-help" id="coefficient-help">The share of revenue treated as business income. Auto-filled for listed groups; editable for manual correction.</p>
+              <p class="field-help" id="coefficient-help">Auto-filled only for an unambiguous exact-code match. Otherwise, verify and enter the coefficient manually.</p>
             </div>
           </div>
 
@@ -182,6 +171,7 @@
             </div>
             <p class="result-label">Estimated annual take-home</p>
             <p class="take-home-amount" id="take-home" aria-live="off">€ 0</p>
+            <p class="take-home-formula" id="take-home-formula">Gross revenue − social contributions − substitute tax.</p>
             <div class="take-home-sub">
               <span>of <strong id="revenue-summary">€ 0</strong> gross revenue</span>
               <span class="take-home-percent" id="take-home-percent">0%</span>
@@ -202,17 +192,29 @@
 
             <div class="breakdown-row">
               <div class="breakdown-icon-box income-icon" aria-hidden="true">↗</div>
-              <div class="breakdown-copy"><strong>Business income</strong><span>Revenue × coefficient</span></div>
+              <div class="breakdown-copy">
+                <strong>Business income</strong>
+                <span class="breakdown-formula" id="business-income-detail">Gross revenue × profitability coefficient.</span>
+                <span class="breakdown-meaning">Deemed income under the flat-rate method; actual business expenses are not deducted.</span>
+              </div>
               <span class="breakdown-value" id="business-income">€ 0</span>
             </div>
             <div class="breakdown-row">
               <div class="breakdown-icon-box contribution-icon" aria-hidden="true">◉</div>
-              <div class="breakdown-copy"><strong>Social contributions</strong><span id="contribution-detail">Scheme estimate</span></div>
+              <div class="breakdown-copy">
+                <strong>Social contributions</strong>
+                <span class="breakdown-formula" id="contribution-detail">Contribution base × scheme rate, less any reduction.</span>
+                <span class="breakdown-meaning" id="contribution-meaning">Estimated pension cost; confirm scheme-specific rules and rates.</span>
+              </div>
               <span class="breakdown-value" id="contributions">€ 0</span>
             </div>
             <div class="breakdown-row">
               <div class="breakdown-icon-box tax-icon" aria-hidden="true">％</div>
-              <div class="breakdown-copy"><strong>Substitute tax</strong><span id="tax-detail">Taxable base × tax rate</span></div>
+              <div class="breakdown-copy">
+                <strong>Substitute tax</strong>
+                <span class="breakdown-formula" id="tax-detail">Substitute-tax base × tax rate.</span>
+                <span class="breakdown-meaning">Income tax estimate after eligible contributions actually paid are deducted.</span>
+              </div>
               <span class="breakdown-value" id="substitute-tax">€ 0</span>
             </div>
 
@@ -221,7 +223,10 @@
               <p><strong>Your tax base is different from your contribution base.</strong> Contributions use business income (subject to any configured floor/cap). Substitute tax uses business income minus deductible contributions actually paid in the year.</p>
             </div>
             <div class="tax-base-line">
-              <span>Estimated substitute-tax base</span>
+              <div>
+                <span>Estimated substitute-tax base</span>
+                <small id="tax-base-detail">Business income less eligible contributions paid.</small>
+              </div>
               <strong id="tax-base">€ 0</strong>
             </div>
           </div>
@@ -246,35 +251,49 @@
       <section class="sources-section" id="sources">
         <div class="sources-heading">
           <div><span class="section-kicker">READ THE FINE PRINT</span><h2>Sources &amp; assumptions</h2></div>
-          <span class="source-year">RULES CHECK: 2026 NOT VERIFIED</span>
+          <span class="source-year">INPS PRESETS: 2025 REFERENCE</span>
         </div>
         <div class="sources-content">
           <div class="source-links">
-            <a href="https://www.gazzettaufficiale.it/eli/id/2014/12/29/14G00203/sg" target="_blank" rel="noreferrer">
+            <a href="https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2014-12-23;190!vig=" target="_blank" rel="noreferrer">
               <span class="source-link-icon">↗</span>
-              <span><strong>Law 190/2014, Article 1 and Annex 4</strong><small>Forfettario regime, taxable income, substitute tax, qualifying contribution reductions and profitability-coefficient groups.</small></span>
+              <span><strong>Normattiva — Law 190/2014, in force in 2026</strong><small>Current text of Article 1: sections 54, 64–65 and 71 cover access, coefficient-based income, tax rates and exit threshold.</small></span>
+            </a>
+            <a href="https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&amp;art.idGruppo=0&amp;art.flagTipoArticolo=4&amp;art.codiceRedazionale=14G00203&amp;art.idArticolo=1&amp;art.idSottoArticolo=1&amp;art.idSottoArticolo1=10&amp;art.dataPubblicazioneGazzetta=2014-12-29&amp;art.progressivo=0" target="_blank" rel="noreferrer">
+              <span class="source-link-icon">↗</span>
+              <span><strong>Gazzetta Ufficiale — Annex 4</strong><small>Official coefficient schedule, grouped by the legacy ATECO 2007 classification.</small></span>
             </a>
             <a href="https://www.agenziaentrate.gov.it/portale/regime-forfetario" target="_blank" rel="noreferrer">
               <span class="source-link-icon">↗</span>
               <span><strong>Agenzia delle Entrate</strong><small>Official tax-agency information about the forfettario regime.</small></span>
             </a>
+            <a href="https://www.istat.it/classificazione/ateco-2025/" target="_blank" rel="noreferrer">
+              <span class="source-link-icon">↗</span>
+              <span><strong>Istat — ATECO 2025, updated 2026</strong><small>Current classification and official correspondence tables used for the bundled code lookup.</small></span>
+            </a>
+            <a href="https://www.istat.it/wp-content/uploads/2026/07/Aggiornamento-2026-Tavola-raccordo-bidirezionale-ATECO-2025-ATECO-2022-italiano.xlsx" target="_blank" rel="noreferrer">
+              <span class="source-link-icon">↗</span>
+              <span><strong>Istat — ATECO 2025 ↔ ATECO 2022 crosswalk (2026)</strong><small>Official correspondence workbook, updated 15 July 2026; partial mappings are not auto-rated.</small></span>
+            </a>
+            <a href="https://www.istat.it/wp-content/uploads/2022/03/Corrispondenza-2022-vs-2007.xlsx" target="_blank" rel="noreferrer">
+              <span class="source-link-icon">↗</span>
+              <span><strong>Istat — ATECO 2022 ↔ ATECO 2007 crosswalk</strong><small>Official legacy-code correspondence used to reach the categories in Annex 4.</small></span>
+            </a>
             <a href="https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa.html" target="_blank" rel="noreferrer">
               <span class="source-link-icon">↗</span>
-              <span><strong>INPS circulars and guidance</strong><small>Check the circular for your scheme and tax year before relying on contribution rates.</small></span>
-            </a>
-            <a href="https://www.istat.it/classificazione/classificazione-delle-attivita-economiche-ateco/" target="_blank" rel="noreferrer">
-              <span class="source-link-icon">↗</span>
-              <span><strong>ISTAT ATECO classification</strong><small>Official activity classification. Confirm the coefficient associated with your activity.</small></span>
+              <span><strong>INPS circulars and guidance</strong><small>Confirm current-year contribution rates for your exact scheme and personal circumstances.</small></span>
             </a>
           </div>
           <div class="assumptions">
             <h3>What this estimate assumes</h3>
             <ul>
-              <li>Default contribution percentages and minimum-base examples are 2025 reference values; they are editable and are not represented as verified 2026 rates.</li>
               <li>Rates depend on scheme, pension coverage, age, status and other circumstances. Artisans' and merchants' minimum contributions and any ceilings can require additional scheme-specific treatment.</li>
               <li>The 5% substitute rate is not automatic: statutory startup conditions and timing rules must be met. Otherwise the standard 15% rate generally applies.</li>
-              <li>The dropdown covers only a limited set of broad activity groups, not every ATECO code. The calculator also does not determine regime eligibility, model tax advances, VAT, withholding, actual expenses, special contributions, late payments or other personal circumstances.</li>
-              <li>The EUR 85,000 revenue threshold and other access/exit rules can change. If your revenue is near or above a statutory limit, confirm the applicable year's rules with a qualified Italian tax professional.</li>
+              <li>The 2026 code lookup is instant and client-side using a bundled Istat snapshot, not a live government API. It covers 1,290 full codes: 819 map completely to one Annex 4 coefficient; 471 have partial official correspondences and require manual review.</li>
+              <li>The statutory coefficient schedule is Annex 4 to Law 190/2014, expressed in ATECO 2007 codes. Current ATECO 2025 codes are linked through Istat's 2026 ATECO 2025→2022 crosswalk and the ATECO 2022→2007 crosswalk. Confirm the code describes your actual activity.</li>
+              <li>Default contribution percentages and minimum-base examples are 2025 reference values; they are editable and are not verified as 2026 rates.</li>
+              <li>The lookup does not decide the legally correct activity code. For partial crosswalks, outdated codes, mixed activities or a mismatch with the real activity, the coefficient must be checked manually. The coefficient source is the statutory Annex 4 table; classification output is not tax advice.</li>
+              <li>The calculator does not model tax advances, VAT, withholding, actual expenses, special contributions, late payments or other personal circumstances. The current text generally refers to an €85,000 access threshold and a €100,000 same-year exit threshold; confirm how these apply to your tax year.</li>
             </ul>
           </div>
         </div>
