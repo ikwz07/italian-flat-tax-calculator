@@ -31,7 +31,9 @@ The contribution base and substitute-tax base are shown separately. Contribution
 
 The default 2025 examples are 26.07% for Gestione Separata without another mandatory pension scheme, 24% for Artigiani, 24.48% for Commercianti, and an €18,555 minimum income base for the latter two schemes. They do not model every status-specific rate, contribution ceiling, fixed amount, exemption, payment timing or eligibility condition. The user must verify and adjust them.
 
-The default profitability coefficient is 67% as an illustrative input. The calculator does not infer a coefficient from an ATECO code; users must confirm the applicable coefficient and ATECO classification for their activity and year. The 5% substitute-tax option is conditional on statutory requirements and must not be selected unless eligible. The calculator does not determine eligibility for the regime, apply all entry/exit thresholds, model advances or withholding, or replace a commercialista's advice.
+The ATECO selector offers a limited set of broad activity groups and fills a reference profitability coefficient for those groups. It is not a complete code-by-code ATECO lookup. **The 2025 ATECO classification crosswalk and 2026 applicability have not been independently verified**; confirm the exact current code and coefficient in the applicable official table before relying on the result. Unlisted activities can use the manual coefficient field. The initial 67% remains an illustrative value until a group is selected.
+
+The 5% substitute-tax option is conditional on statutory requirements and must not be selected unless eligible. The calculator does not determine eligibility for the regime, apply all entry/exit thresholds, model advances or withholding, or replace a commercialista's advice.
 
 ## Official references
 

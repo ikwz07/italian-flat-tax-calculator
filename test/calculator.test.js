@@ -1,6 +1,10 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { calculateTax } from "../calculator.js";
+import {
+  ATECO_PROFITABILITY_OPTIONS,
+  calculateTax,
+  getAtecoCoefficient,
+} from "../calculator.js";
 
 const baseInput = {
   revenue: 1_000,
@@ -77,4 +81,16 @@ test("flags revenue above the common threshold without hiding the estimate", () 
 
   assert.equal(result.valid, true);
   assert.equal(result.exceedsRegimeRevenueLimit, true);
+});
+
+test("provides reference coefficients for listed ATECO groups and leaves unlisted codes manual", () => {
+  assert.equal(getAtecoCoefficient("45-47"), 40);
+  assert.equal(getAtecoCoefficient("41-43"), 86);
+  assert.equal(getAtecoCoefficient("69-75"), 78);
+  assert.equal(getAtecoCoefficient("manual"), null);
+  assert.equal(getAtecoCoefficient("unknown"), null);
+  assert.ok(ATECO_PROFITABILITY_OPTIONS.every((option) =>
+    option.coefficientPercent === null
+      || (option.coefficientPercent >= 0 && option.coefficientPercent <= 100)
+  ));
 });

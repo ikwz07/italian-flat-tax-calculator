@@ -1,5 +1,53 @@
 export const REGIME_REVENUE_LIMIT = 85_000;
 
+export const ATECO_PROFITABILITY_OPTIONS = Object.freeze([
+  {
+    codeGroup: "45-47",
+    label: "45–47 · Wholesale and retail trade",
+    coefficientPercent: 40,
+  },
+  {
+    codeGroup: "55-56",
+    label: "55–56 · Accommodation and food services",
+    coefficientPercent: 40,
+  },
+  {
+    codeGroup: "41-43",
+    label: "41–43 · Construction",
+    coefficientPercent: 86,
+  },
+  {
+    codeGroup: "58-63",
+    label: "58–63 · Information and communication",
+    coefficientPercent: 67,
+  },
+  {
+    codeGroup: "69-75",
+    label: "69–75 · Professional, scientific and technical activities",
+    coefficientPercent: 78,
+  },
+  {
+    codeGroup: "85",
+    label: "85 · Education",
+    coefficientPercent: 78,
+  },
+  {
+    codeGroup: "96",
+    label: "96 · Other personal services",
+    coefficientPercent: 67,
+  },
+  {
+    codeGroup: "manual",
+    label: "My code is not listed · enter coefficient manually",
+    coefficientPercent: null,
+  },
+]);
+
+export function getAtecoCoefficient(codeGroup) {
+  return ATECO_PROFITABILITY_OPTIONS.find((option) => option.codeGroup === codeGroup)
+    ?.coefficientPercent ?? null;
+}
+
 export const CONTRIBUTION_PRESETS = Object.freeze({
   "gestione-separata": {
     ratePercent: 26.07,

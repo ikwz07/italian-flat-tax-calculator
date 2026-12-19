@@ -1,8 +1,13 @@
-import { calculateTax, CONTRIBUTION_PRESETS } from "./calculator.js";
+import {
+  calculateTax,
+  CONTRIBUTION_PRESETS,
+  getAtecoCoefficient,
+} from "./calculator.js";
 
 const form = document.querySelector("#calculator-form");
 const fields = {
   revenue: document.querySelector("#revenue"),
+  ateco: document.querySelector("#ateco"),
   coefficient: document.querySelector("#coefficient"),
   taxRate: document.querySelector("#tax-rate"),
   scheme: document.querySelector("#scheme"),
@@ -101,5 +106,10 @@ function applyPreset() {
 form.addEventListener("input", () => render(calculateTax(readInput())));
 form.addEventListener("change", () => render(calculateTax(readInput())));
 fields.scheme.addEventListener("change", applyPreset);
+fields.ateco.addEventListener("change", () => {
+  const coefficient = getAtecoCoefficient(fields.ateco.value);
+  if (coefficient !== null) fields.coefficient.value = coefficient;
+  render(calculateTax(readInput()));
+});
 
 render(calculateTax(readInput()));

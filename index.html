@@ -64,9 +64,22 @@
 
           <div class="field-row">
             <div class="field-group">
-              <label for="ateco">ATECO code <span class="label-optional">OPTIONAL</span></label>
-              <input id="ateco" name="ateco" type="text" inputmode="text" placeholder="e.g. 62.01.00" autocomplete="off">
-              <p class="field-help">For your reference. The code does not automatically determine your coefficient.</p>
+              <label for="ateco">ATECO code / activity group</label>
+              <div class="select-wrap">
+                <select id="ateco" name="ateco" aria-describedby="ateco-help">
+                  <option value="manual" selected>Choose an activity group</option>
+                  <option value="45-47">45–47 · Wholesale and retail trade</option>
+                  <option value="55-56">55–56 · Accommodation and food services</option>
+                  <option value="41-43">41–43 · Construction</option>
+                  <option value="58-63">58–63 · Information and communication</option>
+                  <option value="69-75">69–75 · Professional, scientific and technical activities</option>
+                  <option value="85">85 · Education</option>
+                  <option value="96">96 · Other personal services</option>
+                  <option value="manual">My code is not listed · enter coefficient manually</option>
+                </select>
+                <span class="select-chevron" aria-hidden="true">⌄</span>
+              </div>
+              <p class="field-help" id="ateco-help">Choose a listed activity group to fill its reference coefficient. Verify the exact code and current-year mapping before using it.</p>
             </div>
             <div class="field-group">
               <label for="coefficient">Profitability coefficient <span class="required-mark">*</span></label>
@@ -74,7 +87,7 @@
                 <input id="coefficient" name="coefficient" type="number" inputmode="decimal" min="0" max="100" step="0.1" value="67" required aria-describedby="coefficient-help">
                 <span class="field-suffix">%</span>
               </div>
-              <p class="field-help" id="coefficient-help">The share of revenue treated as business income for this activity.</p>
+              <p class="field-help" id="coefficient-help">The share of revenue treated as business income. Auto-filled for listed groups; editable for manual correction.</p>
             </div>
           </div>
 
@@ -239,7 +252,7 @@
           <div class="source-links">
             <a href="https://www.gazzettaufficiale.it/eli/id/2014/12/29/14G00203/sg" target="_blank" rel="noreferrer">
               <span class="source-link-icon">↗</span>
-              <span><strong>Law 190/2014, Article 1</strong><small>Forfettario regime, taxable income and substitute tax provisions (including paragraphs 64–65 and 77).</small></span>
+              <span><strong>Law 190/2014, Article 1 and Annex 4</strong><small>Forfettario regime, taxable income, substitute tax, qualifying contribution reductions and profitability-coefficient groups.</small></span>
             </a>
             <a href="https://www.agenziaentrate.gov.it/portale/regime-forfetario" target="_blank" rel="noreferrer">
               <span class="source-link-icon">↗</span>
@@ -260,7 +273,7 @@
               <li>Default contribution percentages and minimum-base examples are 2025 reference values; they are editable and are not represented as verified 2026 rates.</li>
               <li>Rates depend on scheme, pension coverage, age, status and other circumstances. Artisans' and merchants' minimum contributions and any ceilings can require additional scheme-specific treatment.</li>
               <li>The 5% substitute rate is not automatic: statutory startup conditions and timing rules must be met. Otherwise the standard 15% rate generally applies.</li>
-              <li>The calculator does not determine eligibility, identify coefficients from an ATECO code, model tax advances, VAT, withholding, actual expenses, special contributions, late payments or other personal circumstances.</li>
+              <li>The dropdown covers only a limited set of broad activity groups, not every ATECO code. The calculator also does not determine regime eligibility, model tax advances, VAT, withholding, actual expenses, special contributions, late payments or other personal circumstances.</li>
               <li>The EUR 85,000 revenue threshold and other access/exit rules can change. If your revenue is near or above a statutory limit, confirm the applicable year's rules with a qualified Italian tax professional.</li>
             </ul>
           </div>
