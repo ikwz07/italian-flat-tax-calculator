@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f7fb">
+    <meta name="description" content="Estimate Italian forfettario income, pension contributions and substitute tax with transparent assumptions.">
+    <title>Forfettario — Italian tax, made clear</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Forfettario home">
+        <span class="brand-mark" aria-hidden="true">f.</span>
+        <span>forfettario<span class="brand-period">.</span></span>
+      </a>
+      <span class="topbar-note"><span class="live-dot"></span> Your live estimate</span>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> THE FREELANCER'S TAX COMPANION</div>
+          <h1>Italian tax,<br><span>made clear.</span></h1>
+          <p>Understand what you keep, what you owe, and how every number is calculated under the forfettario regime.</p>
+        </div>
+        <div class="hero-stamp" aria-hidden="true">
+          <span class="stamp-top">A clearer</span>
+          <span class="stamp-main">bottom<br>line<span class="stamp-star">✳</span></span>
+          <span class="stamp-bottom">BUILT FOR INDEPENDENTS</span>
+        </div>
+        <div class="hero-orb orb-one"></div>
+        <div class="hero-orb orb-two"></div>
+      </section>
+
+      <div class="notice" role="note">
+        <span class="notice-icon" aria-hidden="true">i</span>
+        <p><strong>Planning estimate, not tax advice.</strong> 2026 contribution rates and some regime details have not been independently verified here. Review the reference assumptions below and edit them to match your case.</p>
+        <a href="#sources">Sources &amp; assumptions <span aria-hidden="true">↗</span></a>
+      </div>
+
+      <section class="workspace" aria-label="Tax calculator">
+        <form class="card inputs-card" id="calculator-form" novalidate>
+          <div class="card-heading">
+            <div>
+              <span class="step-tag">YOUR DETAILS <span>01 / 02</span></span>
+              <h2>Set up your estimate</h2>
+            </div>
+            <span class="heading-spark" aria-hidden="true">✳</span>
+          </div>
+
+          <div class="field-group">
+            <label for="revenue">Annual gross revenue <span class="required-mark">*</span></label>
+            <div class="money-field">
+              <span class="field-prefix" aria-hidden="true">€</span>
+              <input id="revenue" name="revenue" type="number" inputmode="decimal" min="0" step="100" value="48000" required aria-describedby="revenue-help">
+              <span class="field-suffix">EUR / year</span>
+            </div>
+            <p class="field-help" id="revenue-help">Your total business revenue before expenses and taxes.</p>
+          </div>
+
+          <div class="field-row">
+            <div class="field-group">
+              <label for="ateco">ATECO code <span class="label-optional">OPTIONAL</span></label>
+              <input id="ateco" name="ateco" type="text" inputmode="text" placeholder="e.g. 62.01.00" autocomplete="off">
+              <p class="field-help">For your reference. The code does not automatically determine your coefficient.</p>
+            </div>
+            <div class="field-group">
+              <label for="coefficient">Profitability coefficient <span class="required-mark">*</span></label>
+              <div class="percent-field">
+                <input id="coefficient" name="coefficient" type="number" inputmode="decimal" min="0" max="100" step="0.1" value="67" required aria-describedby="coefficient-help">
+                <span class="field-suffix">%</span>
+              </div>
+              <p class="field-help" id="coefficient-help">The share of revenue treated as business income for this activity.</p>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label for="tax-rate">Substitute tax rate <span class="required-mark">*</span></label>
+            <div class="select-wrap">
+              <select id="tax-rate" name="taxRate">
+                <option value="15">15% — standard rate</option>
+                <option value="5">5% — if startup eligibility applies</option>
+              </select>
+              <span class="select-chevron" aria-hidden="true">⌄</span>
+            </div>
+            <p class="field-help">The 5% rate is conditional and generally applies for the first five tax periods when statutory requirements are met.</p>
+          </div>
+
+          <div class="divider"><span>PENSION &amp; CONTRIBUTIONS</span></div>
+
+          <div class="field-group">
+            <label for="scheme">Contribution scheme</label>
+            <div class="select-wrap">
+              <select id="scheme" name="scheme">
+                <option value="gestione-separata">INPS — Gestione Separata</option>
+                <option value="artigiani">INPS — Artigiani</option>
+                <option value="commercianti">INPS — Commercianti</option>
+                <option value="custom">Other / enter your own rate</option>
+              </select>
+              <span class="select-chevron" aria-hidden="true">⌄</span>
+            </div>
+            <p class="field-help">Select the scheme you actually pay into. Defaults below are editable reference values, not verified 2026 rates.</p>
+          </div>
+
+          <div class="field-row field-row-three">
+            <div class="field-group">
+              <label for="contribution-rate">Contribution rate</label>
+              <div class="percent-field">
+                <input id="contribution-rate" name="contributionRate" type="number" inputmode="decimal" min="0" max="100" step="0.01" value="26.07" aria-describedby="contribution-rate-help">
+                <span class="field-suffix">%</span>
+              </div>
+              <p class="field-help" id="contribution-rate-help">2025 reference for Gestione Separata, without another mandatory pension scheme.</p>
+            </div>
+            <div class="field-group">
+              <label for="minimum-base">Minimum income base</label>
+              <div class="money-field compact-money">
+                <span class="field-prefix" aria-hidden="true">€</span>
+                <input id="minimum-base" name="minimumBase" type="number" inputmode="decimal" min="0" step="100" value="0" aria-describedby="minimum-help">
+              </div>
+              <p class="field-help" id="minimum-help">2025 reference: no minimum base for Gestione Separata.</p>
+            </div>
+            <div class="field-group">
+              <label for="maximum-base">Maximum base <span class="label-optional">OPTIONAL</span></label>
+              <div class="money-field compact-money">
+                <span class="field-prefix" aria-hidden="true">€</span>
+                <input id="maximum-base" name="maximumBase" type="number" inputmode="decimal" min="0" step="100" placeholder="No cap">
+              </div>
+              <p class="field-help">Leave blank if no cap applies or you are unsure.</p>
+            </div>
+          </div>
+
+          <div class="field-row">
+            <div class="field-group">
+              <label for="reduction">Contribution reduction</label>
+              <div class="percent-field">
+                <input id="reduction" name="reduction" type="number" inputmode="decimal" min="0" max="100" step="1" value="0" aria-describedby="reduction-help">
+                <span class="field-suffix">%</span>
+              </div>
+              <p class="field-help" id="reduction-help">For example, eligible artisans and merchants may request a 35% reduction. Confirm eligibility and effects first.</p>
+            </div>
+            <div class="field-group">
+              <label for="deductible-paid">Contributions paid this year</label>
+              <div class="money-field">
+                <span class="field-prefix" aria-hidden="true">€</span>
+                <input id="deductible-paid" name="deductiblePaid" type="number" inputmode="decimal" min="0" step="100" value="0" aria-describedby="deductible-help">
+              </div>
+              <p class="field-help" id="deductible-help">Enter contributions actually paid that are deductible for substitute-tax purposes. Estimated contributions are not automatically deducted.</p>
+            </div>
+          </div>
+
+          <label class="check-row" for="scheme-active">
+            <input id="scheme-active" name="schemeActive" type="checkbox" checked>
+            <span class="fake-check" aria-hidden="true"></span>
+            <span>I am subject to this contribution scheme for the year</span>
+          </label>
+
+          <div class="validation-message" id="validation-message" role="alert" aria-live="polite"></div>
+        </form>
+
+        <section class="results-column" aria-label="Your estimated results" aria-live="polite">
+          <div class="result-card">
+            <div class="result-topline">
+              <span class="step-tag light-tag">YOUR TAKE-HOME <span>02 / 02</span></span>
+              <span class="estimate-pill"><span></span> ESTIMATE</span>
+            </div>
+            <p class="result-label">Estimated annual take-home</p>
+            <p class="take-home-amount" id="take-home" aria-live="off">€ 0</p>
+            <div class="take-home-sub">
+              <span>of <strong id="revenue-summary">€ 0</strong> gross revenue</span>
+              <span class="take-home-percent" id="take-home-percent">0%</span>
+            </div>
+            <div class="progress-track" aria-hidden="true"><div class="progress-fill" id="progress-fill"></div></div>
+            <div class="progress-labels"><span>Estimated take-home</span><span id="outflow-summary">€ 0 taxes + contributions</span></div>
+            <div class="regime-warning" id="regime-warning" hidden></div>
+          </div>
+
+          <div class="breakdown-card">
+            <div class="breakdown-heading">
+              <div>
+                <span class="section-kicker">THE BREAKDOWN</span>
+                <h2>Where it goes</h2>
+              </div>
+              <span class="breakdown-icon" aria-hidden="true">↘</span>
+            </div>
+
+            <div class="breakdown-row">
+              <div class="breakdown-icon-box income-icon" aria-hidden="true">↗</div>
+              <div class="breakdown-copy"><strong>Business income</strong><span>Revenue × coefficient</span></div>
+              <span class="breakdown-value" id="business-income">€ 0</span>
+            </div>
+            <div class="breakdown-row">
+              <div class="breakdown-icon-box contribution-icon" aria-hidden="true">◉</div>
+              <div class="breakdown-copy"><strong>Social contributions</strong><span id="contribution-detail">Scheme estimate</span></div>
+              <span class="breakdown-value" id="contributions">€ 0</span>
+            </div>
+            <div class="breakdown-row">
+              <div class="breakdown-icon-box tax-icon" aria-hidden="true">％</div>
+              <div class="breakdown-copy"><strong>Substitute tax</strong><span id="tax-detail">Taxable base × tax rate</span></div>
+              <span class="breakdown-value" id="substitute-tax">€ 0</span>
+            </div>
+
+            <div class="formula-note">
+              <span class="formula-spark" aria-hidden="true">✳</span>
+              <p><strong>Your tax base is different from your contribution base.</strong> Contributions use business income (subject to any configured floor/cap). Substitute tax uses business income minus deductible contributions actually paid in the year.</p>
+            </div>
+            <div class="tax-base-line">
+              <span>Estimated substitute-tax base</span>
+              <strong id="tax-base">€ 0</strong>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <section class="detail-grid" aria-label="Calculation details">
+        <article class="detail-card">
+          <span class="detail-number">01</span>
+          <div><h3>Income, simplified</h3><p>Under the forfettario method, a profitability coefficient estimates business income from gross revenue instead of deducting actual business expenses.</p></div>
+        </article>
+        <article class="detail-card">
+          <span class="detail-number">02</span>
+          <div><h3>Contributions, separate</h3><p>The pension estimate applies your entered rate to the estimated contribution base. Minimums, ceilings and reductions depend on your exact scheme and situation.</p></div>
+        </article>
+        <article class="detail-card">
+          <span class="detail-number">03</span>
+          <div><h3>Tax on the remainder</h3><p>The substitute-tax estimate subtracts eligible contributions actually paid in the year. It does not automatically treat this year's estimated contributions as already paid.</p></div>
+        </article>
+      </section>
+
+      <section class="sources-section" id="sources">
+        <div class="sources-heading">
+          <div><span class="section-kicker">READ THE FINE PRINT</span><h2>Sources &amp; assumptions</h2></div>
+          <span class="source-year">RULES CHECK: 2026 NOT VERIFIED</span>
+        </div>
+        <div class="sources-content">
+          <div class="source-links">
+            <a href="https://www.gazzettaufficiale.it/eli/id/2014/12/29/14G00203/sg" target="_blank" rel="noreferrer">
+              <span class="source-link-icon">↗</span>
+              <span><strong>Law 190/2014, Article 1</strong><small>Forfettario regime, taxable income and substitute tax provisions (including paragraphs 64–65 and 77).</small></span>
+            </a>
+            <a href="https://www.agenziaentrate.gov.it/portale/regime-forfetario" target="_blank" rel="noreferrer">
+              <span class="source-link-icon">↗</span>
+              <span><strong>Agenzia delle Entrate</strong><small>Official tax-agency information about the forfettario regime.</small></span>
+            </a>
+            <a href="https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa.html" target="_blank" rel="noreferrer">
+              <span class="source-link-icon">↗</span>
+              <span><strong>INPS circulars and guidance</strong><small>Check the circular for your scheme and tax year before relying on contribution rates.</small></span>
+            </a>
+            <a href="https://www.istat.it/classificazione/classificazione-delle-attivita-economiche-ateco/" target="_blank" rel="noreferrer">
+              <span class="source-link-icon">↗</span>
+              <span><strong>ISTAT ATECO classification</strong><small>Official activity classification. Confirm the coefficient associated with your activity.</small></span>
+            </a>
+          </div>
+          <div class="assumptions">
+            <h3>What this estimate assumes</h3>
+            <ul>
+              <li>Default contribution percentages and minimum-base examples are 2025 reference values; they are editable and are not represented as verified 2026 rates.</li>
+              <li>Rates depend on scheme, pension coverage, age, status and other circumstances. Artisans' and merchants' minimum contributions and any ceilings can require additional scheme-specific treatment.</li>
+              <li>The 5% substitute rate is not automatic: statutory startup conditions and timing rules must be met. Otherwise the standard 15% rate generally applies.</li>
+              <li>The calculator does not determine eligibility, identify coefficients from an ATECO code, model tax advances, VAT, withholding, actual expenses, special contributions, late payments or other personal circumstances.</li>
+              <li>The EUR 85,000 revenue threshold and other access/exit rules can change. If your revenue is near or above a statutory limit, confirm the applicable year's rules with a qualified Italian tax professional.</li>
+            </ul>
+          </div>
+        </div>
+        <p class="last-note">This tool is for educational planning only. It is not a filing tool, legal opinion or substitute for advice from a commercialista.</p>
+      </section>
+    </main>
+
+    <footer><span class="brand footer-brand"><span class="brand-mark" aria-hidden="true">f.</span> forfettario<span class="brand-period">.</span></span><span>Made for clearer decisions. Always confirm your numbers.</span></footer>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
