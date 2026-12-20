@@ -5,6 +5,7 @@ import {
   calculateTax,
   explainCalculation,
   getAtecoCoefficient,
+  lookupAtecoActivityName,
   lookupAtecoCode,
   normalizeAtecoCode,
   searchAtecoCodes,
@@ -118,6 +119,15 @@ test("searches activities by English title or code prefix", () => {
   const byCode = searchAtecoCodes("41.00");
   assert.ok(byCode.some((entry) => entry.code === "41.00.00"));
   assert.equal(searchAtecoCodes("no matching activity").length, 0);
+});
+
+test("resolves a complete English activity title to its exact ATECO code", () => {
+  const result = lookupAtecoActivityName("  COMPUTER   PROGRAMMING ACTIVITIES ");
+  assert.equal(result.status, "matched");
+  assert.equal(result.entry.code, "62.10.00");
+  assert.equal(result.entry.coefficientPercent, 67);
+  assert.equal(lookupAtecoActivityName("computer programming").status, "not-found");
+  assert.equal(lookupAtecoActivityName("").status, "empty");
 });
 
 test("bundled codes have valid coefficient data only when mapping is complete", () => {

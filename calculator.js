@@ -47,6 +47,18 @@ export function searchAtecoCodes(value, limit = 30) {
   return matches.slice(0, limit);
 }
 
+export function lookupAtecoActivityName(value) {
+  const title = String(value ?? "").trim().replace(/\s+/g, " ").toLocaleLowerCase();
+  if (!title) return { status: "empty" };
+
+  const matches = ATECO_2025_CODES.filter((entry) =>
+    entry.descriptionEn.trim().replace(/\s+/g, " ").toLocaleLowerCase() === title
+  );
+  if (matches.length === 1) return { status: "matched", entry: matches[0] };
+  if (matches.length > 1) return { status: "ambiguous", matches };
+  return { status: "not-found" };
+}
+
 export function getAtecoCoefficient(value) {
   const lookup = lookupAtecoCode(value);
   return lookup.status === "mapped" ? lookup.coefficientPercent : null;

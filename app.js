@@ -3,6 +3,7 @@ import {
   calculateTax,
   CONTRIBUTION_PRESETS,
   explainCalculation,
+  lookupAtecoActivityName,
   lookupAtecoCode,
   searchAtecoCodes,
 } from "./calculator.js";
@@ -231,13 +232,24 @@ function moveAtecoOption(direction) {
 }
 
 function updateAtecoLookup() {
-  const lookup = lookupAtecoCode(fields.ateco.value);
+  let lookup = lookupAtecoCode(fields.ateco.value);
+  let selectedByActivityName = false;
+  if (lookup.status === "invalid" && /[a-z]/i.test(fields.ateco.value)) {
+    const activityMatch = lookupAtecoActivityName(fields.ateco.value);
+    if (activityMatch.status === "matched") {
+      fields.ateco.value = activityMatch.entry.code;
+      lookup = lookupAtecoCode(fields.ateco.value);
+      selectedByActivityName = true;
+      closeAtecoOptions();
+    }
+  }
   if (!atecoOptions.hidden) renderAtecoOptions();
   if (lookup.status === "mapped") {
     fields.coefficient.value = lookup.coefficientPercent;
     lastAutoCoefficient = lookup.coefficientPercent;
-    lookupStatus.textContent =
-      `${lookup.code} · ${lookup.descriptionEn}. Profitability coefficient: ${lookup.coefficientPercent}% from Law 190/2014 Annex 4. Code mapping: ${ATECO_LOOKUP_SNAPSHOT.correspondenceRelease}. English activity title: Istat ATECO 2025 bilingual classification.`;
+    lookupStatus.textContent = selectedByActivityName
+      ? `Exact activity title selected: ${lookup.descriptionEn} (${lookup.code}). Profitability coefficient ${lookup.coefficientPercent}% auto-filled from Law 190/2014 Annex 4.`
+      : `${lookup.code} · ${lookup.descriptionEn}. Profitability coefficient ${lookup.coefficientPercent}% auto-filled from Law 190/2014 Annex 4. Code mapping: ${ATECO_LOOKUP_SNAPSHOT.correspondenceRelease}.`;
   } else {
     if (
       lastAutoCoefficient !== null
@@ -253,7 +265,7 @@ function updateAtecoLookup() {
       lookupStatus.textContent = "Enter all six digits to check for an exact code match. The coefficient is not estimated from a partial code.";
     } else if (lookup.status === "needs-review") {
       lookupStatus.textContent =
-        `${lookup.code} · ${lookup.descriptionEn}. ${lookup.reason} No coefficient is auto-filled; verify the Annex 4 coefficient manually.`;
+        `${selectedByActivityName ? "Activity title matched" : lookup.code} · ${lookup.descriptionEn} (${lookup.code}). ${lookup.reason} No coefficient is auto-filled; verify the Annex 4 coefficient manually.`;
     } else if (lookup.status === "not-found") {
       lookupStatus.textContent = `${lookup.code} is not in this ATECO 2025 snapshot. Confirm the code and enter its coefficient manually.`;
     } else if (lookup.status === "invalid" && /[a-z]/i.test(fields.ateco.value)) {
