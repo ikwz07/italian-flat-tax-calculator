@@ -64,11 +64,13 @@
 
           <div class="field-row">
             <div class="field-group">
-              <label for="ateco">ATECO 2025 code <span class="label-optional">6 DIGITS</span></label>
-              <input id="ateco" name="ateco" type="text" inputmode="numeric" list="ateco-codes" placeholder="e.g. 41.00.00" maxlength="8" autocomplete="off" spellcheck="false" aria-describedby="ateco-help ateco-lookup-status">
-              <datalist id="ateco-codes"></datalist>
-              <p class="field-help" id="ateco-help">Type or choose the full six-digit code. Autocomplete is a local Istat snapshot, not a live government-data connection.</p>
-              <p class="lookup-status" id="ateco-lookup-status" role="status" aria-live="polite">Start typing a code for an instant lookup, or enter the coefficient manually.</p>
+              <label for="ateco">ATECO 2025 code or activity name <span class="label-optional">6 DIGITS</span></label>
+              <div class="ateco-picker">
+                <input id="ateco" name="ateco" type="text" inputmode="search" role="combobox" aria-autocomplete="list" aria-haspopup="listbox" aria-controls="ateco-options" aria-expanded="false" placeholder="Search in English or enter 41.00.00" maxlength="80" autocomplete="off" spellcheck="false" aria-describedby="ateco-help ateco-lookup-status">
+                <div id="ateco-options" class="ateco-options" role="listbox" aria-label="ATECO activities" hidden></div>
+              </div>
+              <p class="field-help" id="ateco-help">Search the English activity title or type its full six-digit code. Selecting a code fills its coefficient only when the official mapping is unambiguous.</p>
+              <p class="lookup-status" id="ateco-lookup-status" role="status" aria-live="polite">Search by English activity name or enter an ATECO code for an instant lookup.</p>
             </div>
             <div class="field-group">
               <label for="coefficient">Profitability coefficient <span class="required-mark">*</span></label>
@@ -181,6 +183,19 @@
             <div class="regime-warning" id="regime-warning" hidden></div>
           </div>
 
+          <div class="tax-summary-card" aria-label="Estimated substitute tax">
+            <div class="tax-summary-topline">
+              <span class="tax-summary-label">ESTIMATED SUBSTITUTE TAX</span>
+              <span class="tax-summary-badge">TAX ESTIMATE</span>
+            </div>
+            <p class="tax-summary-amount" id="substitute-tax-summary">€ 0</p>
+            <p class="tax-summary-formula" id="tax-summary-formula">Taxable base × substitute-tax rate.</p>
+            <div class="tax-summary-base">
+              <span>Taxable base</span>
+              <strong id="tax-summary-base">€ 0</strong>
+            </div>
+          </div>
+
           <div class="breakdown-card">
             <div class="breakdown-heading">
               <div>
@@ -208,7 +223,7 @@
               </div>
               <span class="breakdown-value" id="contributions">€ 0</span>
             </div>
-            <div class="breakdown-row">
+            <div class="breakdown-row tax-breakdown-row">
               <div class="breakdown-icon-box tax-icon" aria-hidden="true">％</div>
               <div class="breakdown-copy">
                 <strong>Substitute tax</strong>
@@ -271,6 +286,10 @@
               <span class="source-link-icon">↗</span>
               <span><strong>Istat — ATECO 2025, updated 2026</strong><small>Current classification and official correspondence tables used for the bundled code lookup.</small></span>
             </a>
+            <a href="https://www.istat.it/wp-content/uploads/2025/02/StrutturaATECO-2025-IT-EN-DE.xlsx" target="_blank" rel="noreferrer">
+              <span class="source-link-icon">↗</span>
+              <span><strong>Istat — ATECO 2025 multilingual structure</strong><small>Official Italian, English and German activity titles used in the code picker.</small></span>
+            </a>
             <a href="https://www.istat.it/wp-content/uploads/2026/07/Aggiornamento-2026-Tavola-raccordo-bidirezionale-ATECO-2025-ATECO-2022-italiano.xlsx" target="_blank" rel="noreferrer">
               <span class="source-link-icon">↗</span>
               <span><strong>Istat — ATECO 2025 ↔ ATECO 2022 crosswalk (2026)</strong><small>Official correspondence workbook, updated 15 July 2026; partial mappings are not auto-rated.</small></span>
@@ -289,7 +308,7 @@
             <ul>
               <li>Rates depend on scheme, pension coverage, age, status and other circumstances. Artisans' and merchants' minimum contributions and any ceilings can require additional scheme-specific treatment.</li>
               <li>The 5% substitute rate is not automatic: statutory startup conditions and timing rules must be met. Otherwise the standard 15% rate generally applies.</li>
-              <li>The 2026 code lookup is instant and client-side using a bundled Istat snapshot, not a live government API. It covers 1,290 full codes: 819 map completely to one Annex 4 coefficient; 471 have partial official correspondences and require manual review.</li>
+              <li>The 2026 code lookup is instant and client-side using a bundled Istat snapshot, not a live government API. English activity titles come from Istat's official ATECO 2025 Italian-English-German classification workbook; the coefficient is mapped separately from Law 190/2014 Annex 4. It covers 1,290 full codes: 819 map completely to one Annex 4 coefficient; 471 have partial official correspondences and require manual review.</li>
               <li>The statutory coefficient schedule is Annex 4 to Law 190/2014, expressed in ATECO 2007 codes. Current ATECO 2025 codes are linked through Istat's 2026 ATECO 2025→2022 crosswalk and the ATECO 2022→2007 crosswalk. Confirm the code describes your actual activity.</li>
               <li>Default contribution percentages and minimum-base examples are 2025 reference values; they are editable and are not verified as 2026 rates.</li>
               <li>The lookup does not decide the legally correct activity code. For partial crosswalks, outdated codes, mixed activities or a mismatch with the real activity, the coefficient must be checked manually. The coefficient source is the statutory Annex 4 table; classification output is not tax advice.</li>

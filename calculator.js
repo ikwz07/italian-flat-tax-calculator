@@ -33,6 +33,20 @@ export function lookupAtecoCode(value) {
   return atecoCodesByCode.get(code) ?? { status: "not-found", code };
 }
 
+export function searchAtecoCodes(value, limit = 30) {
+  const query = String(value ?? "").trim().toLocaleLowerCase();
+  const codeQuery = query.replace(/[.\s]/g, "");
+  const matches = query
+    ? ATECO_2025_CODES.filter((entry) =>
+      /^\d+$/.test(codeQuery)
+        ? entry.code.replace(/\./g, "").startsWith(codeQuery)
+        : entry.descriptionEn.toLocaleLowerCase().includes(query)
+          || entry.code.toLocaleLowerCase().includes(query)
+    )
+    : ATECO_2025_CODES;
+  return matches.slice(0, limit);
+}
+
 export function getAtecoCoefficient(value) {
   const lookup = lookupAtecoCode(value);
   return lookup.status === "mapped" ? lookup.coefficientPercent : null;

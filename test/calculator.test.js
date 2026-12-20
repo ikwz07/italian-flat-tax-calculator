@@ -7,6 +7,7 @@ import {
   getAtecoCoefficient,
   lookupAtecoCode,
   normalizeAtecoCode,
+  searchAtecoCodes,
 } from "../calculator.js";
 
 const baseInput = {
@@ -102,6 +103,7 @@ test("normalizes exact ATECO 2025 codes with or without separators", () => {
 test("returns statutory coefficients only for unambiguous exact code mappings", () => {
   assert.equal(getAtecoCoefficient("41.00.00"), 86);
   assert.equal(getAtecoCoefficient("62.10.00"), 67);
+  assert.equal(lookupAtecoCode("62.10.00").descriptionEn, "Computer programming activities");
   assert.equal(getAtecoCoefficient("47.11.01"), null);
   assert.equal(getAtecoCoefficient("99.99.99"), null);
   assert.equal(lookupAtecoCode("47.11.01").status, "needs-review");
@@ -110,12 +112,21 @@ test("returns statutory coefficients only for unambiguous exact code mappings", 
   assert.equal(lookupAtecoCode("").status, "empty");
 });
 
+test("searches activities by English title or code prefix", () => {
+  const byEnglishName = searchAtecoCodes("computer programming");
+  assert.ok(byEnglishName.some((entry) => entry.code === "62.10.00"));
+  const byCode = searchAtecoCodes("41.00");
+  assert.ok(byCode.some((entry) => entry.code === "41.00.00"));
+  assert.equal(searchAtecoCodes("no matching activity").length, 0);
+});
+
 test("bundled codes have valid coefficient data only when mapping is complete", () => {
   assert.equal(ATECO_2025_CODES.length, 1290);
   const mapped = ATECO_2025_CODES.filter((entry) => entry.status === "mapped");
   const needsReview = ATECO_2025_CODES.filter((entry) => entry.status === "needs-review");
   assert.equal(mapped.length, 819);
   assert.equal(needsReview.length, 471);
+  assert.ok(ATECO_2025_CODES.every((entry) => entry.descriptionEn?.trim()));
   assert.ok(mapped.every((entry) =>
     Number.isFinite(entry.coefficientPercent)
       && entry.coefficientPercent >= 0

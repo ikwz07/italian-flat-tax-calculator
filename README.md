@@ -27,11 +27,11 @@ The contribution base and substitute-tax base are distinct and shown separately.
 
 ## ATECO lookup and sources
 
-The calculator includes 1,290 full ATECO 2025 codes from the official Istat classification data. It automatically fills a coefficient only when the official correspondence chain is complete and unambiguous: current ATECO 2025 code → ATECO 2022 code → ATECO 2007 Annex 4 category under Law 190/2014. Istat's 2026 crosswalk update is dated 15 July 2026.
+The calculator includes 1,290 full ATECO 2025 codes and English activity titles from Istat's official Italian-English-German classification workbook. Search the code picker by the English title or enter the full code. Selecting or typing an exact code fills its profitability coefficient immediately, but only when the official correspondence chain is complete and unambiguous: current ATECO 2025 code → ATECO 2022 code → ATECO 2007 Annex 4 category under Law 190/2014. Istat's 2026 crosswalk update is dated 15 July 2026.
 
 In the bundled snapshot, 819 codes have a complete mapping to one Annex 4 coefficient. The other 471 have partial or otherwise unresolved official correspondences; the app withholds an automatic coefficient for these and requires manual verification. Unknown, incomplete, and invalid codes also do not receive a guessed coefficient. The coefficient schedule itself is the statutory Annex 4 table; the Istat correspondence workbooks only bridge code classifications.
 
-This is a static local snapshot, not a live Istat or government lookup service. Confirm the code describes your actual activity and verify coefficients for mixed activities, reclassifications, or unresolved codes.
+The picker uses Istat's English activity titles; the coefficient is a separate statutory mapping, not a translation or legal interpretation. This is a static local snapshot, not a live Istat or government lookup service. Confirm the code describes your actual activity and verify coefficients for mixed activities, reclassifications, or unresolved codes.
 
 ## Legal and rate limitations
 
@@ -45,6 +45,7 @@ The calculator does not determine forfettario eligibility, tax advances, VAT, wi
 - [Gazzetta Ufficiale — Law 190/2014, Annex 4](https://www.gazzettaufficiale.it/eli/id/2014/12/29/14G00203/sg) — statutory profitability-coefficient schedule expressed in ATECO 2007 categories.
 - [Agenzia delle Entrate — Forfettario regime](https://www.agenziaentrate.gov.it/portale/regime-forfetario) — official tax-agency information.
 - [Istat — ATECO 2025](https://www.istat.it/classificazione/ateco-2025/) — current activity classification.
+- [Istat — ATECO 2025 multilingual structure](https://www.istat.it/wp-content/uploads/2025/02/StrutturaATECO-2025-IT-EN-DE.xlsx) — official Italian, English and German activity titles.
 - [Istat — ATECO 2025 ↔ ATECO 2022 crosswalk, 2026 update](https://www.istat.it/wp-content/uploads/2026/07/Aggiornamento-2026-Tavola-raccordo-bidirezionale-ATECO-2025-ATECO-2022-italiano.xlsx) — code correspondence workbook updated 15 July 2026.
 - [Istat — ATECO 2022 ↔ ATECO 2007 crosswalk](https://www.istat.it/wp-content/uploads/2022/03/Corrispondenza-2022-vs-2007.xlsx) — code correspondence workbook for the Annex 4 classification.
 - [INPS circulars, messages and legislation](https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa.html) — consult the annual contribution circular for the applicable year and scheme.

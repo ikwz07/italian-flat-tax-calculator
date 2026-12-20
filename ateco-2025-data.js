@@ -20,7 +20,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Growing of cereals, other than rice, leguminous crops and oil seeds"
   },
   {
     "code": "01.12.00",
@@ -30,7 +31,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "01.12.00"
-    ]
+    ],
+    "descriptionEn": "Growing of rice"
   },
   {
     "code": "01.13.11",
@@ -43,7 +45,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Growing of vegetables and melons in open fields"
   },
   {
     "code": "01.13.12",
@@ -56,7 +59,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Growing of vegetables and melons in greenhouses as soil-less culture"
   },
   {
     "code": "01.13.13",
@@ -69,7 +73,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Growing of vegetables and melons in greenhouses, other than soil-less culture"
   },
   {
     "code": "01.13.20",
@@ -84,7 +89,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Growing of roots, including sugar beet"
   },
   {
     "code": "01.13.30",
@@ -97,7 +103,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Growing of tubers, including potatoes"
   },
   {
     "code": "01.14.00",
@@ -107,7 +114,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "01.14.00"
-    ]
+    ],
+    "descriptionEn": "Growing of sugar cane"
   },
   {
     "code": "01.15.00",
@@ -117,7 +125,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "01.15.00"
-    ]
+    ],
+    "descriptionEn": "Growing of tobacco"
   },
   {
     "code": "01.16.00",
@@ -127,7 +136,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "01.16.00"
-    ]
+    ],
+    "descriptionEn": "Growing of fibre crops"
   },
   {
     "code": "01.19.11",
@@ -137,7 +147,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "01.19.10"
-    ]
+    ],
+    "descriptionEn": "Growing of flowers in open fields"
   },
   {
     "code": "01.19.12",
@@ -149,7 +160,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Growing of flowers in greenhouses as soil-less culture"
   },
   {
     "code": "01.19.13",
@@ -161,7 +173,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Growing of flowers in greenhouses, other than soil-less culture"
   },
   {
     "code": "01.19.90",
@@ -171,7 +184,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "01.19.90"
-    ]
+    ],
+    "descriptionEn": "Growing of crops for fodder and of other non-perennial crops n.e.c."
   },
   {
     "code": "01.21.00",
@@ -181,7 +195,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "01.21.00"
-    ]
+    ],
+    "descriptionEn": "Growing of grapes"
   },
   {
     "code": "01.22.00",
@@ -191,7 +206,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "01.22.00"
-    ]
+    ],
+    "descriptionEn": "Growing of tropical and subtropical fruits"
   },
   {
     "code": "01.23.00",
@@ -201,7 +217,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "01.23.00"
-    ]
+    ],
+    "descriptionEn": "Growing of citrus fruits"
   },
   {
     "code": "01.24.00",
@@ -211,7 +228,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "01.24.00"
-    ]
+    ],
+    "descriptionEn": "Growing of pome fruits and stone fruits"
   },
   {
     "code": "01.25.00",
@@ -221,7 +239,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "01.25.00"
-    ]
+    ],
+    "descriptionEn": "Growing of other tree and bush fruits and nuts"
   },
   {
     "code": "01.26.00",
@@ -231,7 +250,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "01.26.00"
-    ]
+    ],
+    "descriptionEn": "Growing of oleaginous fruits"
   },
   {
     "code": "01.27.00",
@@ -241,7 +261,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "01.27.00"
-    ]
+    ],
+    "descriptionEn": "Growing of beverage crops"
   },
   {
     "code": "01.28.00",
@@ -251,7 +272,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "01.28.00"
-    ]
+    ],
+    "descriptionEn": "Growing of spices, aromatic, drug and pharmaceutical crops"
   },
   {
     "code": "01.29.00",
@@ -261,7 +283,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "01.29.00"
-    ]
+    ],
+    "descriptionEn": "Growing of other perennial crops"
   },
   {
     "code": "01.30.00",
@@ -271,7 +294,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "01.30.00"
-    ]
+    ],
+    "descriptionEn": "Plant propagation"
   },
   {
     "code": "01.41.00",
@@ -284,7 +308,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Raising of dairy cattle"
   },
   {
     "code": "01.42.00",
@@ -294,7 +319,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "01.42.00"
-    ]
+    ],
+    "descriptionEn": "Raising of other cattle and buffaloes"
   },
   {
     "code": "01.43.00",
@@ -304,7 +330,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "01.43.00"
-    ]
+    ],
+    "descriptionEn": "Raising of horses and other equines"
   },
   {
     "code": "01.44.00",
@@ -314,7 +341,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "01.44.00"
-    ]
+    ],
+    "descriptionEn": "Raising of camels and camelids"
   },
   {
     "code": "01.45.00",
@@ -324,7 +352,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "01.45.00"
-    ]
+    ],
+    "descriptionEn": "Raising of sheep and goats"
   },
   {
     "code": "01.46.00",
@@ -334,7 +363,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "01.46.00"
-    ]
+    ],
+    "descriptionEn": "Raising of swine and pigs"
   },
   {
     "code": "01.47.00",
@@ -348,7 +378,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Raising of poultry"
   },
   {
     "code": "01.48.10",
@@ -358,7 +389,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "01.49.10"
-    ]
+    ],
+    "descriptionEn": "Raising of rabbits"
   },
   {
     "code": "01.48.20",
@@ -368,7 +400,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "01.49.20"
-    ]
+    ],
+    "descriptionEn": "Raising of other fur animals"
   },
   {
     "code": "01.48.30",
@@ -378,7 +411,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "01.49.30"
-    ]
+    ],
+    "descriptionEn": "Bee-keeping"
   },
   {
     "code": "01.48.40",
@@ -388,7 +422,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "01.49.40"
-    ]
+    ],
+    "descriptionEn": "Sericulture"
   },
   {
     "code": "01.48.91",
@@ -398,7 +433,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "01.49.90"
-    ]
+    ],
+    "descriptionEn": "Raising of insects"
   },
   {
     "code": "01.48.99",
@@ -411,7 +447,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Raising of other various animals n.e.c."
   },
   {
     "code": "01.50.00",
@@ -421,7 +458,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "01.50.00"
-    ]
+    ],
+    "descriptionEn": "Mixed farming"
   },
   {
     "code": "01.61.10",
@@ -431,7 +469,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "01.61.00"
-    ]
+    ],
+    "descriptionEn": "Maintenance of land keeping it in good condition"
   },
   {
     "code": "01.61.91",
@@ -441,7 +480,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "01.61.00"
-    ]
+    ],
+    "descriptionEn": "Pesticides application"
   },
   {
     "code": "01.61.99",
@@ -451,7 +491,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "01.61.00"
-    ]
+    ],
+    "descriptionEn": "Other support activities for crop production n.e.c."
   },
   {
     "code": "01.62.01",
@@ -461,7 +502,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "01.62.01"
-    ]
+    ],
+    "descriptionEn": "Activities of farriers"
   },
   {
     "code": "01.62.09",
@@ -471,7 +513,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "01.62.09"
-    ]
+    ],
+    "descriptionEn": "Other support activities for animal production"
   },
   {
     "code": "01.63.10",
@@ -484,7 +527,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Post-harvest crop activities"
   },
   {
     "code": "01.63.20",
@@ -497,7 +541,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Seed processing for propagation"
   },
   {
     "code": "01.70.00",
@@ -507,7 +552,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "01.70.00"
-    ]
+    ],
+    "descriptionEn": "Hunting, trapping and related service activities"
   },
   {
     "code": "02.10.00",
@@ -517,7 +563,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "02.10.00"
-    ]
+    ],
+    "descriptionEn": "Silviculture and other forestry activities"
   },
   {
     "code": "02.20.00",
@@ -527,7 +574,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "02.20.00"
-    ]
+    ],
+    "descriptionEn": "Logging"
   },
   {
     "code": "02.30.00",
@@ -537,7 +585,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "02.30.00"
-    ]
+    ],
+    "descriptionEn": "Gathering of wild growing non-wood products"
   },
   {
     "code": "02.40.00",
@@ -547,7 +596,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "02.40.00"
-    ]
+    ],
+    "descriptionEn": "Support services to forestry"
   },
   {
     "code": "03.11.00",
@@ -557,7 +607,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "03.11.00"
-    ]
+    ],
+    "descriptionEn": "Marine fishing"
   },
   {
     "code": "03.12.00",
@@ -567,7 +618,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "03.12.00"
-    ]
+    ],
+    "descriptionEn": "Freshwater fishing"
   },
   {
     "code": "03.21.01",
@@ -577,7 +629,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "03.21.00"
-    ]
+    ],
+    "descriptionEn": "Marine algae cultivation"
   },
   {
     "code": "03.21.09",
@@ -587,7 +640,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "03.21.00"
-    ]
+    ],
+    "descriptionEn": "Other activities of marine aquaculture"
   },
   {
     "code": "03.22.01",
@@ -597,7 +651,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "03.22.00"
-    ]
+    ],
+    "descriptionEn": "Freshwater algae cultivation"
   },
   {
     "code": "03.22.09",
@@ -607,7 +662,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "03.22.00"
-    ]
+    ],
+    "descriptionEn": "Other activities of freshwater aquaculture"
   },
   {
     "code": "03.30.00",
@@ -623,7 +679,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Support activities for fishing and aquaculture"
   },
   {
     "code": "05.10.00",
@@ -633,7 +690,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "05.10.00"
-    ]
+    ],
+    "descriptionEn": "Mining of hard coal"
   },
   {
     "code": "05.20.00",
@@ -643,7 +701,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "05.20.00"
-    ]
+    ],
+    "descriptionEn": "Mining of lignite"
   },
   {
     "code": "06.10.00",
@@ -653,7 +712,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "06.10.00"
-    ]
+    ],
+    "descriptionEn": "Extraction of crude petroleum"
   },
   {
     "code": "06.20.00",
@@ -663,7 +723,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "06.20.00"
-    ]
+    ],
+    "descriptionEn": "Extraction of natural gas"
   },
   {
     "code": "07.10.00",
@@ -673,7 +734,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "07.10.00"
-    ]
+    ],
+    "descriptionEn": "Mining of iron ores"
   },
   {
     "code": "07.21.00",
@@ -683,7 +745,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "07.21.00"
-    ]
+    ],
+    "descriptionEn": "Mining of uranium and thorium ores"
   },
   {
     "code": "07.29.00",
@@ -693,7 +756,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "07.29.00"
-    ]
+    ],
+    "descriptionEn": "Mining of other non-ferrous metal ores"
   },
   {
     "code": "08.11.00",
@@ -703,7 +767,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "08.11.00"
-    ]
+    ],
+    "descriptionEn": "Quarrying of ornamental stone, limestone, gypsum, slate and other stone"
   },
   {
     "code": "08.12.00",
@@ -713,7 +778,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "08.12.00"
-    ]
+    ],
+    "descriptionEn": "Operation of gravel and sand pits and mining of clay and kaolin"
   },
   {
     "code": "08.91.00",
@@ -723,7 +789,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "08.91.00"
-    ]
+    ],
+    "descriptionEn": "Mining of chemical and fertiliser minerals"
   },
   {
     "code": "08.92.00",
@@ -733,7 +800,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "08.92.00"
-    ]
+    ],
+    "descriptionEn": "Extraction of peat"
   },
   {
     "code": "08.93.01",
@@ -743,7 +811,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "08.93.00"
-    ]
+    ],
+    "descriptionEn": "Extraction of salt from underground"
   },
   {
     "code": "08.93.02",
@@ -753,7 +822,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "08.93.00"
-    ]
+    ],
+    "descriptionEn": "Marine saliculture"
   },
   {
     "code": "08.93.03",
@@ -763,7 +833,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "08.93.00"
-    ]
+    ],
+    "descriptionEn": "Salt production by evaporation of other saline waters"
   },
   {
     "code": "08.99.01",
@@ -776,7 +847,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Mining and quarrying of asphalt and natural bitumen"
   },
   {
     "code": "08.99.09",
@@ -786,7 +858,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "08.99.09"
-    ]
+    ],
+    "descriptionEn": "Mining and quarrying of other minerals n.e.c."
   },
   {
     "code": "09.10.00",
@@ -796,7 +869,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "09.10.00"
-    ]
+    ],
+    "descriptionEn": "Support activities for petroleum and natural gas extraction"
   },
   {
     "code": "09.90.00",
@@ -809,7 +883,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Support activities for other mining and quarrying"
   },
   {
     "code": "10.11.00",
@@ -819,7 +894,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "10.11.00"
-    ]
+    ],
+    "descriptionEn": "Processing and preserving of meat, except of poultry meat"
   },
   {
     "code": "10.12.00",
@@ -829,7 +905,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "10.12.00"
-    ]
+    ],
+    "descriptionEn": "Processing and preserving of poultry meat"
   },
   {
     "code": "10.13.00",
@@ -839,7 +916,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "10.13.00"
-    ]
+    ],
+    "descriptionEn": "Production of meat and poultry meat products"
   },
   {
     "code": "10.20.01",
@@ -849,7 +927,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "10.20.00"
-    ]
+    ],
+    "descriptionEn": "Processing of seaweed"
   },
   {
     "code": "10.20.09",
@@ -859,7 +938,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "10.20.00"
-    ]
+    ],
+    "descriptionEn": "Other activities of processing and preserving of fish, crustaceans and molluscs"
   },
   {
     "code": "10.31.00",
@@ -869,7 +949,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "10.31.00"
-    ]
+    ],
+    "descriptionEn": "Processing and preserving of potatoes"
   },
   {
     "code": "10.32.00",
@@ -879,7 +960,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "10.32.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of fruit and vegetable juice"
   },
   {
     "code": "10.39.00",
@@ -889,7 +971,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "10.39.00"
-    ]
+    ],
+    "descriptionEn": "Other processing and preserving of fruit and vegetables"
   },
   {
     "code": "10.41.10",
@@ -899,7 +982,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "10.41.10"
-    ]
+    ],
+    "descriptionEn": "Manufacture of olive oil"
   },
   {
     "code": "10.41.20",
@@ -909,7 +993,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "10.41.20"
-    ]
+    ],
+    "descriptionEn": "Manufacture of vegetable oils, other than olive oil"
   },
   {
     "code": "10.41.30",
@@ -919,7 +1004,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "10.41.30"
-    ]
+    ],
+    "descriptionEn": "Manufacture of animal oils and fats"
   },
   {
     "code": "10.42.00",
@@ -929,7 +1015,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "10.42.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of margarine and similar edible fats"
   },
   {
     "code": "10.51.10",
@@ -939,7 +1026,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "10.51.10"
-    ]
+    ],
+    "descriptionEn": "Processing of liquid milk"
   },
   {
     "code": "10.51.20",
@@ -949,7 +1037,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "10.51.20"
-    ]
+    ],
+    "descriptionEn": "Manufacture of other dairy products"
   },
   {
     "code": "10.52.00",
@@ -959,7 +1048,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "10.52.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of ice cream and other edible ice"
   },
   {
     "code": "10.61.11",
@@ -969,7 +1059,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "10.61.10"
-    ]
+    ],
+    "descriptionEn": "Wheat milling"
   },
   {
     "code": "10.61.19",
@@ -982,7 +1073,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Grain milling, other that wheat milling"
   },
   {
     "code": "10.61.20",
@@ -992,7 +1084,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "10.61.30"
-    ]
+    ],
+    "descriptionEn": "Rice milling"
   },
   {
     "code": "10.61.90",
@@ -1005,7 +1098,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Manufacture of other grain mill products"
   },
   {
     "code": "10.62.00",
@@ -1018,7 +1112,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Manufacture of starches and starch products"
   },
   {
     "code": "10.71.10",
@@ -1031,7 +1126,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Manufacture of bread and similar products"
   },
   {
     "code": "10.71.20",
@@ -1044,7 +1140,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Manufacture of fresh pastry goods and cakes"
   },
   {
     "code": "10.72.00",
@@ -1057,7 +1154,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Manufacture of rusks, biscuits, preserved pastries and cakes"
   },
   {
     "code": "10.73.01",
@@ -1070,7 +1168,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Manufacture of fresh farinaceous products"
   },
   {
     "code": "10.73.02",
@@ -1083,7 +1182,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Manufacture of preserved farinaceous products"
   },
   {
     "code": "10.81.00",
@@ -1093,7 +1193,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "10.81.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of sugar"
   },
   {
     "code": "10.82.00",
@@ -1103,7 +1204,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "10.82.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of cocoa, chocolate and sugar confectionery"
   },
   {
     "code": "10.83.01",
@@ -1113,7 +1215,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "10.83.02"
-    ]
+    ],
+    "descriptionEn": "Processing of tea and other herb infusions"
   },
   {
     "code": "10.83.02",
@@ -1123,7 +1226,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "10.83.01"
-    ]
+    ],
+    "descriptionEn": "Processing of coffee"
   },
   {
     "code": "10.84.00",
@@ -1133,7 +1237,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "10.84.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of condiments and seasonings"
   },
   {
     "code": "10.85.01",
@@ -1143,7 +1248,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "10.85.01"
-    ]
+    ],
+    "descriptionEn": "Manufacture of prepared meat or poultry meals and dishes"
   },
   {
     "code": "10.85.02",
@@ -1153,7 +1259,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "10.85.02"
-    ]
+    ],
+    "descriptionEn": "Manufacture of prepared fish meals and dishes"
   },
   {
     "code": "10.85.03",
@@ -1163,7 +1270,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "10.85.03"
-    ]
+    ],
+    "descriptionEn": "Manufacture of prepared vegetable meals and dishes"
   },
   {
     "code": "10.85.04",
@@ -1173,7 +1281,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "10.85.04"
-    ]
+    ],
+    "descriptionEn": "Manufacture of frozen or otherwise preserved pizza"
   },
   {
     "code": "10.85.05",
@@ -1183,7 +1292,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "10.85.05"
-    ]
+    ],
+    "descriptionEn": "Manufacture of prepared pasta meals and dishes"
   },
   {
     "code": "10.85.09",
@@ -1193,7 +1303,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "10.85.09"
-    ]
+    ],
+    "descriptionEn": "Manufacture of other prepared meals and dishes"
   },
   {
     "code": "10.86.00",
@@ -1203,7 +1314,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "10.86.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of homogenised food preparations and dietetic food"
   },
   {
     "code": "10.89.01",
@@ -1213,7 +1325,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "10.89.09"
-    ]
+    ],
+    "descriptionEn": "Manufacture of food supplements"
   },
   {
     "code": "10.89.09",
@@ -1226,7 +1339,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Manufacture of other various food products n.e.c."
   },
   {
     "code": "10.91.00",
@@ -1236,7 +1350,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "10.91.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of prepared feeds for farm animals"
   },
   {
     "code": "10.92.00",
@@ -1246,7 +1361,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "10.92.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of prepared pet foods"
   },
   {
     "code": "11.01.00",
@@ -1256,7 +1372,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "11.01.00"
-    ]
+    ],
+    "descriptionEn": "Distilling, rectifying and blending of spirits"
   },
   {
     "code": "11.02.10",
@@ -1266,7 +1383,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "11.02.10"
-    ]
+    ],
+    "descriptionEn": "Manufacture of wine of fresh grapes, other than sparkling wine and other special wines"
   },
   {
     "code": "11.02.20",
@@ -1276,7 +1394,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "11.02.20"
-    ]
+    ],
+    "descriptionEn": "Manufacture of sparkling wine and other special wines"
   },
   {
     "code": "11.03.00",
@@ -1286,7 +1405,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "11.03.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of cider and other fermented fruit beverages"
   },
   {
     "code": "11.04.00",
@@ -1296,7 +1416,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "11.04.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of other non-distilled fermented beverages"
   },
   {
     "code": "11.05.00",
@@ -1306,7 +1427,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "11.05.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of beer"
   },
   {
     "code": "11.06.00",
@@ -1316,7 +1438,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "11.06.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of malt"
   },
   {
     "code": "11.07.01",
@@ -1329,7 +1452,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Manufacture of soft drinks"
   },
   {
     "code": "11.07.02",
@@ -1339,7 +1463,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "11.07.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of bottled waters"
   },
   {
     "code": "12.00.00",
@@ -1349,7 +1474,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "12.00.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of tobacco products"
   },
   {
     "code": "13.10.00",
@@ -1359,7 +1485,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "13.10.00"
-    ]
+    ],
+    "descriptionEn": "Preparation and spinning of textile fibres"
   },
   {
     "code": "13.20.00",
@@ -1369,7 +1496,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "13.20.00"
-    ]
+    ],
+    "descriptionEn": "Weaving of textiles"
   },
   {
     "code": "13.30.00",
@@ -1382,7 +1510,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Finishing of textiles"
   },
   {
     "code": "13.91.00",
@@ -1392,7 +1521,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "13.91.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of knitted and crocheted fabrics"
   },
   {
     "code": "13.92.10",
@@ -1402,7 +1532,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "13.92.10"
-    ]
+    ],
+    "descriptionEn": "Manufacture of made-up household textiles articles"
   },
   {
     "code": "13.92.20",
@@ -1415,7 +1546,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of made-up furnishing articles"
   },
   {
     "code": "13.93.00",
@@ -1425,7 +1557,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "13.93.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of carpets and rugs"
   },
   {
     "code": "13.94.00",
@@ -1435,7 +1568,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "13.94.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of cordage, rope, twine and netting"
   },
   {
     "code": "13.95.00",
@@ -1445,7 +1579,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "13.95.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of non-wovens and non-woven articles"
   },
   {
     "code": "13.96.00",
@@ -1460,7 +1595,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of other technical and industrial textiles"
   },
   {
     "code": "13.99.10",
@@ -1473,7 +1609,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of tulles, lace and embroidery"
   },
   {
     "code": "13.99.90",
@@ -1483,7 +1620,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "13.99.90"
-    ]
+    ],
+    "descriptionEn": "Manufacture of felt and other various textile articles n.e.c."
   },
   {
     "code": "14.10.10",
@@ -1493,7 +1631,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "14.31.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of knitted and crocheted hosiery"
   },
   {
     "code": "14.10.20",
@@ -1508,7 +1647,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of pullovers, cardigans and other knitted and crocheted articles"
   },
   {
     "code": "14.21.10",
@@ -1523,7 +1663,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Mass-manufacture of outerwear"
   },
   {
     "code": "14.21.20",
@@ -1533,7 +1674,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "14.13.20"
-    ]
+    ],
+    "descriptionEn": "Custom tailoring of outwear"
   },
   {
     "code": "14.22.00",
@@ -1546,7 +1688,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of underwear"
   },
   {
     "code": "14.23.00",
@@ -1556,7 +1699,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "14.12.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of workwear"
   },
   {
     "code": "14.24.00",
@@ -1569,7 +1713,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of leather clothes and fur apparel"
   },
   {
     "code": "14.29.00",
@@ -1583,7 +1728,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of other wearing apparel and accessories n.e.c."
   },
   {
     "code": "15.11.00",
@@ -1593,7 +1739,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "15.11.00"
-    ]
+    ],
+    "descriptionEn": "Tanning, dressing, dyeing of leather and fur"
   },
   {
     "code": "15.12.00",
@@ -1606,7 +1753,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of luggage, handbags, saddlery and harness of any material"
   },
   {
     "code": "15.20.10",
@@ -1621,7 +1769,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of footwear, other than leather parts of footwear"
   },
   {
     "code": "15.20.20",
@@ -1631,7 +1780,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "15.20.20"
-    ]
+    ],
+    "descriptionEn": "Manufacture of leather parts of footwear"
   },
   {
     "code": "16.11.00",
@@ -1641,7 +1791,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "16.10.00"
-    ]
+    ],
+    "descriptionEn": "Sawmilling and planing of wood"
   },
   {
     "code": "16.12.00",
@@ -1651,7 +1802,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "16.10.00"
-    ]
+    ],
+    "descriptionEn": "Processing and finishing of wood"
   },
   {
     "code": "16.21.00",
@@ -1661,7 +1813,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "16.21.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of veneer sheets and wood-based panels"
   },
   {
     "code": "16.22.00",
@@ -1671,7 +1824,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "16.22.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of assembled parquet floors"
   },
   {
     "code": "16.23.01",
@@ -1683,7 +1837,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of wooden stands and similar structures for conventions and trade shows"
   },
   {
     "code": "16.23.09",
@@ -1695,7 +1850,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of other builders' carpentry and joinery n.e.c."
   },
   {
     "code": "16.24.00",
@@ -1705,7 +1861,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "16.24.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of wooden containers"
   },
   {
     "code": "16.25.00",
@@ -1715,7 +1872,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "16.23.10"
-    ]
+    ],
+    "descriptionEn": "Manufacture of doors and windows of wood"
   },
   {
     "code": "16.26.00",
@@ -1725,7 +1883,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "16.29.19"
-    ]
+    ],
+    "descriptionEn": "Manufacture of solid fuels from vegetable biomass"
   },
   {
     "code": "16.27.00",
@@ -1745,7 +1904,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Finishing of wooden products"
   },
   {
     "code": "16.28.11",
@@ -1755,7 +1915,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "16.29.40"
-    ]
+    ],
+    "descriptionEn": "Manufacture of frames"
   },
   {
     "code": "16.28.19",
@@ -1769,7 +1930,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of other products of wood n.e.c."
   },
   {
     "code": "16.28.20",
@@ -1779,7 +1941,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "16.29.20"
-    ]
+    ],
+    "descriptionEn": "Manufacture of articles of cork materials"
   },
   {
     "code": "16.28.30",
@@ -1789,7 +1952,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "16.29.30"
-    ]
+    ],
+    "descriptionEn": "Manufacture of straw and plaiting materials"
   },
   {
     "code": "17.11.00",
@@ -1799,7 +1963,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "17.11.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of pulp"
   },
   {
     "code": "17.12.00",
@@ -1809,7 +1974,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "17.12.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of paper and paperboard"
   },
   {
     "code": "17.21.00",
@@ -1819,7 +1985,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "17.21.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of corrugated paper, paperboard and containers of paper and paperboard"
   },
   {
     "code": "17.22.00",
@@ -1829,7 +1996,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "17.22.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of household and sanitary goods and of toilet requisites"
   },
   {
     "code": "17.23.01",
@@ -1839,7 +2007,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "17.23.01"
-    ]
+    ],
+    "descriptionEn": "Manufacture of educational and commercial stationery"
   },
   {
     "code": "17.23.09",
@@ -1849,7 +2018,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "17.23.09"
-    ]
+    ],
+    "descriptionEn": "Manufacture of other paper stationery"
   },
   {
     "code": "17.24.00",
@@ -1859,7 +2029,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "17.24.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of wallpaper"
   },
   {
     "code": "17.25.00",
@@ -1869,7 +2040,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "17.29.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of other articles of paper and paperboard"
   },
   {
     "code": "18.11.00",
@@ -1879,7 +2051,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "18.11.00"
-    ]
+    ],
+    "descriptionEn": "Printing of newspapers"
   },
   {
     "code": "18.12.00",
@@ -1895,7 +2068,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       67,
       78
-    ]
+    ],
+    "descriptionEn": "Other printing"
   },
   {
     "code": "18.13.00",
@@ -1905,7 +2079,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "18.13.00"
-    ]
+    ],
+    "descriptionEn": "Pre-press and pre-media services"
   },
   {
     "code": "18.14.00",
@@ -1915,7 +2090,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "18.14.00"
-    ]
+    ],
+    "descriptionEn": "Binding and related services"
   },
   {
     "code": "18.20.00",
@@ -1925,7 +2101,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "18.20.00"
-    ]
+    ],
+    "descriptionEn": "Reproduction of recorded media"
   },
   {
     "code": "19.10.00",
@@ -1938,7 +2115,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of coke oven products"
   },
   {
     "code": "19.20.10",
@@ -1948,7 +2126,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "19.20.10"
-    ]
+    ],
+    "descriptionEn": "Petroleum refining"
   },
   {
     "code": "19.20.20",
@@ -1958,7 +2137,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "19.20.20"
-    ]
+    ],
+    "descriptionEn": "Manufacture of petroleum derivatives"
   },
   {
     "code": "19.20.30",
@@ -1968,7 +2148,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "19.20.30"
-    ]
+    ],
+    "descriptionEn": "Blending of LPG (Liquefied Petroleum Gases) and bottling"
   },
   {
     "code": "19.20.40",
@@ -1978,7 +2159,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "19.20.40"
-    ]
+    ],
+    "descriptionEn": "Manufacture of products for the manufacture of road coverings"
   },
   {
     "code": "19.20.90",
@@ -1988,7 +2170,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "19.20.90"
-    ]
+    ],
+    "descriptionEn": "Manufacture of other refined petroleum products and fossil fuel products"
   },
   {
     "code": "20.11.00",
@@ -1998,7 +2181,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "20.11.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of industrial gases"
   },
   {
     "code": "20.12.00",
@@ -2008,7 +2192,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "20.12.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of dyes and pigments"
   },
   {
     "code": "20.13.00",
@@ -2021,7 +2206,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of other inorganic basic chemicals"
   },
   {
     "code": "20.14.00",
@@ -2035,7 +2221,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of other organic basic chemicals"
   },
   {
     "code": "20.15.00",
@@ -2045,7 +2232,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "20.15.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of fertilisers and nitrogen compounds"
   },
   {
     "code": "20.16.00",
@@ -2058,7 +2246,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of plastics in primary forms"
   },
   {
     "code": "20.17.00",
@@ -2068,7 +2257,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "20.17.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of synthetic rubber in primary forms"
   },
   {
     "code": "20.20.00",
@@ -2078,7 +2268,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "20.20.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of pesticides, disinfectants and other agrochemical products"
   },
   {
     "code": "20.30.00",
@@ -2088,7 +2279,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "20.30.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of paints, varnishes and similar coatings, printing ink and mastics"
   },
   {
     "code": "20.41.10",
@@ -2098,7 +2290,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "20.41.10"
-    ]
+    ],
+    "descriptionEn": "Manufacture of soap, detergents and surface-active preparations"
   },
   {
     "code": "20.41.20",
@@ -2108,7 +2301,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "20.41.20"
-    ]
+    ],
+    "descriptionEn": "Manufacture of glycerol and other cleaning and polishing preparations"
   },
   {
     "code": "20.42.00",
@@ -2118,7 +2312,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "20.42.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of perfume and toilet preparations"
   },
   {
     "code": "20.51.00",
@@ -2131,7 +2326,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of liquid biofuels"
   },
   {
     "code": "20.59.11",
@@ -2141,7 +2337,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "20.51.01"
-    ]
+    ],
+    "descriptionEn": "Manufacture of matches"
   },
   {
     "code": "20.59.12",
@@ -2151,7 +2348,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "20.51.02"
-    ]
+    ],
+    "descriptionEn": "Manufacture of explosives"
   },
   {
     "code": "20.59.20",
@@ -2161,7 +2359,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "20.52.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of glues"
   },
   {
     "code": "20.59.30",
@@ -2171,7 +2370,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "20.53.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of essential oils"
   },
   {
     "code": "20.59.91",
@@ -2181,7 +2381,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "20.59.90"
-    ]
+    ],
+    "descriptionEn": "Manufacture of e-liquids used in vaping devices"
   },
   {
     "code": "20.59.99",
@@ -2200,7 +2401,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of all other various chemical products n.e.c."
   },
   {
     "code": "20.60.00",
@@ -2210,7 +2412,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "20.60.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of man-made fibres"
   },
   {
     "code": "21.10.00",
@@ -2220,7 +2423,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "21.10.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of basic pharmaceutical products"
   },
   {
     "code": "21.20.01",
@@ -2230,7 +2434,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "21.20.01"
-    ]
+    ],
+    "descriptionEn": "Manufacture of radioactive in-vivo diagnostic substances"
   },
   {
     "code": "21.20.09",
@@ -2240,7 +2445,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "21.20.09"
-    ]
+    ],
+    "descriptionEn": "Manufacture of other pharmaceutical preparations"
   },
   {
     "code": "22.11.10",
@@ -2250,7 +2456,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "22.11.10"
-    ]
+    ],
+    "descriptionEn": "Manufacture of rubber tyres and manufacture of tubes"
   },
   {
     "code": "22.11.20",
@@ -2260,7 +2467,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "22.11.20"
-    ]
+    ],
+    "descriptionEn": "Retreading and rebuilding of rubber tyres"
   },
   {
     "code": "22.12.00",
@@ -2273,7 +2481,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of other rubber products"
   },
   {
     "code": "22.21.00",
@@ -2286,7 +2495,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of plastic plates, sheets, tubes and profiles"
   },
   {
     "code": "22.22.00",
@@ -2296,7 +2506,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "22.22.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of plastic packing goods"
   },
   {
     "code": "22.23.00",
@@ -2309,7 +2520,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of doors and windows of plastic"
   },
   {
     "code": "22.24.01",
@@ -2319,7 +2531,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "22.23.01"
-    ]
+    ],
+    "descriptionEn": "Manufacture of wall and floor coverings of plastic"
   },
   {
     "code": "22.24.09",
@@ -2329,7 +2542,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "22.23.09"
-    ]
+    ],
+    "descriptionEn": "Manufacture of other builders' ware of plastic"
   },
   {
     "code": "22.25.00",
@@ -2347,7 +2561,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Processing and finishing of plastic products"
   },
   {
     "code": "22.26.11",
@@ -2357,7 +2572,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "22.29.09"
-    ]
+    ],
+    "descriptionEn": "Manufacture of plastic equipment for cleaning for domestic use"
   },
   {
     "code": "22.26.12",
@@ -2367,7 +2583,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "22.29.09"
-    ]
+    ],
+    "descriptionEn": "Manufacture of plastic equipment for cleaning for non-domestic use"
   },
   {
     "code": "22.26.91",
@@ -2377,7 +2594,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "22.29.02"
-    ]
+    ],
+    "descriptionEn": "Manufacture of plastic office and school supplies"
   },
   {
     "code": "22.26.99",
@@ -2390,7 +2608,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of other various plastic products n.e.c."
   },
   {
     "code": "23.11.00",
@@ -2400,7 +2619,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "23.11.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of flat glass"
   },
   {
     "code": "23.12.00",
@@ -2410,7 +2630,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "23.12.00"
-    ]
+    ],
+    "descriptionEn": "Shaping and processing of flat glass"
   },
   {
     "code": "23.13.00",
@@ -2420,7 +2641,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "23.13.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of hollow glass"
   },
   {
     "code": "23.14.00",
@@ -2430,7 +2652,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "23.14.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of glass fibres"
   },
   {
     "code": "23.15.10",
@@ -2440,7 +2663,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "23.19.20"
-    ]
+    ],
+    "descriptionEn": "Glass blowing"
   },
   {
     "code": "23.15.90",
@@ -2453,7 +2677,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Other manufacture and processing of other glass, including technical glassware"
   },
   {
     "code": "23.20.00",
@@ -2463,7 +2688,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "23.20.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of refractory products"
   },
   {
     "code": "23.31.00",
@@ -2473,7 +2699,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "23.31.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of ceramic tiles and flags"
   },
   {
     "code": "23.32.00",
@@ -2483,7 +2710,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "23.32.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of bricks, tiles and construction products, in baked clay"
   },
   {
     "code": "23.41.00",
@@ -2493,7 +2721,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "23.41.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of ceramic household and ornamental articles"
   },
   {
     "code": "23.42.00",
@@ -2503,7 +2732,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "23.42.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of ceramic sanitary fixtures"
   },
   {
     "code": "23.43.00",
@@ -2513,7 +2743,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "23.43.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of ceramic insulators and insulating fittings"
   },
   {
     "code": "23.44.00",
@@ -2523,7 +2754,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "23.44.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of other technical ceramic products"
   },
   {
     "code": "23.45.00",
@@ -2533,7 +2765,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "23.49.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of other ceramic products"
   },
   {
     "code": "23.51.00",
@@ -2543,7 +2776,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "23.51.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of cement"
   },
   {
     "code": "23.52.10",
@@ -2553,7 +2787,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "23.52.10"
-    ]
+    ],
+    "descriptionEn": "Manufacture of lime"
   },
   {
     "code": "23.52.20",
@@ -2563,7 +2798,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "23.52.20"
-    ]
+    ],
+    "descriptionEn": "Manufacture of plaster"
   },
   {
     "code": "23.61.01",
@@ -2573,7 +2809,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "23.61.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of prefabricated concrete pipes for drinking water"
   },
   {
     "code": "23.61.02",
@@ -2583,7 +2820,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "23.61.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of prefabricated concrete fireplaces"
   },
   {
     "code": "23.61.03",
@@ -2593,7 +2831,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "23.61.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of precast concrete articles for construction purposes"
   },
   {
     "code": "23.61.04",
@@ -2603,7 +2842,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "23.61.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of prefabricated concrete structures for construction purposes"
   },
   {
     "code": "23.61.09",
@@ -2613,7 +2853,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "23.61.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of concrete products for construction purposes n.e.c."
   },
   {
     "code": "23.62.00",
@@ -2623,7 +2864,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "23.62.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of plaster products for construction purposes"
   },
   {
     "code": "23.63.00",
@@ -2633,7 +2875,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "23.63.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of ready-mixed concrete"
   },
   {
     "code": "23.64.00",
@@ -2646,7 +2889,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of mortars"
   },
   {
     "code": "23.65.01",
@@ -2656,7 +2900,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "23.65.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of products of vegetable substances agglomerated with cement, plaster or other mineral binder"
   },
   {
     "code": "23.65.02",
@@ -2666,7 +2911,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "23.65.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of articles of asbestos-cement or cellulose fibre-cement"
   },
   {
     "code": "23.66.01",
@@ -2676,7 +2922,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "23.69.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of statuary, bas- and haut-reliefs, vases, flowerpots"
   },
   {
     "code": "23.66.09",
@@ -2689,7 +2936,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of other articles of concrete, cement and plaster n.e.c."
   },
   {
     "code": "23.70.10",
@@ -2699,7 +2947,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "23.70.10"
-    ]
+    ],
+    "descriptionEn": "Cutting and processing of stone and marble"
   },
   {
     "code": "23.70.20",
@@ -2709,7 +2958,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "23.70.20"
-    ]
+    ],
+    "descriptionEn": "Shaping and finishing of stone and marble"
   },
   {
     "code": "23.70.30",
@@ -2719,7 +2969,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "23.70.30"
-    ]
+    ],
+    "descriptionEn": "Crushing of stone"
   },
   {
     "code": "23.91.00",
@@ -2729,7 +2980,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "23.91.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of abrasive products"
   },
   {
     "code": "23.99.00",
@@ -2742,7 +2994,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of other non-metallic mineral products n.e.c."
   },
   {
     "code": "24.10.00",
@@ -2752,7 +3005,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "24.10.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of basic iron and steel and of ferro-alloys"
   },
   {
     "code": "24.20.10",
@@ -2762,7 +3016,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "24.20.10"
-    ]
+    ],
+    "descriptionEn": "Manufacture of seamless tubes, pipes, hollow profiles and related fittings, of steel"
   },
   {
     "code": "24.20.20",
@@ -2772,7 +3027,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "24.20.20"
-    ]
+    ],
+    "descriptionEn": "Manufacture of welded tubes, pipes, hollow profiles and related fittings, of steel"
   },
   {
     "code": "24.31.00",
@@ -2782,7 +3038,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "24.31.00"
-    ]
+    ],
+    "descriptionEn": "Cold drawing of bars"
   },
   {
     "code": "24.32.00",
@@ -2792,7 +3049,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "24.32.00"
-    ]
+    ],
+    "descriptionEn": "Cold rolling of narrow strip"
   },
   {
     "code": "24.33.01",
@@ -2804,7 +3062,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of open sections and ribbed sheets"
   },
   {
     "code": "24.33.02",
@@ -2814,7 +3073,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "24.33.01"
-    ]
+    ],
+    "descriptionEn": "Manufacture of sandwich panels"
   },
   {
     "code": "24.33.03",
@@ -2826,7 +3086,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Pre-shaping of reinforcing steel and similar activities"
   },
   {
     "code": "24.34.00",
@@ -2836,7 +3097,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "24.34.00"
-    ]
+    ],
+    "descriptionEn": "Cold drawing of wire"
   },
   {
     "code": "24.41.00",
@@ -2846,7 +3108,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "24.41.00"
-    ]
+    ],
+    "descriptionEn": "Precious metals production"
   },
   {
     "code": "24.42.00",
@@ -2856,7 +3119,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "24.42.00"
-    ]
+    ],
+    "descriptionEn": "Aluminium production"
   },
   {
     "code": "24.43.00",
@@ -2866,7 +3130,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "24.43.00"
-    ]
+    ],
+    "descriptionEn": "Lead, zinc and tin production"
   },
   {
     "code": "24.44.00",
@@ -2876,7 +3141,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "24.44.00"
-    ]
+    ],
+    "descriptionEn": "Copper production"
   },
   {
     "code": "24.45.00",
@@ -2886,7 +3152,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "24.45.00"
-    ]
+    ],
+    "descriptionEn": "Other non-ferrous metal production"
   },
   {
     "code": "24.46.00",
@@ -2896,7 +3163,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "24.46.00"
-    ]
+    ],
+    "descriptionEn": "Processing of nuclear fuel"
   },
   {
     "code": "24.51.01",
@@ -2906,7 +3174,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "24.51.00"
-    ]
+    ],
+    "descriptionEn": "Casting of grey iron"
   },
   {
     "code": "24.51.02",
@@ -2916,7 +3185,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "24.51.00"
-    ]
+    ],
+    "descriptionEn": "Casting of ductile iron"
   },
   {
     "code": "24.51.09",
@@ -2926,7 +3196,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "24.51.00"
-    ]
+    ],
+    "descriptionEn": "Casting of iron n.e.c."
   },
   {
     "code": "24.52.00",
@@ -2936,7 +3207,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "24.52.00"
-    ]
+    ],
+    "descriptionEn": "Casting of steel"
   },
   {
     "code": "24.53.01",
@@ -2946,7 +3218,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "24.53.00"
-    ]
+    ],
+    "descriptionEn": "Casting of aluminium"
   },
   {
     "code": "24.53.02",
@@ -2956,7 +3229,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "24.53.00"
-    ]
+    ],
+    "descriptionEn": "Casting of magnesium"
   },
   {
     "code": "24.53.03",
@@ -2966,7 +3240,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "24.53.00"
-    ]
+    ],
+    "descriptionEn": "Casting of cobalt"
   },
   {
     "code": "24.53.09",
@@ -2976,7 +3251,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "24.53.00"
-    ]
+    ],
+    "descriptionEn": "Casting of light metals n.e.c."
   },
   {
     "code": "24.54.01",
@@ -2986,7 +3262,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "24.54.00"
-    ]
+    ],
+    "descriptionEn": "Casting of copper"
   },
   {
     "code": "24.54.02",
@@ -2996,7 +3273,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "24.53.00"
-    ]
+    ],
+    "descriptionEn": "Casting of zinc"
   },
   {
     "code": "24.54.03",
@@ -3006,7 +3284,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "24.54.00"
-    ]
+    ],
+    "descriptionEn": "Casting of nickel"
   },
   {
     "code": "24.54.09",
@@ -3016,7 +3295,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "24.54.00"
-    ]
+    ],
+    "descriptionEn": "Casting of other non-ferrous metals n.e.c."
   },
   {
     "code": "25.11.00",
@@ -3026,7 +3306,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "25.11.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of metal structures and parts of structures"
   },
   {
     "code": "25.12.10",
@@ -3039,7 +3320,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of metal doors, windows and their frames, shutters and gates"
   },
   {
     "code": "25.12.20",
@@ -3049,7 +3331,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "25.12.20"
-    ]
+    ],
+    "descriptionEn": "Manufacture of metal blinds and similar products"
   },
   {
     "code": "25.21.10",
@@ -3059,7 +3342,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "25.21.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of central heating radiators and boilers"
   },
   {
     "code": "25.21.20",
@@ -3069,7 +3353,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "25.30.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of steam generators"
   },
   {
     "code": "25.22.00",
@@ -3079,7 +3364,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "25.29.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of other tanks, reservoirs and containers of metal"
   },
   {
     "code": "25.30.10",
@@ -3089,7 +3375,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "25.40.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of military weapons and ammunition"
   },
   {
     "code": "25.30.20",
@@ -3099,7 +3386,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "25.40.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of sporting and civilian firearms and ammunition"
   },
   {
     "code": "25.40.00",
@@ -3109,7 +3397,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "25.50.00"
-    ]
+    ],
+    "descriptionEn": "Forging and shaping metal and powder metallurgy"
   },
   {
     "code": "25.51.00",
@@ -3119,7 +3408,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "25.61.00"
-    ]
+    ],
+    "descriptionEn": "Coating of metals"
   },
   {
     "code": "25.52.00",
@@ -3129,7 +3419,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "25.61.00"
-    ]
+    ],
+    "descriptionEn": "Heat treatment of metals"
   },
   {
     "code": "25.53.00",
@@ -3142,7 +3433,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Machining of metals"
   },
   {
     "code": "25.61.00",
@@ -3152,7 +3444,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "25.71.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of cutlery"
   },
   {
     "code": "25.62.00",
@@ -3162,7 +3455,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "25.72.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of locks and hinges"
   },
   {
     "code": "25.63.11",
@@ -3172,7 +3466,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "25.73.11"
-    ]
+    ],
+    "descriptionEn": "Manufacture of hand tools"
   },
   {
     "code": "25.63.12",
@@ -3182,7 +3477,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "25.73.12"
-    ]
+    ],
+    "descriptionEn": "Manufacture of interchangeable tools"
   },
   {
     "code": "25.63.20",
@@ -3192,7 +3488,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "25.73.20"
-    ]
+    ],
+    "descriptionEn": "Manufacture of moulding boxes and moulds"
   },
   {
     "code": "25.91.00",
@@ -3202,7 +3499,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "25.91.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of steel drums and similar containers"
   },
   {
     "code": "25.92.00",
@@ -3212,7 +3510,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "25.92.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of light metal packaging"
   },
   {
     "code": "25.93.10",
@@ -3222,7 +3521,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "25.93.10"
-    ]
+    ],
+    "descriptionEn": "Manufacture of wire products"
   },
   {
     "code": "25.93.20",
@@ -3232,7 +3532,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "25.93.30"
-    ]
+    ],
+    "descriptionEn": "Manufacture of chain"
   },
   {
     "code": "25.93.30",
@@ -3242,7 +3543,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "25.93.20"
-    ]
+    ],
+    "descriptionEn": "Manufacture of springs"
   },
   {
     "code": "25.94.00",
@@ -3252,7 +3554,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "25.94.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of fasteners and screw machine products"
   },
   {
     "code": "25.99.10",
@@ -3265,7 +3568,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of metal household articles for bathroom and kitchen"
   },
   {
     "code": "25.99.20",
@@ -3275,7 +3579,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "25.99.20"
-    ]
+    ],
+    "descriptionEn": "Manufacture of safes, strongboxes and metal armoured doors"
   },
   {
     "code": "25.99.90",
@@ -3292,7 +3597,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of other various fabricated metal products n.e.c."
   },
   {
     "code": "26.11.00",
@@ -3306,7 +3612,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of electronic components"
   },
   {
     "code": "26.12.00",
@@ -3316,7 +3623,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "26.12.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of loaded electronic boards"
   },
   {
     "code": "26.20.00",
@@ -3329,7 +3637,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of computers and peripheral equipment"
   },
   {
     "code": "26.30.01",
@@ -3339,7 +3648,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "26.30.10"
-    ]
+    ],
+    "descriptionEn": "Manufacture of radio and television studio and broadcasting equipment"
   },
   {
     "code": "26.30.09",
@@ -3349,7 +3659,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "26.30.29"
-    ]
+    ],
+    "descriptionEn": "Manufacture of other communication equipment"
   },
   {
     "code": "26.40.01",
@@ -3359,7 +3670,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "26.40.02"
-    ]
+    ],
+    "descriptionEn": "Manufacture of video game consoles"
   },
   {
     "code": "26.40.09",
@@ -3372,7 +3684,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of other consumer electronics"
   },
   {
     "code": "26.51.10",
@@ -3385,7 +3698,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of instruments and appliances for navigation, hydrology, geophysics and meteorology"
   },
   {
     "code": "26.51.21",
@@ -3395,7 +3709,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "26.30.21"
-    ]
+    ],
+    "descriptionEn": "Manufacture of burglar and fire alarm systems"
   },
   {
     "code": "26.51.29",
@@ -3408,7 +3723,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of other instruments and appliances for measuring and testing n.e.c."
   },
   {
     "code": "26.52.00",
@@ -3418,7 +3734,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "26.52.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of watches and clocks"
   },
   {
     "code": "26.60.01",
@@ -3432,7 +3749,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of medical irradiation, electromedical and electrotherapeutic equipment"
   },
   {
     "code": "26.60.02",
@@ -3445,7 +3763,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of non-medical irradiation, electromedical and electrotherapeutic equipment"
   },
   {
     "code": "26.70.11",
@@ -3455,7 +3774,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "26.70.11"
-    ]
+    ],
+    "descriptionEn": "Manufacture of optical instruments and optical precision tools"
   },
   {
     "code": "26.70.12",
@@ -3465,7 +3785,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "26.70.12"
-    ]
+    ],
+    "descriptionEn": "Manufacture of optical measuring and checking devices and instruments"
   },
   {
     "code": "26.70.20",
@@ -3475,7 +3796,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "26.80.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of magnetic and optical media"
   },
   {
     "code": "26.70.30",
@@ -3485,7 +3807,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "26.70.20"
-    ]
+    ],
+    "descriptionEn": "Manufacture of photographic equipment"
   },
   {
     "code": "27.11.00",
@@ -3499,7 +3822,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of electric motors, generators and transformers"
   },
   {
     "code": "27.12.00",
@@ -3509,7 +3833,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "27.12.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of electricity distribution and control apparatus"
   },
   {
     "code": "27.20.00",
@@ -3519,7 +3844,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "27.20.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of batteries and accumulators"
   },
   {
     "code": "27.31.00",
@@ -3532,7 +3858,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of fibre optic cables"
   },
   {
     "code": "27.32.00",
@@ -3542,7 +3869,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "27.32.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of other electronic and electric wires and cables"
   },
   {
     "code": "27.33.00",
@@ -3555,7 +3883,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of wiring devices"
   },
   {
     "code": "27.40.01",
@@ -3565,7 +3894,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "27.40.01"
-    ]
+    ],
+    "descriptionEn": "Manufacture of lighting equipment for transportation equipment"
   },
   {
     "code": "27.40.02",
@@ -3577,7 +3907,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of festive illuminations"
   },
   {
     "code": "27.40.09",
@@ -3589,7 +3920,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of other lighting equipment"
   },
   {
     "code": "27.51.00",
@@ -3599,7 +3931,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "27.51.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of electric domestic appliances"
   },
   {
     "code": "27.52.00",
@@ -3609,7 +3942,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "27.52.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of non-electric domestic appliances"
   },
   {
     "code": "27.90.01",
@@ -3619,7 +3953,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "27.90.01"
-    ]
+    ],
+    "descriptionEn": "Manufacture of electrical welding and soldering equipment"
   },
   {
     "code": "27.90.02",
@@ -3629,7 +3964,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "27.90.02"
-    ]
+    ],
+    "descriptionEn": "Manufacture of electrical signs and electrical signalling equipment"
   },
   {
     "code": "27.90.03",
@@ -3639,7 +3975,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "27.90.03"
-    ]
+    ],
+    "descriptionEn": "Manufacture of electrical capacitors, resistors, condensers and similar components"
   },
   {
     "code": "27.90.04",
@@ -3649,7 +3986,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "28.99.30"
-    ]
+    ],
+    "descriptionEn": "Manufacture of electrical equipment for hairdressers, solariums and beauty centres"
   },
   {
     "code": "27.90.09",
@@ -3662,7 +4000,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of other electrical equipment n.e.c."
   },
   {
     "code": "28.11.10",
@@ -3675,7 +4014,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of engines, except aircraft, vehicle and cycle engines"
   },
   {
     "code": "28.11.20",
@@ -3685,7 +4025,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "28.11.20"
-    ]
+    ],
+    "descriptionEn": "Manufacture of turbines"
   },
   {
     "code": "28.12.00",
@@ -3695,7 +4036,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "28.12.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of fluid power equipment"
   },
   {
     "code": "28.13.00",
@@ -3705,7 +4047,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "28.13.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of other pumps and compressors"
   },
   {
     "code": "28.14.00",
@@ -3715,7 +4058,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "28.14.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of other taps and valves"
   },
   {
     "code": "28.15.00",
@@ -3728,7 +4072,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of bearings, gears, gearing and driving elements"
   },
   {
     "code": "28.21.10",
@@ -3738,7 +4083,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "28.21.10"
-    ]
+    ],
+    "descriptionEn": "Manufacture of ovens and furnaces"
   },
   {
     "code": "28.21.20",
@@ -3753,7 +4099,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of permanent household heating equipment"
   },
   {
     "code": "28.22.01",
@@ -3763,7 +4110,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "28.22.01"
-    ]
+    ],
+    "descriptionEn": "Manufacture of lifts, escalators and moving walkways"
   },
   {
     "code": "28.22.09",
@@ -3778,7 +4126,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of other lifting and handling equipment"
   },
   {
     "code": "28.23.00",
@@ -3788,7 +4137,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "28.23.09"
-    ]
+    ],
+    "descriptionEn": "Manufacture of office machinery and equipment, except computers and peripheral equipment"
   },
   {
     "code": "28.24.00",
@@ -3798,7 +4148,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "28.24.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of power-driven hand tools"
   },
   {
     "code": "28.25.00",
@@ -3811,7 +4162,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of non-domestic air conditioning equipment"
   },
   {
     "code": "28.29.10",
@@ -3821,7 +4173,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "28.29.10"
-    ]
+    ],
+    "descriptionEn": "Manufacture of weighing machinery and automatic goods vending machines"
   },
   {
     "code": "28.29.20",
@@ -3831,7 +4184,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "28.29.20"
-    ]
+    ],
+    "descriptionEn": "Manufacture of distilling or rectifying plant for petroleum refineries and chemical industries"
   },
   {
     "code": "28.29.30",
@@ -3841,7 +4195,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "28.29.30"
-    ]
+    ],
+    "descriptionEn": "Manufacture of packing and wrapping machinery"
   },
   {
     "code": "28.29.41",
@@ -3851,7 +4206,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "28.29.92"
-    ]
+    ],
+    "descriptionEn": "Manufacture of cleaning machines for cleaning floors, surfaces and rooms for non-domestic use"
   },
   {
     "code": "28.29.49",
@@ -3861,7 +4217,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "28.29.92"
-    ]
+    ],
+    "descriptionEn": "Manufacture of other cleaning machines for non-domestic use"
   },
   {
     "code": "28.29.91",
@@ -3871,7 +4228,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "28.29.91"
-    ]
+    ],
+    "descriptionEn": "Manufacture of filtering or purifying machinery and apparatus for liquids"
   },
   {
     "code": "28.29.92",
@@ -3881,7 +4239,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "28.29.93"
-    ]
+    ],
+    "descriptionEn": "Manufacture of levels, tape measures and similar hand tools, machinists' precision tools"
   },
   {
     "code": "28.29.99",
@@ -3894,7 +4253,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of other various general-purpose machinery n.e.c."
   },
   {
     "code": "28.30.10",
@@ -3907,7 +4267,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of agriculture and forestry tractors"
   },
   {
     "code": "28.30.91",
@@ -3917,7 +4278,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "28.30.90"
-    ]
+    ],
+    "descriptionEn": "Manufacture of gardening and landscaping machinery"
   },
   {
     "code": "28.30.99",
@@ -3927,7 +4289,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "28.30.90"
-    ]
+    ],
+    "descriptionEn": "Manufacture of other agricultural and forestry machinery n.e.c."
   },
   {
     "code": "28.41.00",
@@ -3940,7 +4303,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of metal forming machinery and machine tools for metal work"
   },
   {
     "code": "28.42.00",
@@ -3950,7 +4314,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "28.49.09"
-    ]
+    ],
+    "descriptionEn": "Manufacture of other machine tools"
   },
   {
     "code": "28.91.00",
@@ -3960,7 +4325,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "28.91.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of machinery for metallurgy"
   },
   {
     "code": "28.92.00",
@@ -3973,7 +4339,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of machinery for mining, quarrying and construction"
   },
   {
     "code": "28.93.00",
@@ -3986,7 +4353,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of machinery for food, beverage and tobacco processing"
   },
   {
     "code": "28.94.10",
@@ -3996,7 +4364,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "28.94.10"
-    ]
+    ],
+    "descriptionEn": "Manufacture of textile machinery"
   },
   {
     "code": "28.94.20",
@@ -4006,7 +4375,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "28.94.20"
-    ]
+    ],
+    "descriptionEn": "Manufacture of leather machinery"
   },
   {
     "code": "28.94.30",
@@ -4016,7 +4386,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "28.94.30"
-    ]
+    ],
+    "descriptionEn": "Manufacture of laundry machinery"
   },
   {
     "code": "28.95.00",
@@ -4026,7 +4397,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "28.95.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of machinery for paper and paperboard production"
   },
   {
     "code": "28.96.00",
@@ -4036,7 +4408,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "28.96.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of plastics and rubber machinery"
   },
   {
     "code": "28.97.01",
@@ -4046,7 +4419,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "28.99.99"
-    ]
+    ],
+    "descriptionEn": "Manufacture of additive manufacturing machinery by metal deposit"
   },
   {
     "code": "28.97.02",
@@ -4056,7 +4430,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "28.96.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of additive manufacturing machinery by plastics or rubber deposit"
   },
   {
     "code": "28.97.09",
@@ -4066,7 +4441,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "28.99.99"
-    ]
+    ],
+    "descriptionEn": "Manufacture of additive manufacturing machinery n.e.c."
   },
   {
     "code": "28.99.10",
@@ -4076,7 +4452,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "28.99.10"
-    ]
+    ],
+    "descriptionEn": "Manufacture of printing and bookbinding machines"
   },
   {
     "code": "28.99.20",
@@ -4086,7 +4463,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "28.99.20"
-    ]
+    ],
+    "descriptionEn": "Manufacture of industrial robots for multiple uses"
   },
   {
     "code": "28.99.91",
@@ -4096,7 +4474,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "28.99.91"
-    ]
+    ],
+    "descriptionEn": "Manufacture of aircraft launching gear, aircraft carrier catapults and related equipment"
   },
   {
     "code": "28.99.92",
@@ -4106,7 +4485,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "28.99.92"
-    ]
+    ],
+    "descriptionEn": "Manufacture of roundabouts, swings and other fairground amusements"
   },
   {
     "code": "28.99.93",
@@ -4116,7 +4496,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "28.99.93"
-    ]
+    ],
+    "descriptionEn": "Manufacture of tyre alignment and balancing equipment and other balancing equipment"
   },
   {
     "code": "28.99.99",
@@ -4126,7 +4507,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "28.99.99"
-    ]
+    ],
+    "descriptionEn": "Manufacture of all other various special-purpose machinery n.e.c."
   },
   {
     "code": "29.10.00",
@@ -4139,7 +4521,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of motor vehicles"
   },
   {
     "code": "29.20.00",
@@ -4149,7 +4532,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "29.20.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of bodies and coachwork for motor vehicles; manufacture of trailers and semi-trailers"
   },
   {
     "code": "29.31.00",
@@ -4162,7 +4546,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of electrical and electronic equipment for motor vehicles"
   },
   {
     "code": "29.32.00",
@@ -4178,7 +4563,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of other parts and accessories for motor vehicles"
   },
   {
     "code": "30.11.00",
@@ -4191,7 +4577,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Building of civilian ships and floating structures"
   },
   {
     "code": "30.12.00",
@@ -4201,7 +4588,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "30.12.00"
-    ]
+    ],
+    "descriptionEn": "Building of pleasure and sporting boats"
   },
   {
     "code": "30.13.00",
@@ -4214,7 +4602,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Building of military ships and vessels"
   },
   {
     "code": "30.20.00",
@@ -4227,7 +4616,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of railway locomotives and rolling stock"
   },
   {
     "code": "30.31.00",
@@ -4240,7 +4630,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of civilian air and spacecraft and related machinery"
   },
   {
     "code": "30.32.00",
@@ -4254,7 +4645,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of military air and spacecraft and related machinery"
   },
   {
     "code": "30.40.00",
@@ -4264,7 +4656,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "30.40.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of military fighting vehicles"
   },
   {
     "code": "30.91.11",
@@ -4274,7 +4667,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "30.91.11"
-    ]
+    ],
+    "descriptionEn": "Manufacture of engines for motorcycles"
   },
   {
     "code": "30.91.12",
@@ -4284,7 +4678,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "30.91.12"
-    ]
+    ],
+    "descriptionEn": "Manufacture of motorcycles, other than engines"
   },
   {
     "code": "30.91.20",
@@ -4297,7 +4692,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of parts and accessories for motorcycles"
   },
   {
     "code": "30.92.10",
@@ -4310,7 +4706,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of bicycles, other than parts and accessories"
   },
   {
     "code": "30.92.20",
@@ -4323,7 +4720,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of parts and accessories for bicycles"
   },
   {
     "code": "30.92.30",
@@ -4333,7 +4731,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "30.92.30"
-    ]
+    ],
+    "descriptionEn": "Manufacture of invalid carriages"
   },
   {
     "code": "30.92.40",
@@ -4343,7 +4742,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "30.92.40"
-    ]
+    ],
+    "descriptionEn": "Manufacture of baby carriages"
   },
   {
     "code": "30.99.00",
@@ -4353,7 +4753,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "30.99.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of other transport equipment n.e.c."
   },
   {
     "code": "31.00.11",
@@ -4366,7 +4767,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of acoustic absorbing furniture for shops, offices and other similar places"
   },
   {
     "code": "31.00.12",
@@ -4376,7 +4778,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "31.01.10"
-    ]
+    ],
+    "descriptionEn": "Manufacture of chairs and seats for shops"
   },
   {
     "code": "31.00.13",
@@ -4389,7 +4792,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of furniture for shops other than chairs and seats"
   },
   {
     "code": "31.00.14",
@@ -4399,7 +4803,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "31.01.10"
-    ]
+    ],
+    "descriptionEn": "Manufacture of chairs and seats for offices and other similar places"
   },
   {
     "code": "31.00.15",
@@ -4412,7 +4817,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of furniture for offices and other similar places other than chairs and seats"
   },
   {
     "code": "31.00.20",
@@ -4422,7 +4828,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "31.02.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of kitchen furniture"
   },
   {
     "code": "31.00.31",
@@ -4436,7 +4843,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of home furniture, excluding kitchen furniture, chairs, sofas and similar products"
   },
   {
     "code": "31.00.32",
@@ -4451,7 +4859,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of outdoor furniture"
   },
   {
     "code": "31.00.33",
@@ -4461,7 +4870,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "31.09.20"
-    ]
+    ],
+    "descriptionEn": "Manufacture of chairs and seats"
   },
   {
     "code": "31.00.34",
@@ -4471,7 +4881,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "31.09.30"
-    ]
+    ],
+    "descriptionEn": "Manufacture of sofas, sofa beds and sofa sets"
   },
   {
     "code": "31.00.35",
@@ -4481,7 +4892,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "31.03.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of mattresses"
   },
   {
     "code": "31.00.36",
@@ -4491,7 +4903,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "31.09.40"
-    ]
+    ],
+    "descriptionEn": "Manufacture of furniture parts and accessories"
   },
   {
     "code": "31.00.37",
@@ -4501,7 +4914,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "31.09.50"
-    ]
+    ],
+    "descriptionEn": "Finishing of furniture"
   },
   {
     "code": "31.00.39",
@@ -4511,7 +4925,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "31.09.90"
-    ]
+    ],
+    "descriptionEn": "Manufacture of other furniture n.e.c."
   },
   {
     "code": "32.11.00",
@@ -4521,7 +4936,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "32.11.00"
-    ]
+    ],
+    "descriptionEn": "Striking of coins"
   },
   {
     "code": "32.12.10",
@@ -4531,7 +4947,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "32.12.20"
-    ]
+    ],
+    "descriptionEn": "Production of precious and semi-precious stones in the worked state"
   },
   {
     "code": "32.12.20",
@@ -4541,7 +4958,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "32.12.10"
-    ]
+    ],
+    "descriptionEn": "Manufacture of jewellery and goldsmiths' articles of precious metals"
   },
   {
     "code": "32.13.00",
@@ -4554,7 +4972,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of imitation jewellery and related articles"
   },
   {
     "code": "32.20.00",
@@ -4564,7 +4983,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "32.20.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of musical instruments"
   },
   {
     "code": "32.30.01",
@@ -4574,7 +4994,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "32.30.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of gymnasium, fitness centre or athletic equipment"
   },
   {
     "code": "32.30.09",
@@ -4584,7 +5005,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "32.30.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of other sports goods"
   },
   {
     "code": "32.40.10",
@@ -4594,7 +5016,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "32.40.10"
-    ]
+    ],
+    "descriptionEn": "Manufacture of games"
   },
   {
     "code": "32.40.20",
@@ -4604,7 +5027,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "32.40.20"
-    ]
+    ],
+    "descriptionEn": "Manufacture of toys"
   },
   {
     "code": "32.50.10",
@@ -4614,7 +5038,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "32.50.20"
-    ]
+    ],
+    "descriptionEn": "Manufacture of dentures"
   },
   {
     "code": "32.50.20",
@@ -4627,7 +5052,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of other prosthetic devices and aids"
   },
   {
     "code": "32.50.30",
@@ -4637,7 +5063,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "32.50.40"
-    ]
+    ],
+    "descriptionEn": "Manufacture of ophthalmic lenses"
   },
   {
     "code": "32.50.40",
@@ -4647,7 +5074,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "32.50.50"
-    ]
+    ],
+    "descriptionEn": "Manufacture of eyeglass frames"
   },
   {
     "code": "32.50.51",
@@ -4660,7 +5088,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of medical and dental instruments and appliances"
   },
   {
     "code": "32.50.52",
@@ -4673,7 +5102,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of medical and dental supplies"
   },
   {
     "code": "32.50.53",
@@ -4683,7 +5113,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "32.50.13"
-    ]
+    ],
+    "descriptionEn": "Manufacture of medical and dental furniture"
   },
   {
     "code": "32.91.00",
@@ -4693,7 +5124,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "32.91.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of brooms and brushes"
   },
   {
     "code": "32.99.10",
@@ -4710,7 +5142,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Manufacture of protective safety equipment"
   },
   {
     "code": "32.99.20",
@@ -4720,7 +5153,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "32.99.20"
-    ]
+    ],
+    "descriptionEn": "Manufacture of umbrellas, buttons, zippers, wigs and similar articles"
   },
   {
     "code": "32.99.30",
@@ -4730,7 +5164,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "32.99.30"
-    ]
+    ],
+    "descriptionEn": "Manufacture of stationery articles"
   },
   {
     "code": "32.99.40",
@@ -4740,7 +5175,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "32.99.40"
-    ]
+    ],
+    "descriptionEn": "Manufacture of burial coffins"
   },
   {
     "code": "32.99.91",
@@ -4750,7 +5186,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "27.90.09"
-    ]
+    ],
+    "descriptionEn": "Manufacture of electronic cigarettes"
   },
   {
     "code": "32.99.99",
@@ -4760,7 +5197,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "32.99.90"
-    ]
+    ],
+    "descriptionEn": "Manufacture of other various articles n.e.c."
   },
   {
     "code": "33.11.01",
@@ -4773,7 +5211,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Repair and maintenance of metal tanks, reservoirs and containers"
   },
   {
     "code": "33.11.02",
@@ -4783,7 +5222,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "33.11.02"
-    ]
+    ],
+    "descriptionEn": "Repair and maintenance of hand tools"
   },
   {
     "code": "33.11.03",
@@ -4793,7 +5233,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "33.11.01"
-    ]
+    ],
+    "descriptionEn": "Repair and maintenance of moulding boxes and moulds"
   },
   {
     "code": "33.11.04",
@@ -4803,7 +5244,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "33.11.04"
-    ]
+    ],
+    "descriptionEn": "Repair and maintenance of safes, strongboxes and metal armoured doors"
   },
   {
     "code": "33.11.05",
@@ -4813,7 +5255,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "33.11.03"
-    ]
+    ],
+    "descriptionEn": "Repair and maintenance of military weapons, ordnance and artillery"
   },
   {
     "code": "33.11.06",
@@ -4826,7 +5269,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Repair and maintenance of sporting and civilian firearms"
   },
   {
     "code": "33.11.09",
@@ -4836,7 +5280,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "33.11.09"
-    ]
+    ],
+    "descriptionEn": "Repair and maintenance of other fabricated metal products"
   },
   {
     "code": "33.12.10",
@@ -4846,7 +5291,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "33.12.10"
-    ]
+    ],
+    "descriptionEn": "Repair and maintenance of engines, pumps, compressors and other similar machinery"
   },
   {
     "code": "33.12.20",
@@ -4856,7 +5302,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "33.12.20"
-    ]
+    ],
+    "descriptionEn": "Repair and maintenance of industrial process furnaces"
   },
   {
     "code": "33.12.30",
@@ -4866,7 +5313,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "33.12.30"
-    ]
+    ],
+    "descriptionEn": "Repair and maintenance of lifting and handling equipment"
   },
   {
     "code": "33.12.40",
@@ -4876,7 +5324,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "33.12.40"
-    ]
+    ],
+    "descriptionEn": "Repair and maintenance of industrial refrigeration equipment and air-purifying equipment"
   },
   {
     "code": "33.12.51",
@@ -4886,7 +5335,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "33.12.51"
-    ]
+    ],
+    "descriptionEn": "Repair and maintenance of office machinery and equipment"
   },
   {
     "code": "33.12.52",
@@ -4896,7 +5346,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "33.12.52"
-    ]
+    ],
+    "descriptionEn": "Repair and maintenance of weighing machinery and automatic goods vending machines"
   },
   {
     "code": "33.12.53",
@@ -4906,7 +5357,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "33.12.53"
-    ]
+    ],
+    "descriptionEn": "Repair and maintenance of distilling or rectifying plant for petroleum refineries and chemical industries"
   },
   {
     "code": "33.12.54",
@@ -4916,7 +5368,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "33.12.54"
-    ]
+    ],
+    "descriptionEn": "Repair and maintenance of packing and wrapping machinery"
   },
   {
     "code": "33.12.59",
@@ -4929,7 +5382,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Repair and maintenance of other general-purpose machinery n.e.c."
   },
   {
     "code": "33.12.60",
@@ -4939,7 +5393,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "33.12.60"
-    ]
+    ],
+    "descriptionEn": "Repair and maintenance of agricultural tractors"
   },
   {
     "code": "33.12.70",
@@ -4949,7 +5404,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "33.12.70"
-    ]
+    ],
+    "descriptionEn": "Repair and maintenance of other machinery used in agriculture and forestry"
   },
   {
     "code": "33.12.91",
@@ -4959,7 +5415,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "33.12.91"
-    ]
+    ],
+    "descriptionEn": "Sharpening of machinery blades and saws"
   },
   {
     "code": "33.12.92",
@@ -4969,7 +5426,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "33.12.92"
-    ]
+    ],
+    "descriptionEn": "Repair and maintenance of roundabouts, swings and other fairground amusements"
   },
   {
     "code": "33.12.99",
@@ -4979,7 +5437,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "33.12.99"
-    ]
+    ],
+    "descriptionEn": "Repair and maintenance of other special-purpose machinery n.e.c."
   },
   {
     "code": "33.13.01",
@@ -4989,7 +5448,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "33.13.03"
-    ]
+    ],
+    "descriptionEn": "Repair and maintenance of irradiation, electromedical and electrotherapeutic equipment"
   },
   {
     "code": "33.13.02",
@@ -4999,7 +5459,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "33.13.01"
-    ]
+    ],
+    "descriptionEn": "Repair and maintenance of optical instruments and equipment"
   },
   {
     "code": "33.13.09",
@@ -5012,7 +5473,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Repair and maintenance of other electronic and optical equipment"
   },
   {
     "code": "33.14.00",
@@ -5025,7 +5487,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Repair and maintenance of electrical equipment"
   },
   {
     "code": "33.15.00",
@@ -5038,7 +5501,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Repair and maintenance of civilian ships and boats"
   },
   {
     "code": "33.16.00",
@@ -5048,7 +5512,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "33.16.00"
-    ]
+    ],
+    "descriptionEn": "Repair and maintenance of civilian air and spacecraft"
   },
   {
     "code": "33.17.00",
@@ -5061,7 +5526,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Repair and maintenance of other civilian transport equipment"
   },
   {
     "code": "33.18.10",
@@ -5074,7 +5540,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Repair and maintenance of military fighting vehicles"
   },
   {
     "code": "33.18.20",
@@ -5087,7 +5554,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Repair and maintenance of military ships and boats"
   },
   {
     "code": "33.18.30",
@@ -5100,7 +5568,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Repair and maintenance of military air and spacecraft"
   },
   {
     "code": "33.19.00",
@@ -5118,7 +5587,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Repair and maintenance of other equipment"
   },
   {
     "code": "33.20.01",
@@ -5128,7 +5598,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "33.20.01"
-    ]
+    ],
+    "descriptionEn": "Installation of electric motors, generators, transformers and electricity distribution and control apparatus"
   },
   {
     "code": "33.20.02",
@@ -5138,7 +5609,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "33.20.02"
-    ]
+    ],
+    "descriptionEn": "Installation of communication, radio and television equipment"
   },
   {
     "code": "33.20.03",
@@ -5148,7 +5620,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "33.20.03"
-    ]
+    ],
+    "descriptionEn": "Installation of measurement and testing equipment"
   },
   {
     "code": "33.20.04",
@@ -5158,7 +5631,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "33.20.04"
-    ]
+    ],
+    "descriptionEn": "Installation of metal tanks, reservoirs and containers"
   },
   {
     "code": "33.20.05",
@@ -5168,7 +5642,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "33.20.05"
-    ]
+    ],
+    "descriptionEn": "Installation of steam or other generating boilers"
   },
   {
     "code": "33.20.06",
@@ -5178,7 +5653,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "33.20.06"
-    ]
+    ],
+    "descriptionEn": "Installation of professional office machinery and equipment"
   },
   {
     "code": "33.20.07",
@@ -5191,7 +5667,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Installation of medical and dental instruments and appliances"
   },
   {
     "code": "33.20.09",
@@ -5204,7 +5681,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Installation of other industrial machinery and equipment"
   },
   {
     "code": "35.11.00",
@@ -5214,7 +5692,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "35.11.00"
-    ]
+    ],
+    "descriptionEn": "Production of electricity from non-renewable sources"
   },
   {
     "code": "35.12.00",
@@ -5224,7 +5703,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "35.11.00"
-    ]
+    ],
+    "descriptionEn": "Production of electricity from renewable sources"
   },
   {
     "code": "35.13.00",
@@ -5234,7 +5714,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "35.12.00"
-    ]
+    ],
+    "descriptionEn": "Transmission of electricity"
   },
   {
     "code": "35.14.00",
@@ -5244,7 +5725,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "35.13.00"
-    ]
+    ],
+    "descriptionEn": "Distribution of electricity"
   },
   {
     "code": "35.15.00",
@@ -5254,7 +5736,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "35.14.00"
-    ]
+    ],
+    "descriptionEn": "Trade of electricity"
   },
   {
     "code": "35.16.00",
@@ -5264,7 +5747,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "35.11.00"
-    ]
+    ],
+    "descriptionEn": "Storage of electricity"
   },
   {
     "code": "35.21.00",
@@ -5274,7 +5758,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "35.21.00"
-    ]
+    ],
+    "descriptionEn": "Manufacture of gas"
   },
   {
     "code": "35.22.00",
@@ -5284,7 +5769,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "35.22.00"
-    ]
+    ],
+    "descriptionEn": "Distribution of gaseous fuels through mains"
   },
   {
     "code": "35.23.00",
@@ -5294,7 +5780,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "35.23.00"
-    ]
+    ],
+    "descriptionEn": "Trade of gas through mains"
   },
   {
     "code": "35.24.00",
@@ -5304,7 +5791,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "52.10.10"
-    ]
+    ],
+    "descriptionEn": "Storage of gas as part of network supply services"
   },
   {
     "code": "35.30.00",
@@ -5314,7 +5802,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "35.30.00"
-    ]
+    ],
+    "descriptionEn": "Steam and air conditioning supply"
   },
   {
     "code": "35.40.00",
@@ -5333,7 +5822,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of brokers and agents for electric power and natural gas"
   },
   {
     "code": "36.00.00",
@@ -5343,7 +5833,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "36.00.00"
-    ]
+    ],
+    "descriptionEn": "Water collection, treatment and supply"
   },
   {
     "code": "37.00.00",
@@ -5353,7 +5844,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "37.00.00"
-    ]
+    ],
+    "descriptionEn": "Sewerage"
   },
   {
     "code": "38.11.00",
@@ -5366,7 +5858,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Collection of non-hazardous waste"
   },
   {
     "code": "38.12.00",
@@ -5376,7 +5869,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "38.12.00"
-    ]
+    ],
+    "descriptionEn": "Collection of hazardous waste"
   },
   {
     "code": "38.21.11",
@@ -5386,7 +5880,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "38.31.20"
-    ]
+    ],
+    "descriptionEn": "Dismantling of wrecks of ships for materials recovery"
   },
   {
     "code": "38.21.12",
@@ -5396,7 +5891,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "38.31.10"
-    ]
+    ],
+    "descriptionEn": "Dismantling of wrecks of any type for materials recovery, other than ships"
   },
   {
     "code": "38.21.20",
@@ -5406,7 +5902,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "38.32.10"
-    ]
+    ],
+    "descriptionEn": "Recovery of materials from metal waste"
   },
   {
     "code": "38.21.30",
@@ -5416,7 +5913,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "38.32.20"
-    ]
+    ],
+    "descriptionEn": "Recovery of materials from plastics waste"
   },
   {
     "code": "38.21.40",
@@ -5429,7 +5927,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Recovery of materials from other waste"
   },
   {
     "code": "38.22.00",
@@ -5442,7 +5941,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Energy recovery"
   },
   {
     "code": "38.23.00",
@@ -5455,7 +5955,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Other waste recovery"
   },
   {
     "code": "38.31.00",
@@ -5468,7 +5969,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Incineration without energy recovery"
   },
   {
     "code": "38.32.00",
@@ -5481,7 +5983,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Landfilling or permanent storage"
   },
   {
     "code": "38.33.00",
@@ -5494,7 +5997,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Other waste disposal"
   },
   {
     "code": "39.00.01",
@@ -5507,7 +6011,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Asbestos, lead paint, and other toxic material abatement"
   },
   {
     "code": "39.00.09",
@@ -5517,7 +6022,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "39.00.09"
-    ]
+    ],
+    "descriptionEn": "Remediation activities and other waste management service activities n.e.c."
   },
   {
     "code": "41.00.00",
@@ -5527,7 +6033,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Construction and real estate activities",
     "legacyCodes": [
       "41.20.00"
-    ]
+    ],
+    "descriptionEn": "Construction of residential and non-residential buildings"
   },
   {
     "code": "42.11.00",
@@ -5537,7 +6044,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Construction and real estate activities",
     "legacyCodes": [
       "42.11.00"
-    ]
+    ],
+    "descriptionEn": "Construction of roads and motorways"
   },
   {
     "code": "42.12.00",
@@ -5547,7 +6055,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Construction and real estate activities",
     "legacyCodes": [
       "42.12.00"
-    ]
+    ],
+    "descriptionEn": "Construction of railways and underground railways"
   },
   {
     "code": "42.13.00",
@@ -5557,7 +6066,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Construction and real estate activities",
     "legacyCodes": [
       "42.13.00"
-    ]
+    ],
+    "descriptionEn": "Construction of bridges and tunnels"
   },
   {
     "code": "42.21.00",
@@ -5567,7 +6077,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Construction and real estate activities",
     "legacyCodes": [
       "42.21.00"
-    ]
+    ],
+    "descriptionEn": "Construction of utility projects for fluids"
   },
   {
     "code": "42.22.00",
@@ -5577,7 +6088,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Construction and real estate activities",
     "legacyCodes": [
       "42.22.00"
-    ]
+    ],
+    "descriptionEn": "Construction of utility projects for electricity and telecommunications"
   },
   {
     "code": "42.91.00",
@@ -5587,7 +6099,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Construction and real estate activities",
     "legacyCodes": [
       "42.91.00"
-    ]
+    ],
+    "descriptionEn": "Construction of water projects"
   },
   {
     "code": "42.99.00",
@@ -5601,7 +6114,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       86
-    ]
+    ],
+    "descriptionEn": "Construction of other civil engineering projects n.e.c."
   },
   {
     "code": "43.11.00",
@@ -5611,7 +6125,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Construction and real estate activities",
     "legacyCodes": [
       "43.11.00"
-    ]
+    ],
+    "descriptionEn": "Demolition"
   },
   {
     "code": "43.12.01",
@@ -5621,7 +6136,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Construction and real estate activities",
     "legacyCodes": [
       "43.12.00"
-    ]
+    ],
+    "descriptionEn": "Site preparation for archaeological excavation"
   },
   {
     "code": "43.12.09",
@@ -5631,7 +6147,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Construction and real estate activities",
     "legacyCodes": [
       "43.12.00"
-    ]
+    ],
+    "descriptionEn": "Other site preparation activities"
   },
   {
     "code": "43.13.00",
@@ -5641,7 +6158,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Construction and real estate activities",
     "legacyCodes": [
       "43.13.00"
-    ]
+    ],
+    "descriptionEn": "Test drilling and boring"
   },
   {
     "code": "43.21.01",
@@ -5654,7 +6172,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       86
-    ]
+    ],
+    "descriptionEn": "Installation of lighting and photovoltaic systems on buildings"
   },
   {
     "code": "43.21.02",
@@ -5664,7 +6183,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Construction and real estate activities",
     "legacyCodes": [
       "43.21.02"
-    ]
+    ],
+    "descriptionEn": "Installation of telecommunication wiring and other similar systems"
   },
   {
     "code": "43.21.03",
@@ -5676,7 +6196,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       86
-    ]
+    ],
+    "descriptionEn": "Installation of street lighting and airport runway lighting"
   },
   {
     "code": "43.21.04",
@@ -5689,7 +6210,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       86
-    ]
+    ],
+    "descriptionEn": "Installation of electrical signs and decorative lights"
   },
   {
     "code": "43.21.05",
@@ -5699,7 +6221,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Construction and real estate activities",
     "legacyCodes": [
       "43.21.01"
-    ]
+    ],
+    "descriptionEn": "Installation of electrical votive and cemetery lighting systems"
   },
   {
     "code": "43.22.01",
@@ -5709,7 +6232,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Construction and real estate activities",
     "legacyCodes": [
       "43.22.01"
-    ]
+    ],
+    "descriptionEn": "Installation of geothermal systems"
   },
   {
     "code": "43.22.02",
@@ -5719,7 +6243,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Construction and real estate activities",
     "legacyCodes": [
       "43.22.04"
-    ]
+    ],
+    "descriptionEn": "Installation of pool filter systems"
   },
   {
     "code": "43.22.03",
@@ -5729,7 +6254,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Construction and real estate activities",
     "legacyCodes": [
       "43.22.03"
-    ]
+    ],
+    "descriptionEn": "Installation of fire sprinkler systems"
   },
   {
     "code": "43.22.04",
@@ -5739,7 +6265,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Construction and real estate activities",
     "legacyCodes": [
       "43.22.05"
-    ]
+    ],
+    "descriptionEn": "Installation of lawn sprinkler systems"
   },
   {
     "code": "43.22.05",
@@ -5749,7 +6276,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Construction and real estate activities",
     "legacyCodes": [
       "43.22.01"
-    ]
+    ],
+    "descriptionEn": "Installation of other thermo-hydraulic plumbing systems"
   },
   {
     "code": "43.22.06",
@@ -5759,7 +6287,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Construction and real estate activities",
     "legacyCodes": [
       "43.22.02"
-    ]
+    ],
+    "descriptionEn": "Installation of gas distribution systems"
   },
   {
     "code": "43.22.07",
@@ -5772,7 +6301,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       86
-    ]
+    ],
+    "descriptionEn": "Installation of heat and air-conditioning systems"
   },
   {
     "code": "43.23.00",
@@ -5786,7 +6316,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       86
-    ]
+    ],
+    "descriptionEn": "Installation of insulation"
   },
   {
     "code": "43.24.01",
@@ -5796,7 +6327,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Construction and real estate activities",
     "legacyCodes": [
       "43.29.01"
-    ]
+    ],
+    "descriptionEn": "Installation of elevators and escalators"
   },
   {
     "code": "43.24.02",
@@ -5808,7 +6340,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       86
-    ]
+    ],
+    "descriptionEn": "Installation of non-electrical signs"
   },
   {
     "code": "43.24.09",
@@ -5820,7 +6353,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       86
-    ]
+    ],
+    "descriptionEn": "Other construction installation n.e.c."
   },
   {
     "code": "43.31.01",
@@ -5830,7 +6364,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Construction and real estate activities",
     "legacyCodes": [
       "43.31.00"
-    ]
+    ],
+    "descriptionEn": "Dry-walling of walls"
   },
   {
     "code": "43.31.02",
@@ -5845,7 +6380,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       67,
       86
-    ]
+    ],
+    "descriptionEn": "Other plastering activities"
   },
   {
     "code": "43.32.01",
@@ -5855,7 +6391,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Construction and real estate activities",
     "legacyCodes": [
       "43.32.01"
-    ]
+    ],
+    "descriptionEn": "Installation of armoured doors"
   },
   {
     "code": "43.32.02",
@@ -5871,7 +6408,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       67,
       86
-    ]
+    ],
+    "descriptionEn": "Installation of non-armoured doors and windows, ceilings, movable partitions and other joinery installation"
   },
   {
     "code": "43.33.00",
@@ -5886,7 +6424,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       67,
       86
-    ]
+    ],
+    "descriptionEn": "Floor and wall covering"
   },
   {
     "code": "43.34.01",
@@ -5901,7 +6440,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       67,
       86
-    ]
+    ],
+    "descriptionEn": "Painting"
   },
   {
     "code": "43.34.02",
@@ -5916,7 +6456,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       67,
       86
-    ]
+    ],
+    "descriptionEn": "Glazing"
   },
   {
     "code": "43.35.00",
@@ -5931,7 +6472,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       86
-    ]
+    ],
+    "descriptionEn": "Other building completion and finishing"
   },
   {
     "code": "43.41.00",
@@ -5944,7 +6486,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       86
-    ]
+    ],
+    "descriptionEn": "Roofing activities"
   },
   {
     "code": "43.42.00",
@@ -5954,7 +6497,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Construction and real estate activities",
     "legacyCodes": [
       "43.99.09"
-    ]
+    ],
+    "descriptionEn": "Other specialised construction activities in construction of buildings"
   },
   {
     "code": "43.50.00",
@@ -5967,7 +6511,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       86
-    ]
+    ],
+    "descriptionEn": "Specialised construction activities in civil engineering"
   },
   {
     "code": "43.60.00",
@@ -5985,7 +6530,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       67
-    ]
+    ],
+    "descriptionEn": "Intermediation service activities for specialised construction services"
   },
   {
     "code": "43.91.00",
@@ -5998,7 +6544,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       86
-    ]
+    ],
+    "descriptionEn": "Masonry and bricklaying activities"
   },
   {
     "code": "43.99.01",
@@ -6008,7 +6555,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Construction and real estate activities",
     "legacyCodes": [
       "43.99.02"
-    ]
+    ],
+    "descriptionEn": "Rental of cranes and other building equipment with operator"
   },
   {
     "code": "43.99.02",
@@ -6018,7 +6566,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Construction and real estate activities",
     "legacyCodes": [
       "41.20.00"
-    ]
+    ],
+    "descriptionEn": "Activities on historical and archaeological sites and buildings"
   },
   {
     "code": "43.99.09",
@@ -6028,7 +6577,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Construction and real estate activities",
     "legacyCodes": [
       "43.99.09"
-    ]
+    ],
+    "descriptionEn": "Other various specialised construction activities n.e.c."
   },
   {
     "code": "46.11.01",
@@ -6044,7 +6594,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of agricultural raw materials"
   },
   {
     "code": "46.11.02",
@@ -6060,7 +6611,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of flowers and plants"
   },
   {
     "code": "46.11.03",
@@ -6076,7 +6628,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of live animals"
   },
   {
     "code": "46.11.04",
@@ -6092,7 +6645,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of textile raw materials and semi-finished goods"
   },
   {
     "code": "46.12.01",
@@ -6108,7 +6662,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of liquid and gaseous fuels"
   },
   {
     "code": "46.12.02",
@@ -6124,7 +6679,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of solid fuels"
   },
   {
     "code": "46.12.03",
@@ -6140,7 +6696,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of ores and metals"
   },
   {
     "code": "46.12.04",
@@ -6156,7 +6713,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of fertilisers and agrochemical products"
   },
   {
     "code": "46.12.05",
@@ -6172,7 +6730,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of industrial chemicals"
   },
   {
     "code": "46.13.01",
@@ -6188,7 +6747,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of timber"
   },
   {
     "code": "46.13.02",
@@ -6204,7 +6764,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of paints, varnishes and lacquers"
   },
   {
     "code": "46.13.03",
@@ -6221,7 +6782,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of other building materials"
   },
   {
     "code": "46.14.01",
@@ -6241,7 +6803,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of machinery and industrial equipment for use in industry and trade"
   },
   {
     "code": "46.14.02",
@@ -6257,7 +6820,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of machinery and industrial equipment for use in construction"
   },
   {
     "code": "46.14.03",
@@ -6273,7 +6837,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of office machinery, computers and communication equipment"
   },
   {
     "code": "46.14.04",
@@ -6289,7 +6854,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of agricultural equipment"
   },
   {
     "code": "46.14.05",
@@ -6305,7 +6871,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of ships and aircraft"
   },
   {
     "code": "46.15.01",
@@ -6321,7 +6888,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of furniture made of wood, metal and plastic"
   },
   {
     "code": "46.15.02",
@@ -6340,7 +6908,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of furniture made of other materials and of home furnishings"
   },
   {
     "code": "46.15.03",
@@ -6361,7 +6930,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of household heating, ventilation and air conditioning equipment"
   },
   {
     "code": "46.15.04",
@@ -6381,7 +6951,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of other household goods"
   },
   {
     "code": "46.15.05",
@@ -6397,7 +6968,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of hardware and ironmongery"
   },
   {
     "code": "46.16.01",
@@ -6413,7 +6985,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of apparel and furnishing fabrics"
   },
   {
     "code": "46.16.02",
@@ -6429,7 +7002,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of home textile goods and carpets"
   },
   {
     "code": "46.16.03",
@@ -6445,7 +7019,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of shirts, underwear and similar products"
   },
   {
     "code": "46.16.04",
@@ -6461,7 +7036,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of other clothing and clothing accessories"
   },
   {
     "code": "46.16.05",
@@ -6477,7 +7053,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of fur"
   },
   {
     "code": "46.16.06",
@@ -6493,7 +7070,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of footwear"
   },
   {
     "code": "46.16.07",
@@ -6509,7 +7087,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of leather goods and travel accessories"
   },
   {
     "code": "46.17.01",
@@ -6526,7 +7105,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of fruit and vegetables"
   },
   {
     "code": "46.17.02",
@@ -6542,7 +7122,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of meat and meat products"
   },
   {
     "code": "46.17.03",
@@ -6558,7 +7139,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of fish and fish products"
   },
   {
     "code": "46.17.04",
@@ -6574,7 +7156,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of milk and dairy products"
   },
   {
     "code": "46.17.05",
@@ -6590,7 +7173,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of edible oils and fats"
   },
   {
     "code": "46.17.06",
@@ -6606,7 +7190,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of beverages"
   },
   {
     "code": "46.17.07",
@@ -6622,7 +7207,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of other food and tobacco"
   },
   {
     "code": "46.18.11",
@@ -6638,7 +7224,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of pharmaceutical goods"
   },
   {
     "code": "46.18.12",
@@ -6654,7 +7241,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of medical goods"
   },
   {
     "code": "46.18.13",
@@ -6670,7 +7258,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of perfumery and toilet articles"
   },
   {
     "code": "46.18.14",
@@ -6686,7 +7275,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of cleaning materials"
   },
   {
     "code": "46.18.21",
@@ -6702,7 +7292,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of games and toys"
   },
   {
     "code": "46.18.22",
@@ -6718,7 +7309,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of bicycles"
   },
   {
     "code": "46.18.23",
@@ -6734,7 +7326,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of other sports goods"
   },
   {
     "code": "46.18.24",
@@ -6750,7 +7343,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of watches, clocks and jewellery"
   },
   {
     "code": "46.18.25",
@@ -6766,7 +7360,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of imitation jewellery"
   },
   {
     "code": "46.18.26",
@@ -6782,7 +7377,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of photographic and optical equipment"
   },
   {
     "code": "46.18.31",
@@ -6799,7 +7395,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of books"
   },
   {
     "code": "46.18.32",
@@ -6816,7 +7413,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of newspapers and magazines"
   },
   {
     "code": "46.18.33",
@@ -6832,7 +7430,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of stationery"
   },
   {
     "code": "46.18.41",
@@ -6847,7 +7446,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of cars and light motor vehicles"
   },
   {
     "code": "46.18.42",
@@ -6861,7 +7461,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of other motor vehicles"
   },
   {
     "code": "46.18.43",
@@ -6875,7 +7476,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of parts and accessories for motor vehicles"
   },
   {
     "code": "46.18.44",
@@ -6889,7 +7491,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of motorcycles"
   },
   {
     "code": "46.18.45",
@@ -6903,7 +7506,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of parts and accessories for motorcycles"
   },
   {
     "code": "46.18.46",
@@ -6919,7 +7523,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of rolling stock and parts and accessories for rolling stock"
   },
   {
     "code": "46.18.50",
@@ -6935,7 +7540,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of audio and video equipment"
   },
   {
     "code": "46.18.91",
@@ -6951,7 +7557,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of waste"
   },
   {
     "code": "46.18.92",
@@ -6967,7 +7574,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of wall and floor coverings"
   },
   {
     "code": "46.18.93",
@@ -6983,7 +7591,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of musical instruments"
   },
   {
     "code": "46.18.99",
@@ -7003,7 +7612,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in the wholesale of other various particular products n.e.c."
   },
   {
     "code": "46.19.00",
@@ -7020,7 +7630,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       62,
       67
-    ]
+    ],
+    "descriptionEn": "Activities of agents involved in non-specialised wholesale"
   },
   {
     "code": "46.21.10",
@@ -7030,7 +7641,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.21.10"
-    ]
+    ],
+    "descriptionEn": "Wholesale of grains"
   },
   {
     "code": "46.21.21",
@@ -7040,7 +7652,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.21.21"
-    ]
+    ],
+    "descriptionEn": "Wholesale of unmanufactured tobacco"
   },
   {
     "code": "46.21.22",
@@ -7050,7 +7663,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.21.22"
-    ]
+    ],
+    "descriptionEn": "Wholesale of seeds and animal feeds"
   },
   {
     "code": "46.22.00",
@@ -7060,7 +7674,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.22.00"
-    ]
+    ],
+    "descriptionEn": "Wholesale of flowers and plants"
   },
   {
     "code": "46.23.00",
@@ -7070,7 +7685,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.23.00"
-    ]
+    ],
+    "descriptionEn": "Wholesale of live animals"
   },
   {
     "code": "46.24.01",
@@ -7080,7 +7696,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.24.20"
-    ]
+    ],
+    "descriptionEn": "Wholesale of fur skins"
   },
   {
     "code": "46.24.02",
@@ -7090,7 +7707,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.24.10"
-    ]
+    ],
+    "descriptionEn": "Wholesale of other hides and leather, other than fur skins"
   },
   {
     "code": "46.31.10",
@@ -7100,7 +7718,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.31.10"
-    ]
+    ],
+    "descriptionEn": "Wholesale of fresh fruit and vegetables"
   },
   {
     "code": "46.31.20",
@@ -7110,7 +7729,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.31.20"
-    ]
+    ],
+    "descriptionEn": "Wholesale of preserved or frozen fruit and vegetables"
   },
   {
     "code": "46.32.11",
@@ -7120,7 +7740,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.32.10"
-    ]
+    ],
+    "descriptionEn": "Wholesale of fresh meat"
   },
   {
     "code": "46.32.12",
@@ -7130,7 +7751,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.32.10"
-    ]
+    ],
+    "descriptionEn": "Wholesale of frozen or preserved meat"
   },
   {
     "code": "46.32.20",
@@ -7140,7 +7762,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.32.20"
-    ]
+    ],
+    "descriptionEn": "Wholesale of charcuterie and other meat products"
   },
   {
     "code": "46.32.31",
@@ -7150,7 +7773,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.38.10"
-    ]
+    ],
+    "descriptionEn": "Wholesale of fresh fish"
   },
   {
     "code": "46.32.32",
@@ -7160,7 +7784,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.38.20"
-    ]
+    ],
+    "descriptionEn": "Wholesale of preserved or frozen fish and fish products"
   },
   {
     "code": "46.33.10",
@@ -7173,7 +7798,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Wholesale of dairy products and eggs"
   },
   {
     "code": "46.33.20",
@@ -7183,7 +7809,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.33.20"
-    ]
+    ],
+    "descriptionEn": "Wholesale of edible oils and fats"
   },
   {
     "code": "46.34.10",
@@ -7193,7 +7820,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.34.10"
-    ]
+    ],
+    "descriptionEn": "Wholesale of alcoholic beverages"
   },
   {
     "code": "46.34.20",
@@ -7203,7 +7831,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.34.20"
-    ]
+    ],
+    "descriptionEn": "Wholesale of non-alcoholic beverages"
   },
   {
     "code": "46.35.01",
@@ -7216,7 +7845,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Wholesale of electronic cigarettes"
   },
   {
     "code": "46.35.09",
@@ -7229,7 +7859,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Wholesale of tobacco products n.e.c."
   },
   {
     "code": "46.36.00",
@@ -7239,7 +7870,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.36.00"
-    ]
+    ],
+    "descriptionEn": "Wholesale of sugar, chocolate and sugar confectionery"
   },
   {
     "code": "46.37.01",
@@ -7249,7 +7881,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.37.01"
-    ]
+    ],
+    "descriptionEn": "Wholesale of coffee"
   },
   {
     "code": "46.37.02",
@@ -7259,7 +7892,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.37.02"
-    ]
+    ],
+    "descriptionEn": "Wholesale of tea, cocoa and spices"
   },
   {
     "code": "46.38.00",
@@ -7272,7 +7906,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Wholesale of other food"
   },
   {
     "code": "46.39.00",
@@ -7285,7 +7920,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Non-specialised wholesale of food, beverages and tobacco"
   },
   {
     "code": "46.41.10",
@@ -7295,7 +7931,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.41.10"
-    ]
+    ],
+    "descriptionEn": "Wholesale of fabrics"
   },
   {
     "code": "46.41.20",
@@ -7305,7 +7942,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.41.20"
-    ]
+    ],
+    "descriptionEn": "Wholesale of yarn and haberdashery"
   },
   {
     "code": "46.41.90",
@@ -7315,7 +7953,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.41.90"
-    ]
+    ],
+    "descriptionEn": "Wholesale of other textiles"
   },
   {
     "code": "46.42.10",
@@ -7328,7 +7967,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Wholesale of clothing and clothing accessories"
   },
   {
     "code": "46.42.20",
@@ -7338,7 +7978,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.42.20"
-    ]
+    ],
+    "descriptionEn": "Wholesale of fur articles"
   },
   {
     "code": "46.42.30",
@@ -7351,7 +7992,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Wholesale of footwear"
   },
   {
     "code": "46.43.10",
@@ -7361,7 +8003,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.43.30"
-    ]
+    ],
+    "descriptionEn": "Wholesale of photographic and optical goods"
   },
   {
     "code": "46.43.20",
@@ -7371,7 +8014,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.43.10"
-    ]
+    ],
+    "descriptionEn": "Wholesale of radio and television equipment"
   },
   {
     "code": "46.43.30",
@@ -7384,7 +8028,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Wholesale of other electrical household appliances"
   },
   {
     "code": "46.44.10",
@@ -7394,7 +8039,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.44.20"
-    ]
+    ],
+    "descriptionEn": "Wholesale of chinaware"
   },
   {
     "code": "46.44.20",
@@ -7404,7 +8050,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.44.10"
-    ]
+    ],
+    "descriptionEn": "Wholesale of glassware"
   },
   {
     "code": "46.44.30",
@@ -7414,7 +8061,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.44.40"
-    ]
+    ],
+    "descriptionEn": "Wholesale of other household utensils, crockery and pottery"
   },
   {
     "code": "46.44.40",
@@ -7424,7 +8072,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.44.30"
-    ]
+    ],
+    "descriptionEn": "Wholesale of cleaning materials"
   },
   {
     "code": "46.45.00",
@@ -7434,7 +8083,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.45.00"
-    ]
+    ],
+    "descriptionEn": "Wholesale of perfume and cosmetics"
   },
   {
     "code": "46.46.10",
@@ -7444,7 +8094,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.46.10"
-    ]
+    ],
+    "descriptionEn": "Wholesale of basic pharmaceutical products and pharmaceutical preparations"
   },
   {
     "code": "46.46.20",
@@ -7457,7 +8108,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Wholesale of herbal remedies"
   },
   {
     "code": "46.46.31",
@@ -7470,7 +8122,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Wholesale of glasses, sunglasses and lenses"
   },
   {
     "code": "46.46.39",
@@ -7480,7 +8133,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.46.30"
-    ]
+    ],
+    "descriptionEn": "Wholesale of medical and orthopaedic goods n.e.c."
   },
   {
     "code": "46.47.10",
@@ -7494,7 +8148,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Wholesale of household, office and shop furniture"
   },
   {
     "code": "46.47.20",
@@ -7504,7 +8159,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.47.20"
-    ]
+    ],
+    "descriptionEn": "Wholesale of household, office and shop carpets"
   },
   {
     "code": "46.47.30",
@@ -7514,7 +8170,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.47.30"
-    ]
+    ],
+    "descriptionEn": "Wholesale of household, office and shop lighting equipment"
   },
   {
     "code": "46.48.00",
@@ -7524,7 +8181,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.48.00"
-    ]
+    ],
+    "descriptionEn": "Wholesale of watches and jewellery"
   },
   {
     "code": "46.49.10",
@@ -7534,7 +8192,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.49.10"
-    ]
+    ],
+    "descriptionEn": "Wholesale of paper, paperboard and stationery"
   },
   {
     "code": "46.49.21",
@@ -7548,7 +8207,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       67
-    ]
+    ],
+    "descriptionEn": "Wholesale of books"
   },
   {
     "code": "46.49.22",
@@ -7562,7 +8222,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       67
-    ]
+    ],
+    "descriptionEn": "Wholesale of magazines and newspapers"
   },
   {
     "code": "46.49.30",
@@ -7572,7 +8233,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.49.30"
-    ]
+    ],
+    "descriptionEn": "Wholesale of games, toys and baby equipment"
   },
   {
     "code": "46.49.41",
@@ -7582,7 +8244,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.49.40"
-    ]
+    ],
+    "descriptionEn": "Wholesale of bicycles"
   },
   {
     "code": "46.49.49",
@@ -7595,7 +8258,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Wholesale of other sports goods"
   },
   {
     "code": "46.49.50",
@@ -7605,7 +8269,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.49.50"
-    ]
+    ],
+    "descriptionEn": "Wholesale of leather goods and travel accessories"
   },
   {
     "code": "46.49.91",
@@ -7615,7 +8280,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.49.90"
-    ]
+    ],
+    "descriptionEn": "Wholesale in promotional items"
   },
   {
     "code": "46.49.92",
@@ -7625,7 +8291,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.49.90"
-    ]
+    ],
+    "descriptionEn": "Wholesale of party favours"
   },
   {
     "code": "46.49.99",
@@ -7639,7 +8306,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Wholesale of other various household goods n.e.c."
   },
   {
     "code": "46.50.10",
@@ -7649,7 +8317,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.51.00"
-    ]
+    ],
+    "descriptionEn": "Wholesale of computers, computer peripheral equipment and software"
   },
   {
     "code": "46.50.20",
@@ -7663,7 +8332,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Wholesale of telephone and communication equipment"
   },
   {
     "code": "46.50.30",
@@ -7673,7 +8343,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.66.00"
-    ]
+    ],
+    "descriptionEn": "Wholesale of other office machinery and equipment"
   },
   {
     "code": "46.61.00",
@@ -7683,7 +8354,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.61.00"
-    ]
+    ],
+    "descriptionEn": "Wholesale of agricultural machinery, equipment and supplies"
   },
   {
     "code": "46.62.00",
@@ -7693,7 +8365,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.62.00"
-    ]
+    ],
+    "descriptionEn": "Wholesale of machine tools"
   },
   {
     "code": "46.63.00",
@@ -7703,7 +8376,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.63.00"
-    ]
+    ],
+    "descriptionEn": "Wholesale of mining, construction and civil engineering machinery"
   },
   {
     "code": "46.64.11",
@@ -7716,7 +8390,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Wholesale of ships and boats"
   },
   {
     "code": "46.64.19",
@@ -7726,7 +8401,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.69.19"
-    ]
+    ],
+    "descriptionEn": "Wholesale of other transport equipment"
   },
   {
     "code": "46.64.20",
@@ -7736,7 +8412,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.69.20"
-    ]
+    ],
+    "descriptionEn": "Wholesale of electrical equipment for industrial installations"
   },
   {
     "code": "46.64.30",
@@ -7746,7 +8423,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.69.30"
-    ]
+    ],
+    "descriptionEn": "Wholesale of equipment for hairdressers, gyms, solariums and beauty centres"
   },
   {
     "code": "46.64.40",
@@ -7756,7 +8434,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.64.00"
-    ]
+    ],
+    "descriptionEn": "Wholesale of textile, leather and laundry machinery"
   },
   {
     "code": "46.64.51",
@@ -7766,7 +8445,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.69.99"
-    ]
+    ],
+    "descriptionEn": "Wholesale of machinery and equipment for restaurants and bars"
   },
   {
     "code": "46.64.59",
@@ -7776,7 +8456,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.69.99"
-    ]
+    ],
+    "descriptionEn": "Wholesale of other machinery for the food and beverages industry"
   },
   {
     "code": "46.64.60",
@@ -7786,7 +8467,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.69.99"
-    ]
+    ],
+    "descriptionEn": "Wholesale of cleaning machines"
   },
   {
     "code": "46.64.91",
@@ -7799,7 +8481,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Wholesale of measuring instruments and equipment"
   },
   {
     "code": "46.64.92",
@@ -7809,7 +8492,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.69.93"
-    ]
+    ],
+    "descriptionEn": "Wholesale of attractions for amusement and theme parks and video game machines"
   },
   {
     "code": "46.64.99",
@@ -7823,7 +8507,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Wholesale of other various machinery and equipment n.e.c."
   },
   {
     "code": "46.71.10",
@@ -7836,7 +8521,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Wholesale of cars and light motor vehicles"
   },
   {
     "code": "46.71.20",
@@ -7846,7 +8532,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "45.19.01"
-    ]
+    ],
+    "descriptionEn": "Wholesale of other motor vehicles"
   },
   {
     "code": "46.72.00",
@@ -7856,7 +8543,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "45.31.01"
-    ]
+    ],
+    "descriptionEn": "Wholesale of motor vehicle parts and accessories"
   },
   {
     "code": "46.73.10",
@@ -7866,7 +8554,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "45.40.11"
-    ]
+    ],
+    "descriptionEn": "Wholesale of motorcycles"
   },
   {
     "code": "46.73.20",
@@ -7876,7 +8565,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "45.40.21"
-    ]
+    ],
+    "descriptionEn": "Wholesale of motorcycles parts and accessories"
   },
   {
     "code": "46.81.00",
@@ -7886,7 +8576,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.71.00"
-    ]
+    ],
+    "descriptionEn": "Wholesale of solid, liquid and gaseous fuels and related products"
   },
   {
     "code": "46.82.10",
@@ -7896,7 +8587,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.72.10"
-    ]
+    ],
+    "descriptionEn": "Wholesale of ferrous metals and ferrous metal ores"
   },
   {
     "code": "46.82.21",
@@ -7906,7 +8598,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.72.20"
-    ]
+    ],
+    "descriptionEn": "Cash-for-gold wholesale activities"
   },
   {
     "code": "46.82.29",
@@ -7919,7 +8612,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Wholesale of other non-ferrous metals and non-ferrous metal ores"
   },
   {
     "code": "46.83.10",
@@ -7929,7 +8623,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.73.10"
-    ]
+    ],
+    "descriptionEn": "Wholesale of wood"
   },
   {
     "code": "46.83.21",
@@ -7939,7 +8634,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.73.40"
-    ]
+    ],
+    "descriptionEn": "Wholesale of paints, varnishes and lacquers"
   },
   {
     "code": "46.83.22",
@@ -7953,7 +8649,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Wholesale wallpaper and floor coverings"
   },
   {
     "code": "46.83.23",
@@ -7963,7 +8660,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.73.23"
-    ]
+    ],
+    "descriptionEn": "Wholesale of doors, windows and shutters"
   },
   {
     "code": "46.83.29",
@@ -7977,7 +8675,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Wholesale of other construction materials"
   },
   {
     "code": "46.83.30",
@@ -7987,7 +8686,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.73.22"
-    ]
+    ],
+    "descriptionEn": "Wholesale of sanitary equipment"
   },
   {
     "code": "46.84.10",
@@ -7997,7 +8697,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.74.10"
-    ]
+    ],
+    "descriptionEn": "Wholesale of hardware equipment and supplies"
   },
   {
     "code": "46.84.20",
@@ -8007,7 +8708,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.74.20"
-    ]
+    ],
+    "descriptionEn": "Wholesale of plumbing and heating equipment and supplies"
   },
   {
     "code": "46.85.01",
@@ -8017,7 +8719,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.75.01"
-    ]
+    ],
+    "descriptionEn": "Wholesale of fertilisers and agrochemical products"
   },
   {
     "code": "46.85.02",
@@ -8027,7 +8730,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.75.02"
-    ]
+    ],
+    "descriptionEn": "Wholesale of e-liquids for electronic cigarettes"
   },
   {
     "code": "46.85.09",
@@ -8037,7 +8741,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.75.02"
-    ]
+    ],
+    "descriptionEn": "Wholesale of other chemical products"
   },
   {
     "code": "46.86.10",
@@ -8047,7 +8752,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.76.20"
-    ]
+    ],
+    "descriptionEn": "Wholesale of plastic materials in primary forms and rubber"
   },
   {
     "code": "46.86.20",
@@ -8057,7 +8763,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.76.10"
-    ]
+    ],
+    "descriptionEn": "Wholesale of textile fibres"
   },
   {
     "code": "46.86.30",
@@ -8067,7 +8774,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.76.30"
-    ]
+    ],
+    "descriptionEn": "Wholesale of packaging articles"
   },
   {
     "code": "46.86.90",
@@ -8077,7 +8785,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.76.90"
-    ]
+    ],
+    "descriptionEn": "Wholesale of other intermediate products n.e.c."
   },
   {
     "code": "46.87.10",
@@ -8087,7 +8796,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.77.10"
-    ]
+    ],
+    "descriptionEn": "Wholesale of metal waste and scrap"
   },
   {
     "code": "46.87.90",
@@ -8097,13 +8807,15 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.77.20"
-    ]
+    ],
+    "descriptionEn": "Wholesale of other waste and scrap"
   },
   {
     "code": "46.89.00",
     "description": "Commercio all'ingrosso specializzato di altri prodotti n.c.a.",
     "status": "needs-review",
-    "reason": "Istat marks the ATECO 2025 crosswalk as partial for this code."
+    "reason": "Istat marks the ATECO 2025 crosswalk as partial for this code.",
+    "descriptionEn": "Other specialised wholesale n.e.c."
   },
   {
     "code": "46.90.00",
@@ -8113,7 +8825,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "46.90.00"
-    ]
+    ],
+    "descriptionEn": "Non-specialised wholesale trade"
   },
   {
     "code": "47.11.01",
@@ -8133,7 +8846,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Non-specialised retail sale of predominately frozen food"
   },
   {
     "code": "47.11.02",
@@ -8157,7 +8871,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Non-specialised retail sale of predominately non-frozen food, beverages and tobacco"
   },
   {
     "code": "47.12.10",
@@ -8183,7 +8898,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Non-specialised retail sale of predominately information equipment and electrical household appliances"
   },
   {
     "code": "47.12.20",
@@ -8209,7 +8925,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Non-specialised retail sale of predominately furniture and household goods"
   },
   {
     "code": "47.12.30",
@@ -8235,7 +8952,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Non-specialised retail sale of predominately hardware, building materials and plants"
   },
   {
     "code": "47.12.40",
@@ -8261,7 +8979,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Non-specialised retail sale of predominately cosmetic articles, toilet articles and detergents, stationery and games"
   },
   {
     "code": "47.12.50",
@@ -8287,7 +9006,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Non-specialised retail sale of predominately clothing and footwear"
   },
   {
     "code": "47.12.90",
@@ -8314,7 +9034,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Other non-specialised retail sale n.e.c."
   },
   {
     "code": "47.21.01",
@@ -8332,7 +9053,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Retail sale of fresh fruit and vegetables"
   },
   {
     "code": "47.21.02",
@@ -8350,7 +9072,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Retail sale of dried and preserved fruit and vegetables"
   },
   {
     "code": "47.22.00",
@@ -8369,7 +9092,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Retail sale of meat and meat products"
   },
   {
     "code": "47.23.00",
@@ -8387,7 +9111,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Retail sale of fish, crustaceans and molluscs"
   },
   {
     "code": "47.24.10",
@@ -8405,7 +9130,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Retail sale of bread"
   },
   {
     "code": "47.24.20",
@@ -8423,7 +9149,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Retail sale of cake and confectionery"
   },
   {
     "code": "47.25.00",
@@ -8441,7 +9168,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Retail sale of beverages"
   },
   {
     "code": "47.26.01",
@@ -8454,7 +9182,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Retail sale of tobacco in any form"
   },
   {
     "code": "47.26.02",
@@ -8475,7 +9204,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of electronic cigarettes and e-liquids"
   },
   {
     "code": "47.26.09",
@@ -8496,7 +9226,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of other smoking accessories"
   },
   {
     "code": "47.27.10",
@@ -8514,7 +9245,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Retail sale of milk and dairy products"
   },
   {
     "code": "47.27.20",
@@ -8532,7 +9264,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Retail sale of coffee"
   },
   {
     "code": "47.27.30",
@@ -8550,7 +9283,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Retail sale of food supplements and dietetic products"
   },
   {
     "code": "47.27.90",
@@ -8568,7 +9302,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Retail sale of other food n.e.c."
   },
   {
     "code": "47.30.00",
@@ -8578,7 +9313,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Wholesale and retail trade",
     "legacyCodes": [
       "47.30.00"
-    ]
+    ],
+    "descriptionEn": "Retail sale of automotive fuel"
   },
   {
     "code": "47.40.10",
@@ -8596,7 +9332,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of computers, peripheral equipment and software"
   },
   {
     "code": "47.40.20",
@@ -8614,7 +9351,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of telephone and communication equipment"
   },
   {
     "code": "47.40.30",
@@ -8632,7 +9370,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of audio and video equipment"
   },
   {
     "code": "47.51.10",
@@ -8650,7 +9389,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of apparel and furnishing type fabrics"
   },
   {
     "code": "47.51.20",
@@ -8668,7 +9408,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of yarn and haberdashery"
   },
   {
     "code": "47.52.10",
@@ -8688,7 +9429,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of hardware, paints, glass, electrical and plumbing material and equipment"
   },
   {
     "code": "47.52.20",
@@ -8707,7 +9449,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of sanitary and heating equipment"
   },
   {
     "code": "47.52.31",
@@ -8725,7 +9468,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of doors and windows"
   },
   {
     "code": "47.52.32",
@@ -8744,7 +9488,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of other building material, bricks and tiles n.e.c."
   },
   {
     "code": "47.52.40",
@@ -8762,7 +9507,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of garden and landscaping equipment"
   },
   {
     "code": "47.53.11",
@@ -8782,7 +9528,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of carpets and rugs"
   },
   {
     "code": "47.53.12",
@@ -8801,7 +9548,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail trade of curtains and net curtains"
   },
   {
     "code": "47.53.20",
@@ -8819,7 +9567,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of wall and floor coverings"
   },
   {
     "code": "47.54.00",
@@ -8837,7 +9586,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of electrical household appliances"
   },
   {
     "code": "47.55.10",
@@ -8855,7 +9605,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of household furniture"
   },
   {
     "code": "47.55.20",
@@ -8875,7 +9626,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of other furniture"
   },
   {
     "code": "47.55.30",
@@ -8893,7 +9645,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of lighting equipment"
   },
   {
     "code": "47.55.40",
@@ -8911,7 +9664,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of tableware and kitchenware"
   },
   {
     "code": "47.55.90",
@@ -8933,7 +9687,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of baby equipment and other household goods"
   },
   {
     "code": "47.61.00",
@@ -8952,7 +9707,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of books"
   },
   {
     "code": "47.62.10",
@@ -8971,7 +9727,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of newspapers, and other periodical publications"
   },
   {
     "code": "47.62.20",
@@ -8990,7 +9747,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of stationery"
   },
   {
     "code": "47.63.10",
@@ -9008,7 +9766,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of boats"
   },
   {
     "code": "47.63.21",
@@ -9026,7 +9785,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail of bicycles"
   },
   {
     "code": "47.63.29",
@@ -9045,7 +9805,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail of other sporting equipment"
   },
   {
     "code": "47.64.00",
@@ -9064,7 +9825,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of games and toys"
   },
   {
     "code": "47.69.11",
@@ -9082,7 +9844,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of recorded media"
   },
   {
     "code": "47.69.12",
@@ -9100,7 +9863,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of musical instruments"
   },
   {
     "code": "47.69.20",
@@ -9119,7 +9883,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of philately, numismatics and collectors' items"
   },
   {
     "code": "47.69.30",
@@ -9137,7 +9902,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of art supplies"
   },
   {
     "code": "47.69.91",
@@ -9153,7 +9919,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Retail sale of works of art"
   },
   {
     "code": "47.69.99",
@@ -9171,7 +9938,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of other various cultural and recreational goods n.e.c."
   },
   {
     "code": "47.71.10",
@@ -9190,7 +9958,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of clothing for adults"
   },
   {
     "code": "47.71.20",
@@ -9208,7 +9977,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of clothing for babies and children"
   },
   {
     "code": "47.71.30",
@@ -9226,7 +9996,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of underwear"
   },
   {
     "code": "47.71.40",
@@ -9244,7 +10015,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of leather and fur wearing apparel"
   },
   {
     "code": "47.71.50",
@@ -9263,7 +10035,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of clothing accessories"
   },
   {
     "code": "47.72.11",
@@ -9281,7 +10054,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of footwear and footwear accessories for adults"
   },
   {
     "code": "47.72.12",
@@ -9299,7 +10073,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of footwear and footwear accessories for babies and children"
   },
   {
     "code": "47.72.20",
@@ -9317,7 +10092,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of leather goods and travel accessories"
   },
   {
     "code": "47.73.10",
@@ -9331,7 +10107,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Retail sale of pharmaceutical products subject to medical prescription"
   },
   {
     "code": "47.73.20",
@@ -9349,7 +10126,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of herbal remedies"
   },
   {
     "code": "47.73.90",
@@ -9366,7 +10144,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Retail sale of other pharmaceutical products"
   },
   {
     "code": "47.74.01",
@@ -9384,7 +10163,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of glasses, sunglasses and lenses"
   },
   {
     "code": "47.74.09",
@@ -9402,7 +10182,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of other medical and orthopaedic goods"
   },
   {
     "code": "47.75.00",
@@ -9421,7 +10202,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of cosmetic and toilet articles"
   },
   {
     "code": "47.76.10",
@@ -9440,7 +10222,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of flowers, plants and fertilisers"
   },
   {
     "code": "47.76.20",
@@ -9459,7 +10242,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of pets and pet food"
   },
   {
     "code": "47.77.00",
@@ -9477,7 +10261,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of watches and jewellery"
   },
   {
     "code": "47.78.10",
@@ -9495,7 +10280,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of photographic and optical equipment"
   },
   {
     "code": "47.78.21",
@@ -9515,7 +10301,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of souvenirs"
   },
   {
     "code": "47.78.22",
@@ -9534,7 +10321,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of craftwork"
   },
   {
     "code": "47.78.23",
@@ -9552,7 +10340,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of religious articles"
   },
   {
     "code": "47.78.24",
@@ -9570,7 +10359,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of imitation jewellery"
   },
   {
     "code": "47.78.25",
@@ -9589,7 +10379,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of party favours"
   },
   {
     "code": "47.78.30",
@@ -9607,7 +10398,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of sources for household heating"
   },
   {
     "code": "47.78.40",
@@ -9626,7 +10418,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of cleaning products"
   },
   {
     "code": "47.78.91",
@@ -9644,7 +10437,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of packaging articles"
   },
   {
     "code": "47.78.92",
@@ -9662,7 +10456,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of funeral and cemetery articles"
   },
   {
     "code": "47.78.93",
@@ -9680,7 +10475,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of sex articles for adults"
   },
   {
     "code": "47.78.99",
@@ -9700,7 +10496,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of other various new goods n.e.c."
   },
   {
     "code": "47.79.10",
@@ -9718,7 +10515,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of second-hand books"
   },
   {
     "code": "47.79.20",
@@ -9737,7 +10535,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of antiques and second-hand furniture"
   },
   {
     "code": "47.79.31",
@@ -9757,7 +10556,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of second-hand clothes"
   },
   {
     "code": "47.79.32",
@@ -9776,7 +10576,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of second-hand watches and jewellery"
   },
   {
     "code": "47.79.39",
@@ -9799,7 +10600,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       54
-    ]
+    ],
+    "descriptionEn": "Retail sale of other second-hand goods n.e.c."
   },
   {
     "code": "47.81.10",
@@ -9809,7 +10611,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "45.11.01"
-    ]
+    ],
+    "descriptionEn": "Retail sale of cars and light motor vehicles"
   },
   {
     "code": "47.81.20",
@@ -9819,7 +10622,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "45.19.01"
-    ]
+    ],
+    "descriptionEn": "Retail sale of other motor vehicles"
   },
   {
     "code": "47.82.00",
@@ -9829,7 +10633,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "45.32.00"
-    ]
+    ],
+    "descriptionEn": "Retail sale of motor vehicle parts and accessories"
   },
   {
     "code": "47.83.10",
@@ -9839,7 +10644,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "45.40.11"
-    ]
+    ],
+    "descriptionEn": "Retail sale of motorcycles"
   },
   {
     "code": "47.83.20",
@@ -9849,7 +10655,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "45.40.21"
-    ]
+    ],
+    "descriptionEn": "Retail sale of motorcycle parts and accessories"
   },
   {
     "code": "47.91.10",
@@ -9872,7 +10679,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       67
-    ]
+    ],
+    "descriptionEn": "Intermediation service activities for non-specialised retail sale of second-hand goods"
   },
   {
     "code": "47.91.20",
@@ -9902,7 +10710,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       67
-    ]
+    ],
+    "descriptionEn": "Intermediation service activities for non-specialised retail sale of new goods"
   },
   {
     "code": "47.92.10",
@@ -9935,7 +10744,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       67
-    ]
+    ],
+    "descriptionEn": "Intermediation service activities for specialised retail sale of food and beverages"
   },
   {
     "code": "47.92.21",
@@ -9957,7 +10767,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       67
-    ]
+    ],
+    "descriptionEn": "Intermediation service activities for specialised retail sale of second-hand motor vehicles and motorcycles"
   },
   {
     "code": "47.92.22",
@@ -9978,7 +10789,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       67
-    ]
+    ],
+    "descriptionEn": "Intermediation service activities for specialised retail sale of motor vehicle and motorcycle second-hand parts and accessories"
   },
   {
     "code": "47.92.29",
@@ -10000,7 +10812,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       67
-    ]
+    ],
+    "descriptionEn": "Intermediation service activities for specialised retail sale of other second-hand goods"
   },
   {
     "code": "47.92.31",
@@ -10021,7 +10834,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       67
-    ]
+    ],
+    "descriptionEn": "Intermediation service activities for specialised retail sale of new motor vehicles"
   },
   {
     "code": "47.92.32",
@@ -10041,7 +10855,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       67
-    ]
+    ],
+    "descriptionEn": "Intermediation service activities for specialised retail sale of new motor vehicle parts and accessories"
   },
   {
     "code": "47.92.33",
@@ -10061,7 +10876,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       67
-    ]
+    ],
+    "descriptionEn": "Intermediation service activities for specialised retail sale of new motorcycles, motorcycle parts and accessories"
   },
   {
     "code": "47.92.34",
@@ -10088,7 +10904,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       67
-    ]
+    ],
+    "descriptionEn": "Intermediation service activities for specialised retail sale of new electrical household appliances and other household goods"
   },
   {
     "code": "47.92.35",
@@ -10120,7 +10937,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       67
-    ]
+    ],
+    "descriptionEn": "Intermediation service activities for specialised retail sale of new textiles, clothing and footwear"
   },
   {
     "code": "47.92.36",
@@ -10144,7 +10962,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       67
-    ]
+    ],
+    "descriptionEn": "Intermediation service activities for specialised retail sale of new cosmetic and toilet articles"
   },
   {
     "code": "47.92.39",
@@ -10211,7 +11030,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       67
-    ]
+    ],
+    "descriptionEn": "Intermediation service activities for specialised retail sale of new goods n.e.c."
   },
   {
     "code": "49.11.00",
@@ -10221,7 +11041,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "49.10.00"
-    ]
+    ],
+    "descriptionEn": "Passenger heavy rail transport"
   },
   {
     "code": "49.12.00",
@@ -10235,7 +11056,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Other passenger rail transport"
   },
   {
     "code": "49.20.00",
@@ -10245,7 +11067,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "49.20.00"
-    ]
+    ],
+    "descriptionEn": "Freight rail transport"
   },
   {
     "code": "49.31.01",
@@ -10258,7 +11081,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Scheduled passenger transport by road for sightseeing"
   },
   {
     "code": "49.31.02",
@@ -10271,7 +11095,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Other scheduled passenger transport by road"
   },
   {
     "code": "49.32.01",
@@ -10281,7 +11106,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "49.39.09"
-    ]
+    ],
+    "descriptionEn": "Non-scheduled passenger transport by road for sightseeing"
   },
   {
     "code": "49.32.02",
@@ -10291,7 +11117,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "49.39.09"
-    ]
+    ],
+    "descriptionEn": "Other non-scheduled passenger transport by road"
   },
   {
     "code": "49.33.10",
@@ -10301,7 +11128,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "49.32.10"
-    ]
+    ],
+    "descriptionEn": "Taxi services"
   },
   {
     "code": "49.33.20",
@@ -10311,7 +11139,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "49.32.20"
-    ]
+    ],
+    "descriptionEn": "Private hire vehicles with driver"
   },
   {
     "code": "49.34.00",
@@ -10327,7 +11156,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       67,
       86
-    ]
+    ],
+    "descriptionEn": "Passenger transport by cableways and ski lifts"
   },
   {
     "code": "49.39.00",
@@ -10337,7 +11167,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "49.39.09"
-    ]
+    ],
+    "descriptionEn": "Other passenger land transport n.e.c."
   },
   {
     "code": "49.41.00",
@@ -10347,7 +11178,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "49.41.00"
-    ]
+    ],
+    "descriptionEn": "Freight transport by road"
   },
   {
     "code": "49.42.00",
@@ -10357,7 +11189,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "49.42.00"
-    ]
+    ],
+    "descriptionEn": "Removal services"
   },
   {
     "code": "49.50.10",
@@ -10367,7 +11200,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "49.50.10"
-    ]
+    ],
+    "descriptionEn": "Transport of gases via pipeline"
   },
   {
     "code": "49.50.20",
@@ -10377,7 +11211,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "49.50.20"
-    ]
+    ],
+    "descriptionEn": "Transport of liquids via pipeline"
   },
   {
     "code": "50.10.00",
@@ -10387,7 +11222,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "50.10.00"
-    ]
+    ],
+    "descriptionEn": "Sea and coastal passenger water transport"
   },
   {
     "code": "50.20.00",
@@ -10397,7 +11233,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "50.20.00"
-    ]
+    ],
+    "descriptionEn": "Sea and coastal freight water transport"
   },
   {
     "code": "50.30.00",
@@ -10407,7 +11244,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "50.30.00"
-    ]
+    ],
+    "descriptionEn": "Inland passenger water transport"
   },
   {
     "code": "50.40.00",
@@ -10417,7 +11255,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "50.40.00"
-    ]
+    ],
+    "descriptionEn": "Inland freight water transport"
   },
   {
     "code": "51.10.10",
@@ -10427,7 +11266,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "51.10.10"
-    ]
+    ],
+    "descriptionEn": "Scheduled air transport of passengers"
   },
   {
     "code": "51.10.20",
@@ -10437,7 +11277,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "51.10.20"
-    ]
+    ],
+    "descriptionEn": "Non-scheduled air transport of passengers"
   },
   {
     "code": "51.21.00",
@@ -10447,7 +11288,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "51.21.00"
-    ]
+    ],
+    "descriptionEn": "Freight air transport"
   },
   {
     "code": "51.22.00",
@@ -10457,7 +11299,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "51.22.00"
-    ]
+    ],
+    "descriptionEn": "Space transport"
   },
   {
     "code": "52.10.10",
@@ -10467,7 +11310,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "52.10.10"
-    ]
+    ],
+    "descriptionEn": "Operation of non-refrigerated storage and warehouse facilities"
   },
   {
     "code": "52.10.20",
@@ -10477,7 +11321,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "52.10.20"
-    ]
+    ],
+    "descriptionEn": "Operation of refrigerated warehouses and cool stores"
   },
   {
     "code": "52.21.10",
@@ -10487,7 +11332,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "52.21.10"
-    ]
+    ],
+    "descriptionEn": "Operation of railroad infrastructure and rail related facilities"
   },
   {
     "code": "52.21.20",
@@ -10497,7 +11343,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "52.21.20"
-    ]
+    ],
+    "descriptionEn": "Operation and maintenance of roads"
   },
   {
     "code": "52.21.30",
@@ -10507,7 +11354,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "52.21.30"
-    ]
+    ],
+    "descriptionEn": "Operation of bus stations"
   },
   {
     "code": "52.21.40",
@@ -10517,7 +11365,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "52.21.40"
-    ]
+    ],
+    "descriptionEn": "Operation of stations for the handling of goods"
   },
   {
     "code": "52.21.50",
@@ -10527,7 +11376,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "52.21.50"
-    ]
+    ],
+    "descriptionEn": "Operation of parking lots and garages"
   },
   {
     "code": "52.21.60",
@@ -10537,7 +11387,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "52.21.60"
-    ]
+    ],
+    "descriptionEn": "Towing and roadside assistance"
   },
   {
     "code": "52.21.90",
@@ -10547,7 +11398,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "52.21.90"
-    ]
+    ],
+    "descriptionEn": "Other service activities incidental to land transportation"
   },
   {
     "code": "52.22.01",
@@ -10557,7 +11409,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "52.22.01"
-    ]
+    ],
+    "descriptionEn": "Liquefaction and regasification of natural gas for the purpose of water transportation"
   },
   {
     "code": "52.22.09",
@@ -10570,7 +11423,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Other service activities incidental to water transportation"
   },
   {
     "code": "52.23.00",
@@ -10580,7 +11434,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "52.23.00"
-    ]
+    ],
+    "descriptionEn": "Service activities incidental to air transportation"
   },
   {
     "code": "52.24.10",
@@ -10590,7 +11445,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "52.24.10"
-    ]
+    ],
+    "descriptionEn": "Cargo handling incidental to air transportation"
   },
   {
     "code": "52.24.20",
@@ -10600,7 +11456,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "52.24.20"
-    ]
+    ],
+    "descriptionEn": "Cargo handling incidental to water transportation"
   },
   {
     "code": "52.24.30",
@@ -10610,7 +11467,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "52.24.30"
-    ]
+    ],
+    "descriptionEn": "Cargo handling incidental to rail transportation"
   },
   {
     "code": "52.24.40",
@@ -10623,7 +11481,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Cargo handling incidental to other land transportation"
   },
   {
     "code": "52.25.01",
@@ -10633,7 +11492,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "52.29.22"
-    ]
+    ],
+    "descriptionEn": "Logistics service activities for works of art"
   },
   {
     "code": "52.25.09",
@@ -10646,7 +11506,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Other logistics service activities"
   },
   {
     "code": "52.26.01",
@@ -10659,7 +11520,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Activities of customs agents"
   },
   {
     "code": "52.26.02",
@@ -10672,7 +11534,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Freight forwarding services"
   },
   {
     "code": "52.31.00",
@@ -10690,7 +11553,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       67
-    ]
+    ],
+    "descriptionEn": "Intermediation service activities for freight transportation"
   },
   {
     "code": "52.32.00",
@@ -10713,7 +11577,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       67
-    ]
+    ],
+    "descriptionEn": "Intermediation service activities for passenger transportation"
   },
   {
     "code": "53.10.00",
@@ -10723,7 +11588,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "53.10.00"
-    ]
+    ],
+    "descriptionEn": "Postal activities under universal service obligation"
   },
   {
     "code": "53.20.00",
@@ -10736,7 +11602,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Other postal and courier activities"
   },
   {
     "code": "53.30.00",
@@ -10754,7 +11621,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       67
-    ]
+    ],
+    "descriptionEn": "Intermediation service activities for postal and courier activities"
   },
   {
     "code": "55.10.00",
@@ -10767,7 +11635,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Hotels and similar accommodation"
   },
   {
     "code": "55.20.10",
@@ -10777,7 +11646,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "55.20.20"
-    ]
+    ],
+    "descriptionEn": "Accommodation in hostels"
   },
   {
     "code": "55.20.20",
@@ -10787,7 +11657,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "55.20.30"
-    ]
+    ],
+    "descriptionEn": "Accommodation in mountain huts and lodges"
   },
   {
     "code": "55.20.31",
@@ -10800,7 +11671,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Religious accommodation"
   },
   {
     "code": "55.20.32",
@@ -10813,7 +11685,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Other social accommodation"
   },
   {
     "code": "55.20.41",
@@ -10825,7 +11698,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Bed and breakfast units"
   },
   {
     "code": "55.20.42",
@@ -10837,7 +11711,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Accommodation by private households"
   },
   {
     "code": "55.20.51",
@@ -10847,7 +11722,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "55.20.52"
-    ]
+    ],
+    "descriptionEn": "Accommodation on farms"
   },
   {
     "code": "55.20.52",
@@ -10859,7 +11735,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Accommodation on fish farms"
   },
   {
     "code": "55.30.01",
@@ -10869,7 +11746,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "55.30.00"
-    ]
+    ],
+    "descriptionEn": "Camping grounds"
   },
   {
     "code": "55.30.02",
@@ -10882,7 +11760,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Camping villages, including glamping"
   },
   {
     "code": "55.30.03",
@@ -10892,7 +11771,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "55.30.00"
-    ]
+    ],
+    "descriptionEn": "Recreational vehicle parks"
   },
   {
     "code": "55.30.04",
@@ -10902,7 +11782,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "55.30.00"
-    ]
+    ],
+    "descriptionEn": "Marina resorts"
   },
   {
     "code": "55.40.00",
@@ -10921,7 +11802,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       67
-    ]
+    ],
+    "descriptionEn": "Intermediation service activities for accommodation"
   },
   {
     "code": "55.90.00",
@@ -10936,7 +11818,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       86
-    ]
+    ],
+    "descriptionEn": "Other accommodation"
   },
   {
     "code": "56.11.11",
@@ -10948,7 +11831,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Table-service restaurants, other than ice cream parlours and pastry shops"
   },
   {
     "code": "56.11.12",
@@ -10962,7 +11846,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       67
-    ]
+    ],
+    "descriptionEn": "Self-service or takeaway restaurants, other than ice cream parlours and pastry shops"
   },
   {
     "code": "56.11.21",
@@ -10972,7 +11857,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "56.10.30"
-    ]
+    ],
+    "descriptionEn": "Table-service ice cream parlours"
   },
   {
     "code": "56.11.22",
@@ -10982,7 +11868,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "56.10.30"
-    ]
+    ],
+    "descriptionEn": "Self-service or take-away ice cream parlours"
   },
   {
     "code": "56.11.23",
@@ -10992,7 +11879,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "56.10.30"
-    ]
+    ],
+    "descriptionEn": "Table-service pastry shops"
   },
   {
     "code": "56.11.24",
@@ -11002,7 +11890,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "56.10.30"
-    ]
+    ],
+    "descriptionEn": "Self-service or takeaway pastry shops"
   },
   {
     "code": "56.11.91",
@@ -11012,7 +11901,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "56.10.12"
-    ]
+    ],
+    "descriptionEn": "Restaurant activities on the premises on farms"
   },
   {
     "code": "56.11.92",
@@ -11024,7 +11914,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Restaurant activities on the premises on fish farms"
   },
   {
     "code": "56.11.93",
@@ -11034,7 +11925,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "56.10.50"
-    ]
+    ],
+    "descriptionEn": "Restaurant activities on transport equipment"
   },
   {
     "code": "56.12.01",
@@ -11044,7 +11936,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "56.10.42"
-    ]
+    ],
+    "descriptionEn": "Mobile food service activities by restaurants and other similar food operators"
   },
   {
     "code": "56.12.02",
@@ -11054,7 +11947,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "56.10.41"
-    ]
+    ],
+    "descriptionEn": "Mobile food service activities by ice cream vendors"
   },
   {
     "code": "56.12.03",
@@ -11064,7 +11958,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "56.10.41"
-    ]
+    ],
+    "descriptionEn": "Mobile food service activities by pastry vendors"
   },
   {
     "code": "56.21.01",
@@ -11074,7 +11969,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "56.21.00"
-    ]
+    ],
+    "descriptionEn": "Event catering activities on the premises of the client organisation"
   },
   {
     "code": "56.21.02",
@@ -11084,7 +11980,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "56.21.00"
-    ]
+    ],
+    "descriptionEn": "Event catering activities on the premises of catering halls"
   },
   {
     "code": "56.22.01",
@@ -11094,7 +11991,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "56.29.20"
-    ]
+    ],
+    "descriptionEn": "Contract catering service activities"
   },
   {
     "code": "56.22.02",
@@ -11104,7 +12002,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "56.29.10"
-    ]
+    ],
+    "descriptionEn": "Other food service activities"
   },
   {
     "code": "56.30.01",
@@ -11114,7 +12013,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "56.30.00"
-    ]
+    ],
+    "descriptionEn": "Beverage serving activities in bars and coffee houses"
   },
   {
     "code": "56.30.02",
@@ -11124,7 +12024,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "56.30.00"
-    ]
+    ],
+    "descriptionEn": "Beverage serving activities in cocktail lounges"
   },
   {
     "code": "56.30.03",
@@ -11134,7 +12035,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "56.30.00"
-    ]
+    ],
+    "descriptionEn": "Mobile beverage serving activities"
   },
   {
     "code": "56.30.04",
@@ -11144,7 +12046,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "56.30.00"
-    ]
+    ],
+    "descriptionEn": "Bar activities on transport equipment"
   },
   {
     "code": "56.40.00",
@@ -11162,7 +12065,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       67
-    ]
+    ],
+    "descriptionEn": "Intermediation service activities for food and beverage services activities"
   },
   {
     "code": "58.11.00",
@@ -11172,7 +12076,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "58.11.00"
-    ]
+    ],
+    "descriptionEn": "Publishing of books"
   },
   {
     "code": "58.12.00",
@@ -11182,7 +12087,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "58.13.00"
-    ]
+    ],
+    "descriptionEn": "Publishing of newspapers"
   },
   {
     "code": "58.13.00",
@@ -11192,7 +12098,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "58.14.00"
-    ]
+    ],
+    "descriptionEn": "Publishing of journals and periodicals"
   },
   {
     "code": "58.19.00",
@@ -11206,7 +12113,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Other publishing activities, except software publishing"
   },
   {
     "code": "58.21.00",
@@ -11224,7 +12132,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       67
-    ]
+    ],
+    "descriptionEn": "Publishing of video games"
   },
   {
     "code": "58.29.00",
@@ -11242,7 +12151,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       67
-    ]
+    ],
+    "descriptionEn": "Other software publishing"
   },
   {
     "code": "59.11.00",
@@ -11252,7 +12162,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "59.11.00"
-    ]
+    ],
+    "descriptionEn": "Motion picture, video and television programme production activities"
   },
   {
     "code": "59.12.00",
@@ -11262,7 +12173,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "59.12.00"
-    ]
+    ],
+    "descriptionEn": "Motion picture, video and television programme post-production activities"
   },
   {
     "code": "59.13.00",
@@ -11272,7 +12184,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "59.13.00"
-    ]
+    ],
+    "descriptionEn": "Motion picture and video distribution activities"
   },
   {
     "code": "59.14.00",
@@ -11282,7 +12195,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "59.14.00"
-    ]
+    ],
+    "descriptionEn": "Motion picture projection activities"
   },
   {
     "code": "59.20.10",
@@ -11292,7 +12206,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "59.20.30"
-    ]
+    ],
+    "descriptionEn": "Sound recording activities"
   },
   {
     "code": "59.20.20",
@@ -11305,7 +12220,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Music publishing activities"
   },
   {
     "code": "60.10.00",
@@ -11315,7 +12231,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "60.10.00"
-    ]
+    ],
+    "descriptionEn": "Radio broadcasting and audio distribution activities"
   },
   {
     "code": "60.20.00",
@@ -11329,7 +12246,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Television programming, broadcasting and video distribution activities"
   },
   {
     "code": "60.31.00",
@@ -11339,7 +12257,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "63.91.00"
-    ]
+    ],
+    "descriptionEn": "News agency activities"
   },
   {
     "code": "60.39.00",
@@ -11358,7 +12277,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       67
-    ]
+    ],
+    "descriptionEn": "Other content distribution activities"
   },
   {
     "code": "61.10.01",
@@ -11368,7 +12288,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "61.10.00"
-    ]
+    ],
+    "descriptionEn": "Wired telecommunication activities"
   },
   {
     "code": "61.10.02",
@@ -11378,7 +12299,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "61.20.00"
-    ]
+    ],
+    "descriptionEn": "Wireless telecommunication activities"
   },
   {
     "code": "61.10.03",
@@ -11388,7 +12310,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "61.30.00"
-    ]
+    ],
+    "descriptionEn": "Satellite telecommunication activities"
   },
   {
     "code": "61.20.00",
@@ -11408,7 +12331,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       67
-    ]
+    ],
+    "descriptionEn": "Telecommunication reselling activities and intermediation service activities for telecommunication"
   },
   {
     "code": "61.90.10",
@@ -11418,7 +12342,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "61.90.10"
-    ]
+    ],
+    "descriptionEn": "Provision of internet access"
   },
   {
     "code": "61.90.20",
@@ -11431,7 +12356,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Provision of text messaging and notification services"
   },
   {
     "code": "61.90.90",
@@ -11441,7 +12367,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "61.90.99"
-    ]
+    ],
+    "descriptionEn": "Other telecommunication activities n.e.c."
   },
   {
     "code": "62.10.00",
@@ -11451,7 +12378,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "62.01.00"
-    ]
+    ],
+    "descriptionEn": "Computer programming activities"
   },
   {
     "code": "62.20.10",
@@ -11461,7 +12389,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "62.02.00"
-    ]
+    ],
+    "descriptionEn": "Computer consultancy"
   },
   {
     "code": "62.20.20",
@@ -11471,7 +12400,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "62.03.00"
-    ]
+    ],
+    "descriptionEn": "Computer facilities management activities"
   },
   {
     "code": "62.90.01",
@@ -11481,7 +12411,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "62.09.01"
-    ]
+    ],
+    "descriptionEn": "Installation (setting-up) of personal computers"
   },
   {
     "code": "62.90.09",
@@ -11491,7 +12422,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "62.09.09"
-    ]
+    ],
+    "descriptionEn": "Other information technology and computer service activities n.e.c."
   },
   {
     "code": "63.10.10",
@@ -11505,7 +12437,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Computing infrastructure, hosting and related activities"
   },
   {
     "code": "63.10.21",
@@ -11519,7 +12452,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Accounting data processing"
   },
   {
     "code": "63.10.29",
@@ -11533,7 +12467,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Other data processing"
   },
   {
     "code": "63.91.00",
@@ -11543,7 +12478,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "63.12.00"
-    ]
+    ],
+    "descriptionEn": "Web search portal activities"
   },
   {
     "code": "63.92.00",
@@ -11553,7 +12489,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "63.99.00"
-    ]
+    ],
+    "descriptionEn": "Other information service activities"
   },
   {
     "code": "64.11.00",
@@ -11563,7 +12500,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "64.11.00"
-    ]
+    ],
+    "descriptionEn": "Central banking"
   },
   {
     "code": "64.19.10",
@@ -11576,7 +12514,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       78
-    ]
+    ],
+    "descriptionEn": "Other monetary intermediation provided by monetary institutions other than central banks"
   },
   {
     "code": "64.19.20",
@@ -11586,7 +12525,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "64.19.30"
-    ]
+    ],
+    "descriptionEn": "Other monetary intermediation provided by electronic money issuers"
   },
   {
     "code": "64.19.30",
@@ -11596,7 +12536,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "64.19.40"
-    ]
+    ],
+    "descriptionEn": "Other monetary intermediation provided by Cassa Depositi e Prestiti (CDP)"
   },
   {
     "code": "64.21.00",
@@ -11606,7 +12547,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "64.20.00"
-    ]
+    ],
+    "descriptionEn": "Activities of holding companies"
   },
   {
     "code": "64.22.00",
@@ -11619,7 +12561,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       78
-    ]
+    ],
+    "descriptionEn": "Activities of financing conduits"
   },
   {
     "code": "64.31.00",
@@ -11633,7 +12576,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       78
-    ]
+    ],
+    "descriptionEn": "Activities of money market and non-money market investments funds"
   },
   {
     "code": "64.32.00",
@@ -11648,7 +12592,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       78
-    ]
+    ],
+    "descriptionEn": "Activities of trust, estate and agency accounts"
   },
   {
     "code": "64.91.00",
@@ -11658,7 +12603,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "64.91.00"
-    ]
+    ],
+    "descriptionEn": "Financial leasing"
   },
   {
     "code": "64.92.10",
@@ -11668,7 +12614,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "64.99.20"
-    ]
+    ],
+    "descriptionEn": "Factoring activities"
   },
   {
     "code": "64.92.91",
@@ -11678,7 +12625,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "64.92.01"
-    ]
+    ],
+    "descriptionEn": "Other credit granting provided by loan guarantee consortia"
   },
   {
     "code": "64.92.99",
@@ -11691,7 +12639,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       78
-    ]
+    ],
+    "descriptionEn": "Other various credit granting n.e.c."
   },
   {
     "code": "64.99.00",
@@ -11706,7 +12655,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       78
-    ]
+    ],
+    "descriptionEn": "Other financial service activities, except insurance and pension funding n.e.c."
   },
   {
     "code": "65.11.00",
@@ -11716,7 +12666,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "65.11.00"
-    ]
+    ],
+    "descriptionEn": "Life insurance"
   },
   {
     "code": "65.12.00",
@@ -11726,7 +12677,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "65.12.00"
-    ]
+    ],
+    "descriptionEn": "Non-life insurance"
   },
   {
     "code": "65.20.00",
@@ -11736,7 +12688,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "65.20.00"
-    ]
+    ],
+    "descriptionEn": "Reinsurance"
   },
   {
     "code": "65.30.00",
@@ -11750,7 +12703,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       78
-    ]
+    ],
+    "descriptionEn": "Pension funding"
   },
   {
     "code": "66.11.00",
@@ -11763,7 +12717,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       78
-    ]
+    ],
+    "descriptionEn": "Administration of financial markets"
   },
   {
     "code": "66.12.00",
@@ -11776,7 +12731,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       78
-    ]
+    ],
+    "descriptionEn": "Security and commodity contracts brokerage"
   },
   {
     "code": "66.19.10",
@@ -11786,7 +12742,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "66.19.10"
-    ]
+    ],
+    "descriptionEn": "Financial transaction processing and settlement activities"
   },
   {
     "code": "66.19.21",
@@ -11796,7 +12753,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "66.19.21"
-    ]
+    ],
+    "descriptionEn": "Financial advisory activities provided by financial advisors authorised for off-branch offerings"
   },
   {
     "code": "66.19.22",
@@ -11809,7 +12767,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       78
-    ]
+    ],
+    "descriptionEn": "Other financial advisory activities"
   },
   {
     "code": "66.19.90",
@@ -11819,7 +12778,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "66.19.50"
-    ]
+    ],
+    "descriptionEn": "Other activities auxiliary to financial services n.e.c., except insurance and pension funding"
   },
   {
     "code": "66.21.00",
@@ -11829,7 +12789,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "66.21.00"
-    ]
+    ],
+    "descriptionEn": "Risk and damage evaluation"
   },
   {
     "code": "66.22.00",
@@ -11844,7 +12805,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       78
-    ]
+    ],
+    "descriptionEn": "Activities of insurance agents and brokers"
   },
   {
     "code": "66.29.01",
@@ -11854,7 +12816,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "66.29.01"
-    ]
+    ],
+    "descriptionEn": "Financial supervisory activities for insurance and pension funding"
   },
   {
     "code": "66.29.09",
@@ -11864,7 +12827,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "66.29.09"
-    ]
+    ],
+    "descriptionEn": "Other activities auxiliary to insurance and pension funding n.e.c."
   },
   {
     "code": "66.30.01",
@@ -11878,7 +12842,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       78
-    ]
+    ],
+    "descriptionEn": "Management of collective investment undertakings, pension funds and portfolio"
   },
   {
     "code": "66.30.02",
@@ -11888,7 +12853,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "66.30.00"
-    ]
+    ],
+    "descriptionEn": "Trustee services"
   },
   {
     "code": "66.30.03",
@@ -11902,7 +12868,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       78
-    ]
+    ],
+    "descriptionEn": "Fiduciary and custody services"
   },
   {
     "code": "68.11.00",
@@ -11912,7 +12879,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Construction and real estate activities",
     "legacyCodes": [
       "68.10.00"
-    ]
+    ],
+    "descriptionEn": "Buying and selling of own real estate"
   },
   {
     "code": "68.12.00",
@@ -11925,7 +12893,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       86
-    ]
+    ],
+    "descriptionEn": "Development of building projects"
   },
   {
     "code": "68.20.01",
@@ -11935,7 +12904,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Construction and real estate activities",
     "legacyCodes": [
       "68.20.01"
-    ]
+    ],
+    "descriptionEn": "Rental and operating of own or leased non-residential land for telecommunication activities"
   },
   {
     "code": "68.20.02",
@@ -11951,7 +12921,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       67,
       86
-    ]
+    ],
+    "descriptionEn": "Rental and operating of own or leased non-residential land and buildings, plants and factories"
   },
   {
     "code": "68.20.09",
@@ -11961,7 +12932,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Construction and real estate activities",
     "legacyCodes": [
       "68.20.01"
-    ]
+    ],
+    "descriptionEn": "Rental and operating of own or leased real estate n.e.c."
   },
   {
     "code": "68.31.00",
@@ -11980,7 +12952,8 @@ export const ATECO_2025_CODES = Object.freeze(
       40,
       67,
       86
-    ]
+    ],
+    "descriptionEn": "Intermediation service activities for real estate activities"
   },
   {
     "code": "68.32.01",
@@ -11990,7 +12963,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Construction and real estate activities",
     "legacyCodes": [
       "68.32.00"
-    ]
+    ],
+    "descriptionEn": "Management of real estate on a fee or contract basis"
   },
   {
     "code": "68.32.09",
@@ -12000,7 +12974,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Construction and real estate activities",
     "legacyCodes": [
       "68.31.00"
-    ]
+    ],
+    "descriptionEn": "Other real estate activities on a fee or contract basis n.e.c."
   },
   {
     "code": "69.10.10",
@@ -12010,7 +12985,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "69.10.10"
-    ]
+    ],
+    "descriptionEn": "Legal advice and representation activities"
   },
   {
     "code": "69.10.20",
@@ -12020,7 +12996,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "69.10.20"
-    ]
+    ],
+    "descriptionEn": "Notarial activities"
   },
   {
     "code": "69.10.30",
@@ -12033,7 +13010,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       78
-    ]
+    ],
+    "descriptionEn": "Support activities for legal activities"
   },
   {
     "code": "69.20.01",
@@ -12046,7 +13024,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       78
-    ]
+    ],
+    "descriptionEn": "Activities provided by accountants"
   },
   {
     "code": "69.20.02",
@@ -12059,7 +13038,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       78
-    ]
+    ],
+    "descriptionEn": "Activities provided by accounting auditors"
   },
   {
     "code": "69.20.03",
@@ -12072,7 +13052,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       78
-    ]
+    ],
+    "descriptionEn": "Activities provided by accounting experts"
   },
   {
     "code": "69.20.04",
@@ -12082,7 +13063,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "69.20.30"
-    ]
+    ],
+    "descriptionEn": "Activities provided by labour consultants"
   },
   {
     "code": "69.20.05",
@@ -12092,7 +13074,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "69.20.15"
-    ]
+    ],
+    "descriptionEn": "Activities provided by other similar consultants in the field of payroll accounting"
   },
   {
     "code": "69.20.06",
@@ -12102,7 +13085,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "69.20.13"
-    ]
+    ],
+    "descriptionEn": "Activities provided by accounting consultants and other similar consultants"
   },
   {
     "code": "69.20.07",
@@ -12112,7 +13096,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "69.20.14"
-    ]
+    ],
+    "descriptionEn": "Activities provided by tax assistance centres"
   },
   {
     "code": "70.10.00",
@@ -12125,7 +13110,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       78
-    ]
+    ],
+    "descriptionEn": "Activities of head offices"
   },
   {
     "code": "70.20.01",
@@ -12135,7 +13121,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "70.22.01"
-    ]
+    ],
+    "descriptionEn": "Logistics management consulting activities"
   },
   {
     "code": "70.20.02",
@@ -12147,7 +13134,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       78
-    ]
+    ],
+    "descriptionEn": "Certification of processes"
   },
   {
     "code": "70.20.09",
@@ -12157,7 +13145,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "70.22.09"
-    ]
+    ],
+    "descriptionEn": "Business and other management consultancy activities n.e.c."
   },
   {
     "code": "71.11.01",
@@ -12167,7 +13156,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "71.11.00"
-    ]
+    ],
+    "descriptionEn": "Design, planning and overseeing of archaeological excavations"
   },
   {
     "code": "71.11.09",
@@ -12177,7 +13167,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "71.11.00"
-    ]
+    ],
+    "descriptionEn": "Architectural activities n.e.c."
   },
   {
     "code": "71.12.10",
@@ -12187,7 +13178,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "71.12.10"
-    ]
+    ],
+    "descriptionEn": "Engineering activities"
   },
   {
     "code": "71.12.20",
@@ -12197,7 +13189,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "71.12.20"
-    ]
+    ],
+    "descriptionEn": "Project management activities related to integrated engineering"
   },
   {
     "code": "71.12.30",
@@ -12207,7 +13200,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "71.12.30"
-    ]
+    ],
+    "descriptionEn": "Technical consulting provided by surveyors"
   },
   {
     "code": "71.12.40",
@@ -12217,7 +13211,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "71.12.40"
-    ]
+    ],
+    "descriptionEn": "Cartographic and aerophotogrammetric activities"
   },
   {
     "code": "71.12.50",
@@ -12227,7 +13222,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "71.12.50"
-    ]
+    ],
+    "descriptionEn": "Geophysical and geodetic surveying activities"
   },
   {
     "code": "71.20.11",
@@ -12237,7 +13233,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "71.20.10"
-    ]
+    ],
+    "descriptionEn": "Technical testing and analysis for archaeological surveys"
   },
   {
     "code": "71.20.19",
@@ -12250,7 +13247,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       78
-    ]
+    ],
+    "descriptionEn": "Other technical testing and analysis of products"
   },
   {
     "code": "71.20.21",
@@ -12260,7 +13258,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "71.20.22"
-    ]
+    ],
+    "descriptionEn": "Product origin assessment activities"
   },
   {
     "code": "71.20.22",
@@ -12272,7 +13271,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       78
-    ]
+    ],
+    "descriptionEn": "Periodic road-safety testing of motor vehicles and motorcycles"
   },
   {
     "code": "71.20.29",
@@ -12284,7 +13284,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       78
-    ]
+    ],
+    "descriptionEn": "Other quality assessment and certification of products"
   },
   {
     "code": "72.10.10",
@@ -12294,7 +13295,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "72.11.00"
-    ]
+    ],
+    "descriptionEn": "Research and experimental development on biotechnology"
   },
   {
     "code": "72.10.21",
@@ -12304,7 +13306,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "72.19.01"
-    ]
+    ],
+    "descriptionEn": "Research and experimental development on geology"
   },
   {
     "code": "72.10.22",
@@ -12314,7 +13317,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "72.19.09"
-    ]
+    ],
+    "descriptionEn": "Research and experimental development on conservation science"
   },
   {
     "code": "72.10.29",
@@ -12324,7 +13328,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "72.19.09"
-    ]
+    ],
+    "descriptionEn": "Other research and experimental development on natural sciences and engineering n.e.c."
   },
   {
     "code": "72.20.01",
@@ -12337,7 +13342,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       78
-    ]
+    ],
+    "descriptionEn": "Research and development on archaeology"
   },
   {
     "code": "72.20.09",
@@ -12347,7 +13353,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "72.20.00"
-    ]
+    ],
+    "descriptionEn": "Other activities of research and experimental development on social sciences and humanities"
   },
   {
     "code": "73.11.01",
@@ -12357,7 +13364,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "73.11.01"
-    ]
+    ],
+    "descriptionEn": "Creative advertising services"
   },
   {
     "code": "73.11.02",
@@ -12367,7 +13375,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "73.11.02"
-    ]
+    ],
+    "descriptionEn": "Conducting marketing campaigns and other advertising services"
   },
   {
     "code": "73.11.03",
@@ -12377,7 +13386,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "73.11.02"
-    ]
+    ],
+    "descriptionEn": "Influencer marketing"
   },
   {
     "code": "73.12.00",
@@ -12387,7 +13397,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "73.12.00"
-    ]
+    ],
+    "descriptionEn": "Media representation"
   },
   {
     "code": "73.20.00",
@@ -12397,7 +13408,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "73.20.00"
-    ]
+    ],
+    "descriptionEn": "Market research and public opinion polling"
   },
   {
     "code": "73.30.01",
@@ -12407,7 +13419,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "70.21.00"
-    ]
+    ],
+    "descriptionEn": "Lobbying activities"
   },
   {
     "code": "73.30.02",
@@ -12421,7 +13434,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       78
-    ]
+    ],
+    "descriptionEn": "Activities of sales representatives of pharmaceutical goods for promotion purposes"
   },
   {
     "code": "73.30.03",
@@ -12435,7 +13449,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       78
-    ]
+    ],
+    "descriptionEn": "Activities of sales representatives of other goods for promotion purposes"
   },
   {
     "code": "73.30.09",
@@ -12445,7 +13460,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "70.21.00"
-    ]
+    ],
+    "descriptionEn": "Public relations and communication activities n.e.c."
   },
   {
     "code": "74.11.10",
@@ -12455,7 +13471,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "74.10.10"
-    ]
+    ],
+    "descriptionEn": "Industrial product design activities"
   },
   {
     "code": "74.11.20",
@@ -12465,7 +13482,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "74.10.10"
-    ]
+    ],
+    "descriptionEn": "Fashion design activities"
   },
   {
     "code": "74.12.01",
@@ -12475,7 +13493,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "74.10.21"
-    ]
+    ],
+    "descriptionEn": "Graphic design of web pages"
   },
   {
     "code": "74.12.09",
@@ -12485,7 +13504,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "74.10.29"
-    ]
+    ],
+    "descriptionEn": "Other graphic design and visual communication activities"
   },
   {
     "code": "74.13.00",
@@ -12495,7 +13515,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "74.10.90"
-    ]
+    ],
+    "descriptionEn": "Interior design activities"
   },
   {
     "code": "74.14.01",
@@ -12505,7 +13526,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "74.10.30"
-    ]
+    ],
+    "descriptionEn": "Specialised design activities provided by draughtsmen"
   },
   {
     "code": "74.14.09",
@@ -12515,7 +13537,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "74.10.90"
-    ]
+    ],
+    "descriptionEn": "Other specialised design activities n.e.c."
   },
   {
     "code": "74.20.11",
@@ -12525,7 +13548,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "74.20.11"
-    ]
+    ],
+    "descriptionEn": "Activities of photojournalists"
   },
   {
     "code": "74.20.12",
@@ -12535,7 +13559,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "74.20.12"
-    ]
+    ],
+    "descriptionEn": "Aerial and underwater photography"
   },
   {
     "code": "74.20.19",
@@ -12545,7 +13570,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "74.20.19"
-    ]
+    ],
+    "descriptionEn": "Other specialised photographic activities"
   },
   {
     "code": "74.20.20",
@@ -12555,7 +13581,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "74.20.20"
-    ]
+    ],
+    "descriptionEn": "Photographic processing and other photographic activities"
   },
   {
     "code": "74.30.00",
@@ -12565,7 +13592,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "74.30.00"
-    ]
+    ],
+    "descriptionEn": "Translation and interpretation activities"
   },
   {
     "code": "74.91.00",
@@ -12586,7 +13614,8 @@ export const ATECO_2025_CODES = Object.freeze(
       67,
       78,
       86
-    ]
+    ],
+    "descriptionEn": "Patent brokering and marketing service activities"
   },
   {
     "code": "74.99.11",
@@ -12596,7 +13625,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "74.90.11"
-    ]
+    ],
+    "descriptionEn": "Agricultural consulting activities provided by agronomists"
   },
   {
     "code": "74.99.12",
@@ -12608,7 +13638,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       78
-    ]
+    ],
+    "descriptionEn": "Agricultural consulting activities provided by agrotechnicians"
   },
   {
     "code": "74.99.13",
@@ -12620,7 +13651,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       78
-    ]
+    ],
+    "descriptionEn": "Agricultural consulting activities provided by agricultural surveyors"
   },
   {
     "code": "74.99.14",
@@ -12632,7 +13664,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       78
-    ]
+    ],
+    "descriptionEn": "Agricultural consulting activities provided by other agricultural economists"
   },
   {
     "code": "74.99.15",
@@ -12646,7 +13679,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       78
-    ]
+    ],
+    "descriptionEn": "Agricultural wine-growing and wine-making consulting activities provided by oenologists"
   },
   {
     "code": "74.99.16",
@@ -12660,7 +13694,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       78
-    ]
+    ],
+    "descriptionEn": "Agricultural wine-growing and wine-making consulting activities provided by wine technicians"
   },
   {
     "code": "74.99.19",
@@ -12670,7 +13705,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "74.90.99"
-    ]
+    ],
+    "descriptionEn": "Agricultural consulting activities n.e.c."
   },
   {
     "code": "74.99.21",
@@ -12680,7 +13716,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "74.90.21"
-    ]
+    ],
+    "descriptionEn": "Consulting in the area of occupational safety and health at the workplace"
   },
   {
     "code": "74.99.29",
@@ -12690,7 +13727,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "74.90.29"
-    ]
+    ],
+    "descriptionEn": "Other security consulting activities"
   },
   {
     "code": "74.99.31",
@@ -12702,7 +13740,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       78
-    ]
+    ],
+    "descriptionEn": "Consulting in the area of prevention and reduction of pollution and of waste management"
   },
   {
     "code": "74.99.32",
@@ -12714,7 +13753,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       78
-    ]
+    ],
+    "descriptionEn": "Consulting in the area of energy resource management, renewable energy and energy efficiency"
   },
   {
     "code": "74.99.33",
@@ -12726,7 +13766,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       78
-    ]
+    ],
+    "descriptionEn": "Consulting in the area of management of water, mineral and other natural resources used for non-energy purposes"
   },
   {
     "code": "74.99.41",
@@ -12736,7 +13777,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "74.90.99"
-    ]
+    ],
+    "descriptionEn": "Consulting activities provided by wine merchants and sommeliers"
   },
   {
     "code": "74.99.42",
@@ -12746,7 +13788,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "74.90.99"
-    ]
+    ],
+    "descriptionEn": "Consulting activities in gastronomy"
   },
   {
     "code": "74.99.91",
@@ -12756,7 +13799,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "74.90.91"
-    ]
+    ],
+    "descriptionEn": "Technical consulting provided by industrial experts"
   },
   {
     "code": "74.99.92",
@@ -12766,7 +13810,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "74.90.92"
-    ]
+    ],
+    "descriptionEn": "Weather forecasting activities"
   },
   {
     "code": "74.99.93",
@@ -12779,7 +13824,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       78
-    ]
+    ],
+    "descriptionEn": "Activities carried out by entertainment and sport agents and agencies on behalf of individuals"
   },
   {
     "code": "74.99.94",
@@ -12789,7 +13835,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "74.90.99"
-    ]
+    ],
+    "descriptionEn": "Technical consulting on graphology"
   },
   {
     "code": "74.99.99",
@@ -12802,7 +13849,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       78
-    ]
+    ],
+    "descriptionEn": "All other various professional, scientific and technical activities n.e.c."
   },
   {
     "code": "75.00.00",
@@ -12812,7 +13860,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "75.00.00"
-    ]
+    ],
+    "descriptionEn": "Veterinary activities"
   },
   {
     "code": "77.11.00",
@@ -12826,7 +13875,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Rental and leasing of cars and light motor vehicles"
   },
   {
     "code": "77.12.00",
@@ -12839,7 +13889,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Rental and leasing of trucks"
   },
   {
     "code": "77.21.01",
@@ -12849,7 +13900,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "77.21.01"
-    ]
+    ],
+    "descriptionEn": "Rental and leasing of bicycles"
   },
   {
     "code": "77.21.02",
@@ -12859,7 +13911,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "77.21.02"
-    ]
+    ],
+    "descriptionEn": "Rental and leasing of pleasure boats without operator"
   },
   {
     "code": "77.21.09",
@@ -12869,7 +13922,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "77.21.09"
-    ]
+    ],
+    "descriptionEn": "Rental and leasing of other recreational and sports goods"
   },
   {
     "code": "77.22.10",
@@ -12879,7 +13933,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "77.29.10"
-    ]
+    ],
+    "descriptionEn": "Rental and leasing of textiles, wearing apparel and footwear"
   },
   {
     "code": "77.22.90",
@@ -12892,7 +13947,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Rental and leasing of other personal and household goods n.e.c."
   },
   {
     "code": "77.31.00",
@@ -12902,7 +13958,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "77.31.00"
-    ]
+    ],
+    "descriptionEn": "Rental and leasing of agricultural machinery and equipment"
   },
   {
     "code": "77.32.00",
@@ -12912,7 +13969,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "77.32.00"
-    ]
+    ],
+    "descriptionEn": "Rental and leasing of construction and civil engineering machinery and equipment"
   },
   {
     "code": "77.33.00",
@@ -12922,7 +13980,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "77.33.00"
-    ]
+    ],
+    "descriptionEn": "Rental and leasing of office machinery, equipment and computers"
   },
   {
     "code": "77.34.00",
@@ -12932,7 +13991,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "77.34.00"
-    ]
+    ],
+    "descriptionEn": "Rental and leasing of water transport equipment"
   },
   {
     "code": "77.35.00",
@@ -12942,7 +14002,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "77.35.00"
-    ]
+    ],
+    "descriptionEn": "Rental and leasing of air transport equipment"
   },
   {
     "code": "77.39.10",
@@ -12952,7 +14013,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "77.39.10"
-    ]
+    ],
+    "descriptionEn": "Rental and leasing of other land transport equipment"
   },
   {
     "code": "77.39.91",
@@ -12962,7 +14024,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "77.39.93"
-    ]
+    ],
+    "descriptionEn": "Rental and leasing of lifting and handling equipment"
   },
   {
     "code": "77.39.92",
@@ -12975,7 +14038,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Rental and leasing of furniture and equipment for events"
   },
   {
     "code": "77.39.99",
@@ -12989,7 +14053,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Rental and leasing of other various machinery, equipment and tangible goods n.e.c."
   },
   {
     "code": "77.40.00",
@@ -12999,7 +14064,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "77.40.00"
-    ]
+    ],
+    "descriptionEn": "Leasing of intellectual property and similar products, except copyrighted works"
   },
   {
     "code": "77.51.00",
@@ -13019,7 +14085,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       67
-    ]
+    ],
+    "descriptionEn": "Intermediation service activities for rental and leasing of cars, motorhomes and trailers"
   },
   {
     "code": "77.52.00",
@@ -13037,7 +14104,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       67
-    ]
+    ],
+    "descriptionEn": "Intermediation service activities for rental and leasing of other tangible goods and non-financial intangible assets"
   },
   {
     "code": "78.10.00",
@@ -13047,7 +14115,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "78.10.00"
-    ]
+    ],
+    "descriptionEn": "Activities of employment placement agencies"
   },
   {
     "code": "78.20.00",
@@ -13060,7 +14129,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Temporary employment agency activities and other human resource provisions"
   },
   {
     "code": "79.11.00",
@@ -13078,7 +14148,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       67
-    ]
+    ],
+    "descriptionEn": "Travel agency activities"
   },
   {
     "code": "79.12.00",
@@ -13088,7 +14159,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "79.12.00"
-    ]
+    ],
+    "descriptionEn": "Tour operator activities"
   },
   {
     "code": "79.90.01",
@@ -13098,7 +14170,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "79.90.20"
-    ]
+    ],
+    "descriptionEn": "Activities of tourist guides"
   },
   {
     "code": "79.90.02",
@@ -13108,7 +14181,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "79.90.20"
-    ]
+    ],
+    "descriptionEn": "Activities of nature guides"
   },
   {
     "code": "79.90.03",
@@ -13118,7 +14192,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "79.90.20"
-    ]
+    ],
+    "descriptionEn": "Activities of tour guides"
   },
   {
     "code": "79.90.04",
@@ -13128,7 +14203,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "79.90.19"
-    ]
+    ],
+    "descriptionEn": "Other visitor assistance services"
   },
   {
     "code": "80.01.11",
@@ -13138,7 +14214,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "80.30.00"
-    ]
+    ],
+    "descriptionEn": "Investigation activities in the private field"
   },
   {
     "code": "80.01.12",
@@ -13148,7 +14225,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "80.30.00"
-    ]
+    ],
+    "descriptionEn": "Investigation activities in the commercial field"
   },
   {
     "code": "80.01.13",
@@ -13158,7 +14236,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "80.30.00"
-    ]
+    ],
+    "descriptionEn": "Investigation activities in the insurance field"
   },
   {
     "code": "80.01.14",
@@ -13168,7 +14247,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "80.30.00"
-    ]
+    ],
+    "descriptionEn": "Investigation activities in the legal field"
   },
   {
     "code": "80.01.21",
@@ -13178,7 +14258,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "80.10.00"
-    ]
+    ],
+    "descriptionEn": "Private unarmed security activities"
   },
   {
     "code": "80.01.29",
@@ -13191,7 +14272,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Other private security activities"
   },
   {
     "code": "80.09.00",
@@ -13205,7 +14287,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       67,
       78
-    ]
+    ],
+    "descriptionEn": "Security activities n.e.c."
   },
   {
     "code": "81.10.00",
@@ -13215,7 +14298,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "81.10.00"
-    ]
+    ],
+    "descriptionEn": "Combined facilities support activities"
   },
   {
     "code": "81.21.00",
@@ -13228,7 +14312,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "General cleaning of buildings"
   },
   {
     "code": "81.22.01",
@@ -13238,7 +14323,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "81.22.01"
-    ]
+    ],
+    "descriptionEn": "Sterilisation activities of medical equipment"
   },
   {
     "code": "81.22.09",
@@ -13253,7 +14339,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       67,
       86
-    ]
+    ],
+    "descriptionEn": "Other building and industrial cleaning activities n.e.c."
   },
   {
     "code": "81.23.10",
@@ -13263,7 +14350,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "81.29.10"
-    ]
+    ],
+    "descriptionEn": "Sanitising, disinfecting and exterminating activities"
   },
   {
     "code": "81.23.91",
@@ -13273,7 +14361,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "81.29.91"
-    ]
+    ],
+    "descriptionEn": "Street sweeping and snow and ice removal"
   },
   {
     "code": "81.23.99",
@@ -13283,7 +14372,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "81.29.99"
-    ]
+    ],
+    "descriptionEn": "Other various cleaning activities n.e.c."
   },
   {
     "code": "81.30.00",
@@ -13293,7 +14383,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "81.30.00"
-    ]
+    ],
+    "descriptionEn": "Landscape service activities"
   },
   {
     "code": "82.10.00",
@@ -13311,7 +14402,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       67,
       78
-    ]
+    ],
+    "descriptionEn": "Office administrative and support activities"
   },
   {
     "code": "82.20.00",
@@ -13321,7 +14413,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "82.20.00"
-    ]
+    ],
+    "descriptionEn": "Activities of call centres"
   },
   {
     "code": "82.30.01",
@@ -13331,7 +14424,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "82.30.00"
-    ]
+    ],
+    "descriptionEn": "Organisation of conferences and congresses"
   },
   {
     "code": "82.30.02",
@@ -13341,7 +14435,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "82.30.00"
-    ]
+    ],
+    "descriptionEn": "Organisation of business and trade shows"
   },
   {
     "code": "82.30.03",
@@ -13351,7 +14446,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "82.30.00"
-    ]
+    ],
+    "descriptionEn": "Organisation of conventions and company events"
   },
   {
     "code": "82.30.04",
@@ -13361,7 +14457,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "82.30.00"
-    ]
+    ],
+    "descriptionEn": "Organisation of farmers' markets and craft fairs"
   },
   {
     "code": "82.30.09",
@@ -13371,7 +14468,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "82.30.00"
-    ]
+    ],
+    "descriptionEn": "Organisation of other events"
   },
   {
     "code": "82.40.01",
@@ -13381,7 +14479,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "79.90.11"
-    ]
+    ],
+    "descriptionEn": "Reservation services for theatrical, sport, amusement and entertainment tickets"
   },
   {
     "code": "82.40.09",
@@ -13404,7 +14503,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       67
-    ]
+    ],
+    "descriptionEn": "Other intermediation service activities for business support service activities n.e.c."
   },
   {
     "code": "82.91.10",
@@ -13417,7 +14517,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Activities of collection agencies"
   },
   {
     "code": "82.91.20",
@@ -13427,7 +14528,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "82.91.20"
-    ]
+    ],
+    "descriptionEn": "Activities of credit bureaus and rating agencies"
   },
   {
     "code": "82.92.10",
@@ -13437,7 +14539,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "82.92.10"
-    ]
+    ],
+    "descriptionEn": "Packaging activities of beverages and food"
   },
   {
     "code": "82.92.20",
@@ -13447,7 +14550,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "82.92.20"
-    ]
+    ],
+    "descriptionEn": "Packaging activities of other goods"
   },
   {
     "code": "82.99.11",
@@ -13457,7 +14561,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "82.99.40"
-    ]
+    ],
+    "descriptionEn": "Providing assistance in motor vehicle registration"
   },
   {
     "code": "82.99.19",
@@ -13467,7 +14572,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "82.99.40"
-    ]
+    ],
+    "descriptionEn": "Requesting certificates and handling practices n.e.c."
   },
   {
     "code": "82.99.91",
@@ -13477,7 +14583,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "82.99.99"
-    ]
+    ],
+    "descriptionEn": "Reading of consumption of heat and hot water"
   },
   {
     "code": "82.99.99",
@@ -13491,7 +14598,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "All other various business support service activities n.e.c."
   },
   {
     "code": "84.11.10",
@@ -13501,7 +14609,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "84.11.10"
-    ]
+    ],
+    "descriptionEn": "Activities of executive, legislative and fiscal administration of central, regional and local bodies"
   },
   {
     "code": "84.11.20",
@@ -13511,7 +14620,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "82.99.10"
-    ]
+    ],
+    "descriptionEn": "Tax collection services on behalf of third parties"
   },
   {
     "code": "84.11.30",
@@ -13521,7 +14631,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "84.11.20"
-    ]
+    ],
+    "descriptionEn": "Activities of overall planning and statistical services"
   },
   {
     "code": "84.12.10",
@@ -13531,7 +14642,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "84.12.10"
-    ]
+    ],
+    "descriptionEn": "Regulation of health care services"
   },
   {
     "code": "84.12.20",
@@ -13541,7 +14653,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "84.12.20"
-    ]
+    ],
+    "descriptionEn": "Regulation of education services"
   },
   {
     "code": "84.12.30",
@@ -13551,7 +14664,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "84.12.30"
-    ]
+    ],
+    "descriptionEn": "Regulation of housing and environmental protection services"
   },
   {
     "code": "84.12.40",
@@ -13561,7 +14675,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "84.12.40"
-    ]
+    ],
+    "descriptionEn": "Regulation of cultural services and other social services"
   },
   {
     "code": "84.13.10",
@@ -13571,7 +14686,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "84.13.20"
-    ]
+    ],
+    "descriptionEn": "Regulation of agriculture-, forestry-, fishing- and hunting-related services"
   },
   {
     "code": "84.13.20",
@@ -13581,7 +14697,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "84.13.10"
-    ]
+    ],
+    "descriptionEn": "Regulation of fuel- and energy-related services"
   },
   {
     "code": "84.13.30",
@@ -13595,7 +14712,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Regulation of mining- and mineral resources-, manufacturing- and construction-related services"
   },
   {
     "code": "84.13.40",
@@ -13608,7 +14726,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Regulation of transport- and communications-related services"
   },
   {
     "code": "84.13.50",
@@ -13618,7 +14737,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "84.13.70"
-    ]
+    ],
+    "descriptionEn": "Regulation of services related to the distributive and catering trades, hotels and restaurants"
   },
   {
     "code": "84.13.60",
@@ -13628,7 +14748,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "84.13.80"
-    ]
+    ],
+    "descriptionEn": "Regulation of services tourism-related"
   },
   {
     "code": "84.13.90",
@@ -13638,7 +14759,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "84.13.90"
-    ]
+    ],
+    "descriptionEn": "Regulation of other services"
   },
   {
     "code": "84.21.00",
@@ -13648,7 +14770,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "84.21.00"
-    ]
+    ],
+    "descriptionEn": "Foreign affairs"
   },
   {
     "code": "84.22.00",
@@ -13658,7 +14781,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "84.22.00"
-    ]
+    ],
+    "descriptionEn": "Defence activities"
   },
   {
     "code": "84.23.00",
@@ -13668,7 +14792,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "84.23.00"
-    ]
+    ],
+    "descriptionEn": "Justice and judicial activities"
   },
   {
     "code": "84.24.10",
@@ -13678,7 +14803,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "84.24.00"
-    ]
+    ],
+    "descriptionEn": "Public order and national security of the Forces of Law and Order"
   },
   {
     "code": "84.24.20",
@@ -13688,7 +14814,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "84.25.20"
-    ]
+    ],
+    "descriptionEn": "Public order and national security support activities provided by Civil Protection"
   },
   {
     "code": "84.25.00",
@@ -13702,7 +14829,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Fire service activities"
   },
   {
     "code": "84.30.00",
@@ -13712,7 +14840,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "84.30.00"
-    ]
+    ],
+    "descriptionEn": "Compulsory social security activities"
   },
   {
     "code": "85.10.00",
@@ -13725,7 +14854,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       78
-    ]
+    ],
+    "descriptionEn": "Pre-primary education"
   },
   {
     "code": "85.20.00",
@@ -13735,7 +14865,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "85.20.00"
-    ]
+    ],
+    "descriptionEn": "Primary education"
   },
   {
     "code": "85.31.10",
@@ -13745,7 +14876,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "85.31.10"
-    ]
+    ],
+    "descriptionEn": "Lower general secondary education"
   },
   {
     "code": "85.31.20",
@@ -13755,7 +14887,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "85.31.20"
-    ]
+    ],
+    "descriptionEn": "Upper general secondary education"
   },
   {
     "code": "85.32.01",
@@ -13765,7 +14898,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "85.32.01"
-    ]
+    ],
+    "descriptionEn": "Vocational secondary education provided by sailing and shipping schools"
   },
   {
     "code": "85.32.02",
@@ -13775,7 +14909,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "85.32.02"
-    ]
+    ],
+    "descriptionEn": "Vocational secondary education provided by flying schools"
   },
   {
     "code": "85.32.03",
@@ -13785,7 +14920,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "85.32.03"
-    ]
+    ],
+    "descriptionEn": "Vocational secondary education provided by driving schools"
   },
   {
     "code": "85.32.09",
@@ -13795,7 +14931,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "85.32.09"
-    ]
+    ],
+    "descriptionEn": "Other vocational secondary education n.e.c."
   },
   {
     "code": "85.33.00",
@@ -13805,7 +14942,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "85.41.00"
-    ]
+    ],
+    "descriptionEn": "Post-secondary non-tertiary education"
   },
   {
     "code": "85.40.10",
@@ -13815,7 +14953,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "85.42.00"
-    ]
+    ],
+    "descriptionEn": "Short-cycle tertiary education"
   },
   {
     "code": "85.40.20",
@@ -13825,7 +14964,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "85.42.00"
-    ]
+    ],
+    "descriptionEn": "Other tertiary education"
   },
   {
     "code": "85.51.01",
@@ -13835,7 +14975,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "85.51.00"
-    ]
+    ],
+    "descriptionEn": "Pilates instruction by individual teachers and trainers"
   },
   {
     "code": "85.51.09",
@@ -13848,7 +14989,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       78
-    ]
+    ],
+    "descriptionEn": "Sports and recreation education n.e.c."
   },
   {
     "code": "85.52.01",
@@ -13858,7 +15000,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "85.52.01"
-    ]
+    ],
+    "descriptionEn": "Dance instruction"
   },
   {
     "code": "85.52.02",
@@ -13868,7 +15011,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "85.52.09"
-    ]
+    ],
+    "descriptionEn": "Cultural heritage education"
   },
   {
     "code": "85.52.09",
@@ -13881,7 +15025,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       78
-    ]
+    ],
+    "descriptionEn": "Other cultural education"
   },
   {
     "code": "85.53.00",
@@ -13891,7 +15036,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "85.53.00"
-    ]
+    ],
+    "descriptionEn": "Driving school activities"
   },
   {
     "code": "85.59.10",
@@ -13901,7 +15047,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "85.59.30"
-    ]
+    ],
+    "descriptionEn": "Foreign language instruction"
   },
   {
     "code": "85.59.20",
@@ -13914,7 +15061,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       78
-    ]
+    ],
+    "descriptionEn": "Computer training and professional examination review courses"
   },
   {
     "code": "85.59.30",
@@ -13924,7 +15072,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "85.59.10"
-    ]
+    ],
+    "descriptionEn": "Other education n.e.c. provided by the so-called università popolari"
   },
   {
     "code": "85.59.91",
@@ -13934,7 +15083,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "85.59.90"
-    ]
+    ],
+    "descriptionEn": "Courses of awareness through movement"
   },
   {
     "code": "85.59.99",
@@ -13944,7 +15094,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "85.59.90"
-    ]
+    ],
+    "descriptionEn": "All other various educational activities n.e.c."
   },
   {
     "code": "85.61.00",
@@ -13962,7 +15113,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       67
-    ]
+    ],
+    "descriptionEn": "Intermediation service activities for courses and tutors"
   },
   {
     "code": "85.69.01",
@@ -13972,7 +15124,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "85.60.01"
-    ]
+    ],
+    "descriptionEn": "Educational guidance counselling activities"
   },
   {
     "code": "85.69.09",
@@ -13982,7 +15135,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "85.60.09"
-    ]
+    ],
+    "descriptionEn": "Other educational support activities n.e.c."
   },
   {
     "code": "86.10.00",
@@ -13998,7 +15152,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       78
-    ]
+    ],
+    "descriptionEn": "Hospital activities"
   },
   {
     "code": "86.21.00",
@@ -14011,7 +15166,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       78
-    ]
+    ],
+    "descriptionEn": "General medical practice activities"
   },
   {
     "code": "86.22.01",
@@ -14024,7 +15180,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       78
-    ]
+    ],
+    "descriptionEn": "Cosmetic surgery activities"
   },
   {
     "code": "86.22.02",
@@ -14038,7 +15195,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       78
-    ]
+    ],
+    "descriptionEn": "Other medical specialists activities by medical specialists and surgeons"
   },
   {
     "code": "86.22.03",
@@ -14056,7 +15214,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       67,
       78
-    ]
+    ],
+    "descriptionEn": "Other medical specialists activities by dedicated centres or day clinics"
   },
   {
     "code": "86.23.00",
@@ -14066,7 +15225,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "86.23.00"
-    ]
+    ],
+    "descriptionEn": "Dental practice care activities"
   },
   {
     "code": "86.91.01",
@@ -14076,7 +15236,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "86.90.11"
-    ]
+    ],
+    "descriptionEn": "Diagnostic imaging services"
   },
   {
     "code": "86.91.02",
@@ -14086,7 +15247,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "86.90.12"
-    ]
+    ],
+    "descriptionEn": "Medical laboratory activities"
   },
   {
     "code": "86.92.00",
@@ -14096,7 +15258,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "86.90.42"
-    ]
+    ],
+    "descriptionEn": "Patient transportation by ambulance"
   },
   {
     "code": "86.93.00",
@@ -14106,7 +15269,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "86.90.30"
-    ]
+    ],
+    "descriptionEn": "Activities of psychologists and psychotherapists, except medical doctors"
   },
   {
     "code": "86.94.01",
@@ -14116,7 +15280,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "86.90.29"
-    ]
+    ],
+    "descriptionEn": "Nursing activities"
   },
   {
     "code": "86.94.02",
@@ -14126,7 +15291,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "86.90.29"
-    ]
+    ],
+    "descriptionEn": "Midwifery activities"
   },
   {
     "code": "86.95.00",
@@ -14139,7 +15305,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       78
-    ]
+    ],
+    "descriptionEn": "Physiotherapy activities"
   },
   {
     "code": "86.96.01",
@@ -14149,7 +15316,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "86.90.29"
-    ]
+    ],
+    "descriptionEn": "Kinesiology"
   },
   {
     "code": "86.96.09",
@@ -14162,7 +15330,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       78
-    ]
+    ],
+    "descriptionEn": "Traditional, complementary and alternative medicine activities n.e.c."
   },
   {
     "code": "86.97.00",
@@ -14180,7 +15349,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       67
-    ]
+    ],
+    "descriptionEn": "Intermediation service activities for medical, dental and other human health services"
   },
   {
     "code": "86.99.01",
@@ -14194,7 +15364,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       67,
       78
-    ]
+    ],
+    "descriptionEn": "Body treatment techniques"
   },
   {
     "code": "86.99.02",
@@ -14208,7 +15379,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       67,
       78
-    ]
+    ],
+    "descriptionEn": "Dance and movement therapy"
   },
   {
     "code": "86.99.03",
@@ -14222,7 +15394,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       67,
       78
-    ]
+    ],
+    "descriptionEn": "Psychomotor activities"
   },
   {
     "code": "86.99.09",
@@ -14237,7 +15410,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       67,
       78
-    ]
+    ],
+    "descriptionEn": "Other various human health activities n.e.c."
   },
   {
     "code": "87.10.00",
@@ -14247,7 +15421,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "87.10.00"
-    ]
+    ],
+    "descriptionEn": "Residential nursing care activities"
   },
   {
     "code": "87.20.00",
@@ -14257,7 +15432,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "87.20.00"
-    ]
+    ],
+    "descriptionEn": "Residential care activities for persons living with or having a diagnosis of a mental illness or substance abuse"
   },
   {
     "code": "87.30.00",
@@ -14267,7 +15443,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "87.30.00"
-    ]
+    ],
+    "descriptionEn": "Residential care activities for older persons or persons with physical disabilities"
   },
   {
     "code": "87.91.00",
@@ -14285,7 +15462,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       67
-    ]
+    ],
+    "descriptionEn": "Intermediation service activities for residential care activities"
   },
   {
     "code": "87.99.00",
@@ -14295,7 +15473,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "87.90.00"
-    ]
+    ],
+    "descriptionEn": "Other residential care activities n.e.c."
   },
   {
     "code": "88.10.00",
@@ -14309,7 +15488,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       67,
       78
-    ]
+    ],
+    "descriptionEn": "Social work activities without accommodation for older persons or persons with disabilities"
   },
   {
     "code": "88.91.00",
@@ -14319,7 +15499,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "88.91.00"
-    ]
+    ],
+    "descriptionEn": "Child day-care activities"
   },
   {
     "code": "88.99.01",
@@ -14329,7 +15510,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "88.99.00"
-    ]
+    ],
+    "descriptionEn": "Counselling services"
   },
   {
     "code": "88.99.02",
@@ -14339,7 +15521,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "88.99.00"
-    ]
+    ],
+    "descriptionEn": "Marriage and family guidance"
   },
   {
     "code": "88.99.03",
@@ -14349,7 +15532,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "88.99.00"
-    ]
+    ],
+    "descriptionEn": "Cultural and intercultural mediation activities"
   },
   {
     "code": "88.99.04",
@@ -14359,7 +15543,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "88.99.00"
-    ]
+    ],
+    "descriptionEn": "Social work activities without accommodation provided by pedagogues"
   },
   {
     "code": "88.99.09",
@@ -14369,7 +15554,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "88.99.00"
-    ]
+    ],
+    "descriptionEn": "Other various social work activities without accommodation n.e.c."
   },
   {
     "code": "90.11.01",
@@ -14379,7 +15565,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "90.03.01"
-    ]
+    ],
+    "descriptionEn": "Activities of independent journalists"
   },
   {
     "code": "90.11.02",
@@ -14389,7 +15576,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "90.03.09"
-    ]
+    ],
+    "descriptionEn": "Activities of independent bloggers"
   },
   {
     "code": "90.11.09",
@@ -14399,7 +15587,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "90.03.09"
-    ]
+    ],
+    "descriptionEn": "Other literary creation and musical composition activities"
   },
   {
     "code": "90.12.00",
@@ -14409,7 +15598,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "90.03.09"
-    ]
+    ],
+    "descriptionEn": "Visual arts creation activities"
   },
   {
     "code": "90.13.00",
@@ -14419,7 +15609,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "90.03.09"
-    ]
+    ],
+    "descriptionEn": "Other arts creation activities"
   },
   {
     "code": "90.20.01",
@@ -14429,7 +15620,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "90.01.01"
-    ]
+    ],
+    "descriptionEn": "Activities of acting"
   },
   {
     "code": "90.20.09",
@@ -14439,7 +15631,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "90.01.09"
-    ]
+    ],
+    "descriptionEn": "Other activities of performing arts"
   },
   {
     "code": "90.31.00",
@@ -14449,7 +15642,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "90.04.00"
-    ]
+    ],
+    "descriptionEn": "Operation of arts facilities and sites"
   },
   {
     "code": "90.39.01",
@@ -14459,7 +15653,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "90.02.02"
-    ]
+    ],
+    "descriptionEn": "Activities of directing"
   },
   {
     "code": "90.39.09",
@@ -14473,7 +15668,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Other support activities to arts and performing arts n.e.c."
   },
   {
     "code": "91.11.00",
@@ -14483,7 +15679,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "91.01.00"
-    ]
+    ],
+    "descriptionEn": "Library activities"
   },
   {
     "code": "91.12.00",
@@ -14493,7 +15690,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "91.01.00"
-    ]
+    ],
+    "descriptionEn": "Archive activities"
   },
   {
     "code": "91.21.00",
@@ -14503,7 +15701,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "91.02.00"
-    ]
+    ],
+    "descriptionEn": "Museum and collection activities"
   },
   {
     "code": "91.22.00",
@@ -14513,7 +15712,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "91.03.00"
-    ]
+    ],
+    "descriptionEn": "Historical site and monument activities"
   },
   {
     "code": "91.30.01",
@@ -14528,7 +15728,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       67,
       86
-    ]
+    ],
+    "descriptionEn": "Conservation and restoration of cultural heritage"
   },
   {
     "code": "91.30.02",
@@ -14538,7 +15739,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "90.03.02"
-    ]
+    ],
+    "descriptionEn": "Creation and operation of multimedia equipment adapted for tours in museums and other cultural sites"
   },
   {
     "code": "91.30.09",
@@ -14551,7 +15753,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Other support activities for cultural heritage"
   },
   {
     "code": "91.41.00",
@@ -14561,7 +15764,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "91.04.00"
-    ]
+    ],
+    "descriptionEn": "Botanical and zoological garden activities"
   },
   {
     "code": "91.42.00",
@@ -14571,7 +15775,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "91.04.00"
-    ]
+    ],
+    "descriptionEn": "Nature reserve activities"
   },
   {
     "code": "92.00.01",
@@ -14581,7 +15786,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "92.00.02"
-    ]
+    ],
+    "descriptionEn": "Operation (exploitation) of coin- or token-operated gambling machines"
   },
   {
     "code": "92.00.09",
@@ -14594,7 +15800,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Other gambling and betting activities"
   },
   {
     "code": "93.11.10",
@@ -14604,7 +15811,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "93.11.20"
-    ]
+    ],
+    "descriptionEn": "Operation of swimming pools"
   },
   {
     "code": "93.11.90",
@@ -14619,7 +15827,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Operation of other sports facilities"
   },
   {
     "code": "93.12.00",
@@ -14633,7 +15842,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Activities of sports clubs"
   },
   {
     "code": "93.13.01",
@@ -14643,7 +15853,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Professional, scientific, technical, health, education, financial and insurance activities",
     "legacyCodes": [
       "85.51.00"
-    ]
+    ],
+    "descriptionEn": "Activities of yoga, pilates and tai chi studios"
   },
   {
     "code": "93.13.09",
@@ -14653,7 +15864,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "93.13.00"
-    ]
+    ],
+    "descriptionEn": "Other activities of fitness centres"
   },
   {
     "code": "93.19.10",
@@ -14663,7 +15875,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "93.19.10"
-    ]
+    ],
+    "descriptionEn": "Activities of sport governing bodies and activities related to promotion of sporting events"
   },
   {
     "code": "93.19.91",
@@ -14673,7 +15886,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "93.19.91"
-    ]
+    ],
+    "descriptionEn": "Refilling of scuba diving tanks activities"
   },
   {
     "code": "93.19.92",
@@ -14683,7 +15897,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "93.19.92"
-    ]
+    ],
+    "descriptionEn": "Activities of mountain guides"
   },
   {
     "code": "93.19.93",
@@ -14693,7 +15908,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "93.19.99"
-    ]
+    ],
+    "descriptionEn": "Activities of fishing guides"
   },
   {
     "code": "93.19.99",
@@ -14707,7 +15923,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Other various sports activities n.e.c."
   },
   {
     "code": "93.21.00",
@@ -14719,7 +15936,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Activities of amusement parks and theme parks"
   },
   {
     "code": "93.29.10",
@@ -14729,7 +15947,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "93.29.10"
-    ]
+    ],
+    "descriptionEn": "Operation of dance floors and ballrooms"
   },
   {
     "code": "93.29.20",
@@ -14742,7 +15961,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Operation of bathing beaches"
   },
   {
     "code": "93.29.30",
@@ -14752,7 +15972,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "93.29.30"
-    ]
+    ],
+    "descriptionEn": "Operation of coin-operated or token-operated non-money-winning amusement machines"
   },
   {
     "code": "93.29.91",
@@ -14765,7 +15986,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Non-permanent and non-site-based operation of a variety of attractions"
   },
   {
     "code": "93.29.99",
@@ -14781,7 +16003,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Other various amusement and recreation activities n.e.c."
   },
   {
     "code": "94.11.00",
@@ -14791,7 +16014,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "94.11.00"
-    ]
+    ],
+    "descriptionEn": "Activities of business and employers membership organisations"
   },
   {
     "code": "94.12.10",
@@ -14801,7 +16025,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "94.12.10"
-    ]
+    ],
+    "descriptionEn": "Activities of professional membership organisations whose membership as members is essential for the practice of the profession"
   },
   {
     "code": "94.12.20",
@@ -14811,7 +16036,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "94.12.20"
-    ]
+    ],
+    "descriptionEn": "Activities of other professional membership organisations"
   },
   {
     "code": "94.20.00",
@@ -14821,7 +16047,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "94.20.00"
-    ]
+    ],
+    "descriptionEn": "Activities of trade unions"
   },
   {
     "code": "94.91.00",
@@ -14831,7 +16058,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "94.91.00"
-    ]
+    ],
+    "descriptionEn": "Activities of religious organisations"
   },
   {
     "code": "94.92.00",
@@ -14841,7 +16069,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "94.92.00"
-    ]
+    ],
+    "descriptionEn": "Activities of political organisations"
   },
   {
     "code": "94.99.10",
@@ -14851,7 +16080,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "94.99.10"
-    ]
+    ],
+    "descriptionEn": "Activities of organisations for the protection of citizens and consumers"
   },
   {
     "code": "94.99.20",
@@ -14861,7 +16091,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "94.99.20"
-    ]
+    ],
+    "descriptionEn": "Activities of cultural and recreational organisations"
   },
   {
     "code": "94.99.30",
@@ -14871,7 +16102,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "94.99.30"
-    ]
+    ],
+    "descriptionEn": "Activities of organisations for patriotic purposes"
   },
   {
     "code": "94.99.40",
@@ -14881,7 +16113,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "94.99.40"
-    ]
+    ],
+    "descriptionEn": "Activities of international cooperation and solidarity organisations"
   },
   {
     "code": "94.99.50",
@@ -14891,7 +16124,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "94.99.50"
-    ]
+    ],
+    "descriptionEn": "Activities of philanthropic and voluntarism promotion organisations"
   },
   {
     "code": "94.99.60",
@@ -14901,7 +16135,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "94.99.60"
-    ]
+    ],
+    "descriptionEn": "Activities of organisations for the protection of environmental and animals"
   },
   {
     "code": "94.99.90",
@@ -14911,7 +16146,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "94.99.90"
-    ]
+    ],
+    "descriptionEn": "Activities of other various membership organisations n.e.c."
   },
   {
     "code": "95.10.10",
@@ -14921,7 +16157,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "95.11.00"
-    ]
+    ],
+    "descriptionEn": "Repair and maintenance of computers and peripheral equipment"
   },
   {
     "code": "95.10.21",
@@ -14931,7 +16168,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "95.12.01"
-    ]
+    ],
+    "descriptionEn": "Repair and maintenance of telephones and tablets"
   },
   {
     "code": "95.10.29",
@@ -14941,7 +16179,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "95.12.09"
-    ]
+    ],
+    "descriptionEn": "Repair and maintenance of other communication equipment"
   },
   {
     "code": "95.21.00",
@@ -14951,7 +16190,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "95.21.00"
-    ]
+    ],
+    "descriptionEn": "Repair and maintenance of consumer electronics"
   },
   {
     "code": "95.22.01",
@@ -14961,7 +16201,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "95.22.01"
-    ]
+    ],
+    "descriptionEn": "Repair and maintenance of household appliances"
   },
   {
     "code": "95.22.02",
@@ -14974,7 +16215,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Repair and maintenance of home and garden equipment"
   },
   {
     "code": "95.23.00",
@@ -14984,7 +16226,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "95.23.00"
-    ]
+    ],
+    "descriptionEn": "Repair and maintenance of footwear and leather goods"
   },
   {
     "code": "95.24.01",
@@ -14997,7 +16240,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Reupholstering of furniture and home furnishings"
   },
   {
     "code": "95.24.09",
@@ -15007,7 +16251,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "95.24.01"
-    ]
+    ],
+    "descriptionEn": "Other repair and maintenance of furniture and home furnishings"
   },
   {
     "code": "95.25.00",
@@ -15017,7 +16262,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "95.25.00"
-    ]
+    ],
+    "descriptionEn": "Repair and maintenance of watches, clocks and jewellery"
   },
   {
     "code": "95.29.10",
@@ -15030,7 +16276,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Repair and tuning of non-historical musical instruments"
   },
   {
     "code": "95.29.21",
@@ -15040,7 +16287,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "95.29.02"
-    ]
+    ],
+    "descriptionEn": "Repair and maintenance of bicycles"
   },
   {
     "code": "95.29.22",
@@ -15050,7 +16298,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "95.29.02"
-    ]
+    ],
+    "descriptionEn": "Repair and maintenance of sporting goods and camping equipment"
   },
   {
     "code": "95.29.30",
@@ -15060,7 +16309,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "95.29.03"
-    ]
+    ],
+    "descriptionEn": "Repair and alteration of clothing"
   },
   {
     "code": "95.29.91",
@@ -15070,7 +16320,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "95.29.04"
-    ]
+    ],
+    "descriptionEn": "Knife sharpening, key cutting activities and while-you-wait engraving"
   },
   {
     "code": "95.29.99",
@@ -15083,7 +16334,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Repair and maintenance of other various personal and household goods n.e.c."
   },
   {
     "code": "95.31.10",
@@ -15096,7 +16348,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       40
-    ]
+    ],
+    "descriptionEn": "Mechanical, electrical and electronic repair and maintenance of motor vehicles"
   },
   {
     "code": "95.31.20",
@@ -15106,7 +16359,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "45.20.20"
-    ]
+    ],
+    "descriptionEn": "Repair and maintenance of bodywork of motor vehicles"
   },
   {
     "code": "95.31.30",
@@ -15116,7 +16370,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "45.20.40"
-    ]
+    ],
+    "descriptionEn": "Repair, fitting or replacement service activities for tubes and tyres"
   },
   {
     "code": "95.31.91",
@@ -15126,7 +16381,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "45.20.91"
-    ]
+    ],
+    "descriptionEn": "Washing of motor vehicles"
   },
   {
     "code": "95.31.92",
@@ -15136,7 +16392,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "45.20.99"
-    ]
+    ],
+    "descriptionEn": "Repair and maintenance of caravan and motorhome housing cells"
   },
   {
     "code": "95.31.99",
@@ -15146,7 +16403,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "45.20.99"
-    ]
+    ],
+    "descriptionEn": "Other repair and maintenance of motor vehicles n.e.c."
   },
   {
     "code": "95.32.00",
@@ -15156,7 +16414,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Food manufacturing, trade, accommodation and food services",
     "legacyCodes": [
       "45.40.30"
-    ]
+    ],
+    "descriptionEn": "Repair and maintenance of motorcycles"
   },
   {
     "code": "95.40.00",
@@ -15174,7 +16433,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       67
-    ]
+    ],
+    "descriptionEn": "Intermediation service activities for repair and maintenance of computers, personal and household goods, and motor vehicles and motorcycles"
   },
   {
     "code": "96.10.11",
@@ -15184,7 +16444,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "96.01.10"
-    ]
+    ],
+    "descriptionEn": "Washing and cleaning of textile products for industries and hospitals"
   },
   {
     "code": "96.10.12",
@@ -15194,7 +16455,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "96.01.10"
-    ]
+    ],
+    "descriptionEn": "Washing and cleaning of textile products for restaurants, hotels and similar accommodation"
   },
   {
     "code": "96.10.21",
@@ -15206,7 +16468,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Non self-service washing and cleaning of textile and fur products for the general public"
   },
   {
     "code": "96.10.22",
@@ -15218,7 +16481,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Self-service washing and cleaning of textile and fur products for the general public"
   },
   {
     "code": "96.21.00",
@@ -15228,7 +16492,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "96.02.01"
-    ]
+    ],
+    "descriptionEn": "Hairdressing and barber activities"
   },
   {
     "code": "96.22.01",
@@ -15238,7 +16503,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "96.02.03"
-    ]
+    ],
+    "descriptionEn": "Manicure and pedicure activities"
   },
   {
     "code": "96.22.09",
@@ -15248,7 +16514,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "96.02.02"
-    ]
+    ],
+    "descriptionEn": "Other beauty care and other beauty treatment activities n.e.c."
   },
   {
     "code": "96.23.10",
@@ -15258,7 +16525,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "96.04.20"
-    ]
+    ],
+    "descriptionEn": "Thermal baths activities"
   },
   {
     "code": "96.23.91",
@@ -15268,7 +16536,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "96.04.10"
-    ]
+    ],
+    "descriptionEn": "Salt room therapies"
   },
   {
     "code": "96.23.99",
@@ -15278,7 +16547,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "96.04.10"
-    ]
+    ],
+    "descriptionEn": "Other day spa, sauna and steam bath activities n.e.c."
   },
   {
     "code": "96.30.01",
@@ -15288,7 +16558,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "96.03.00"
-    ]
+    ],
+    "descriptionEn": "Morticians' services"
   },
   {
     "code": "96.30.02",
@@ -15298,7 +16569,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "96.03.00"
-    ]
+    ],
+    "descriptionEn": "Burial services"
   },
   {
     "code": "96.30.09",
@@ -15308,7 +16580,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "96.03.00"
-    ]
+    ],
+    "descriptionEn": "Funeral and related activities n.e.c."
   },
   {
     "code": "96.40.00",
@@ -15326,7 +16599,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "candidatePercentages": [
       40,
       67
-    ]
+    ],
+    "descriptionEn": "Intermediation service activities for personal services"
   },
   {
     "code": "96.91.00",
@@ -15340,7 +16614,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Provision of domestic personal service activities"
   },
   {
     "code": "96.99.11",
@@ -15350,7 +16625,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "96.09.04"
-    ]
+    ],
+    "descriptionEn": "Pet boarding and pet sitters' services"
   },
   {
     "code": "96.99.12",
@@ -15360,7 +16636,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "96.09.04"
-    ]
+    ],
+    "descriptionEn": "Pet grooming"
   },
   {
     "code": "96.99.13",
@@ -15370,7 +16647,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "96.09.04"
-    ]
+    ],
+    "descriptionEn": "Training of pets"
   },
   {
     "code": "96.99.14",
@@ -15380,7 +16658,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "96.09.04"
-    ]
+    ],
+    "descriptionEn": "Operation of shelters for animals"
   },
   {
     "code": "96.99.19",
@@ -15390,7 +16669,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "96.09.04"
-    ]
+    ],
+    "descriptionEn": "Pet care services n.e.c."
   },
   {
     "code": "96.99.91",
@@ -15400,7 +16680,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "96.09.02"
-    ]
+    ],
+    "descriptionEn": "Activities of tattooing and piercing studios"
   },
   {
     "code": "96.99.92",
@@ -15410,7 +16691,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "96.09.03"
-    ]
+    ],
+    "descriptionEn": "Dating and similar services"
   },
   {
     "code": "96.99.93",
@@ -15420,7 +16702,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "96.09.05"
-    ]
+    ],
+    "descriptionEn": "Organisation of weddings and other personal ceremonies or celebrations"
   },
   {
     "code": "96.99.94",
@@ -15430,7 +16713,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "96.09.09"
-    ]
+    ],
+    "descriptionEn": "Image consulting services"
   },
   {
     "code": "96.99.99",
@@ -15440,7 +16724,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "96.09.09"
-    ]
+    ],
+    "descriptionEn": "All other various personal service activities n.e.c."
   },
   {
     "code": "97.00.10",
@@ -15452,7 +16737,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Activities of condominiums as employers of domestic personnel"
   },
   {
     "code": "97.00.90",
@@ -15464,7 +16750,8 @@ export const ATECO_2025_CODES = Object.freeze(
     ],
     "candidatePercentages": [
       67
-    ]
+    ],
+    "descriptionEn": "Activities of households as employers of domestic personnel n.e.c."
   },
   {
     "code": "98.10.00",
@@ -15474,7 +16761,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "98.10.00"
-    ]
+    ],
+    "descriptionEn": "Undifferentiated goods-producing activities of private households for own use"
   },
   {
     "code": "98.20.00",
@@ -15484,7 +16772,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "98.20.00"
-    ]
+    ],
+    "descriptionEn": "Undifferentiated service-producing activities of private households for own use"
   },
   {
     "code": "99.00.00",
@@ -15494,7 +16783,8 @@ export const ATECO_2025_CODES = Object.freeze(
     "category": "Other economic activities",
     "legacyCodes": [
       "99.00.00"
-    ]
+    ],
+    "descriptionEn": "Activities of extraterritorial organisations and bodies"
   }
 ]
 );
