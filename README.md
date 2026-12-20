@@ -2,6 +2,8 @@
 
 A standalone English-language calculator for estimating Italian forfettario business income, pension contributions, substitute tax and take-home income. Calculations update immediately in the browser as fields change. No runtime dependencies or live government API are used.
 
+[**Open the calculator →**](https://ikwz07.github.io/italian-flat-tax-calculator/)
+
 ## Run locally
 
 ```sh
