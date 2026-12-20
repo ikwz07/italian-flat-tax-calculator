@@ -384,3 +384,91 @@ footer { min-height: 65px; padding: 0 max(calc((100vw - 1180px) / 2 + 24px), 5.2
   .take-home-amount, .tax-summary-amount { font-size: 40px; letter-spacing: -1.5px; }
   .progress-labels { font-size: 7px; }
 }
+
+/* Readability-first sizing: allow the page to grow vertically rather than
+   compressing labels and explanations into small type. */
+body { font-size: 18px; }
+.topbar-note, .notice, .notice a { font-size: 15px; }
+.hero-copy p { font-size: 18px; }
+.eyebrow, .step-tag, .section-kicker { font-size: 12px; }
+.step-tag span { font-size: 12px; }
+.stamp-top { font-size: 12px; }
+.stamp-bottom { font-size: 9px; }
+.card-heading h2, .breakdown-heading h2, .sources-heading h2 { font-size: 27px; }
+.field-group label { font-size: 16px; }
+.label-optional { font-size: 11px; }
+.field-help, .lookup-status { font-size: 14px; line-height: 1.55; }
+input, select { height: 54px; font-size: 17px; }
+.field-prefix { font-size: 17px; }
+.field-suffix { font-size: 12px; }
+.select-chevron { top: 13px; font-size: 21px; }
+.divider span { font-size: 11px; }
+.check-row { font-size: 14px; }
+.validation-message { font-size: 15px; }
+.ateco-options { max-height: min(420px, 60vh); }
+.ateco-option { padding: 14px 16px; }
+.ateco-option-name { font-size: 15px; }
+.ateco-option-code { font-size: 14px; }
+.ateco-option-mapping, .ateco-no-results { font-size: 13px; }
+.result-label { font-size: 16px; }
+.take-home-amount, .tax-summary-amount { font-size: clamp(52px, 6vw, 78px); }
+.take-home-formula, .tax-summary-formula { font-size: 16px; line-height: 1.6; }
+.take-home-sub { font-size: 14px; flex-wrap: wrap; }
+.progress-labels { font-size: 12px; }
+.regime-warning { font-size: 14px; }
+.tax-summary-label { font-size: 14px; }
+.tax-summary-badge { font-size: 12px; }
+.tax-summary-base { font-size: 15px; }
+.tax-summary-base strong { font-size: 23px; }
+.breakdown-heading { padding-bottom: 20px; }
+.breakdown-row { min-height: 112px; padding: 20px 12px; }
+.breakdown-row.tax-breakdown-row { padding: 22px 18px; }
+.breakdown-icon-box { width: 44px; height: 44px; font-size: 19px; }
+.breakdown-copy { gap: 6px; }
+.breakdown-copy strong { font-size: 19px; }
+.breakdown-copy span { font-size: 15px; line-height: 1.55; }
+.breakdown-value { font-size: 27px; }
+.formula-note { padding: 16px; }
+.formula-note p { font-size: 15px; }
+.formula-spark { font-size: 20px; }
+.tax-base-line { font-size: 16px; }
+.tax-base-line small { font-size: 14px; }
+.tax-base-line strong { font-size: 24px; }
+.detail-card h3 { font-size: 16px; }
+.detail-card p { font-size: 14px; }
+.detail-number { font-size: 13px; }
+.source-year { font-size: 12px; }
+.source-links strong { font-size: 14px; }
+.source-links small { font-size: 13px; line-height: 1.5; }
+.assumptions h3 { font-size: 16px; }
+.assumptions ul { font-size: 14px; line-height: 1.65; }
+.last-note { font-size: 13px; line-height: 1.5; }
+footer { font-size: 13px; }
+
+@media (max-width: 720px) {
+  .topbar-note { font-size: 12px; }
+  .hero-copy p { font-size: 16px; }
+  .notice { font-size: 14px; }
+  .results-column { gap: 14px; }
+  .result-card, .tax-summary-card { padding: 22px 20px; }
+  .take-home-amount, .tax-summary-amount { font-size: clamp(44px, 10vw, 64px); }
+  .breakdown-row { grid-template-columns: 42px minmax(0, 1fr); gap: 12px; }
+  .breakdown-value { grid-column: 2; font-size: 25px; }
+  .progress-labels { gap: 10px; align-items: flex-start; }
+  .progress-labels span:last-child { text-align: right; }
+  .detail-card p { font-size: 15px; }
+}
+
+@media (max-width: 390px) {
+  .topbar-note { font-size: 11px; }
+  .hero-copy p { font-size: 15px; }
+  .field-group label { font-size: 15px; }
+  .field-help, .lookup-status { font-size: 13px; }
+  .take-home-amount, .tax-summary-amount { font-size: 42px; }
+  .tax-summary-label { font-size: 12px; letter-spacing: .7px; }
+  .tax-summary-badge { font-size: 10px; }
+  .breakdown-copy strong { font-size: 17px; }
+  .breakdown-copy span { font-size: 14px; }
+  .breakdown-value { font-size: 23px; }
+  footer { gap: 12px; }
+}
